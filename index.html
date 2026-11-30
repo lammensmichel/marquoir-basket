@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquoir Basket — chrono et marquoir gratuits pour PC et Mac</title>
+<meta name="description" content="Marquoir de basket gratuit, hors ligne : chrono, 24 secondes, fautes des joueurs et d'équipe, temps morts, logos. Un seul fichier pour Windows et Mac.">
+<style>
+  :root{--bg:#0f1115;--panel:#181b22;--line:#2c313c;--txt:#e8eaee;--mut:#9aa1ad;--amber:#ffb300;--red:#e53935}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:56px 0 32px;text-align:center}
+  h1{font-size:clamp(32px,5vw,52px);margin:0 0 10px;letter-spacing:-.01em}
+  h1 span{color:var(--amber)}
+  .lead{font-size:19px;color:var(--mut);max-width:680px;margin:0 auto 28px}
+  .dl{display:inline-block;background:var(--amber);color:#000;font-weight:800;font-size:20px;padding:16px 30px;border-radius:12px;text-decoration:none}
+  .dl:hover{filter:brightness(1.08)}
+  .small{font-size:14px;color:var(--mut);margin-top:10px}
+  h2{font-size:26px;margin:52px 0 14px}
+  figure{margin:0 0 26px}
+  figure img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+  figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--mut);font-size:15px}
+  ol li{margin-bottom:8px}
+  kbd{background:#000;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+  table{border-collapse:collapse}
+  td{padding:5px 16px 5px 0;vertical-align:top}
+  footer{color:var(--mut);font-size:14px;text-align:center;padding:50px 0 40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🏀 Marquoir <span>Basket</span></h1>
+    <p class="lead">Chrono de match, 24 secondes, score, fautes et temps morts sur la TV, le projecteur ou un écran LED. Ça fonctionne sur un PC Windows ou un Mac, sans internet ni installation.</p>
+    <a class="dl" href="marquoir.html" download="marquoir.html">⬇ Télécharger le marquoir</a>
+    <p class="small">Un seul fichier (moins de 100 Ko). Il s'ouvre avec Chrome ou Edge.</p>
+  </header>
+
+  <h2>Sur la TV ou le projecteur</h2>
+  <figure>
+    <img src="images/marquoir.jpg" alt="Le marquoir affiché sur la TV : temps de jeu, scores, période, fautes d'équipe, colonnes des joueurs avec leurs fautes, temps morts et 24 secondes">
+    <figcaption>Temps de jeu, scores, période, fautes d'équipe (en rouge quand l'équipe est en pénalité), joueurs avec leurs fautes, temps morts, flèche de possession et 24 secondes.</figcaption>
+  </figure>
+
+  <h2>Sur le PC de la table de marque</h2>
+  <figure>
+    <img src="images/table.jpg" alt="La fenêtre de la table de marque avec les boutons de score, de fautes, de chrono et de 24 secondes">
+    <figcaption>Tout se fait à la souris ou au clavier : barre d'espace pour le chrono, un clic sur un joueur pour une faute.</figcaption>
+  </figure>
+
+  <h2>Ce qu'il fait</h2>
+  <div class="grid">
+    <div class="card"><h3>⏱ Chrono FIBA</h3><p>Dixièmes de seconde dans la dernière minute, klaxon en fin de période, prolongations, pauses de 2 et 15 min.</p></div>
+    <div class="card"><h3>🔴 24 secondes</h3><p>Remise à 24 ou 14, sur le marquoir et/ou sur 1 ou 2 écrans séparés. Il s'éteint tout seul en fin de période.</p></div>
+    <div class="card"><h3>✋ Fautes</h3><p>Par joueur (exclusion à la 5e) et par équipe (pénalité à partir de la 4e).</p></div>
+    <div class="card"><h3>⏸ Temps morts</h3><p>Comptés selon les règles FIBA (2 + 3, 1 par prolongation), avec un compte à rebours de 60 s.</p></div>
+    <div class="card"><h3>👶 Seniors et jeunes</h3><p>Préréglages 4×10, 4×8, avec ou sans 24 s, mini-basket. Tout est modifiable.</p></div>
+    <div class="card"><h3>🛡 Fiable</h3><p>Enregistrement continu : si l'ordinateur plante, rouvrez le fichier et le match reprend où il en était.</p></div>
+  </div>
+
+  <h2>Mode d'emploi</h2>
+  <ol>
+    <li>Téléchargez <b>marquoir.html</b> et ouvrez-le avec <b>Chrome</b> ou <b>Edge</b> (clic droit → Ouvrir avec).</li>
+    <li>Branchez la TV ou le projecteur au PC (HDMI), en mode « Étendre » l'affichage.</li>
+    <li>Cliquez sur <b>📺 Ouvrir le marquoir</b> (autorisez les fenêtres pop-up si le navigateur le demande), glissez la fenêtre sur la TV et <b>double-cliquez</b> dessus pour passer en plein écran. Sous Windows, <kbd>Win</kbd>+<kbd>Maj</kbd>+<kbd>→</kbd> envoie la fenêtre sur l'autre écran.</li>
+    <li>Dans <b>⚙ Réglages / équipes</b>, choisissez la catégorie, les noms, les couleurs, les logos et les joueurs (un par ligne : <code>4 Dupont</code>).</li>
+    <li>Gardez la fenêtre de la table ouverte : c'est elle qui fait tourner les chronos.</li>
+  </ol>
+
+  <h2>Raccourcis clavier</h2>
+  <table>
+    <tr><td><kbd>Espace</kbd></td><td>Démarrer / arrêter le chrono</td></tr>
+    <tr><td><kbd>V</kbd> / <kbd>B</kbd></td><td>Chrono des tirs à 24 / 14</td></tr>
+    <tr><td><kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd></td><td>Domicile +1 +2 +3 (<kbd>Q</kbd> = −1)</td></tr>
+    <tr><td><kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd></td><td>Visiteurs +1 +2 +3 (<kbd>M</kbd> = −1)</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Flèche de possession</td></tr>
+    <tr><td><kbd>H</kbd></td><td>Klaxon</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Annuler la dernière action</td></tr>
+  </table>
+
+  <footer>Gratuit · fonctionne hors ligne · aucune donnée envoyée sur internet</footer>
+</div>
+</body>
+</html>
