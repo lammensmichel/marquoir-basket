@@ -10,7 +10,8 @@ Runs offline on Windows and Mac with Chrome or Edge. Nothing to install.
    Drag the window onto the TV / projector / LED screen and **double-click** it for full screen.
    On Windows: `Win` + `Shift` + `→` sends the window to the next screen.
 4. If you have extra screens: **⏱ Écran 24 s n°1 / n°2** for the shot clocks.
-5. **⚙ Réglages / équipes**: preset (seniors, youth, mini), team names and colours, players (`4 Dupont`, one per line).
+5. **⚙ Réglages / équipes**: preset (seniors, youth, mini), team names, colours and **logos**, players (`4 Dupont`, one per line).
+   The players appear in two columns (number + fouls) on either side of the scoreboard, like FIBA scoreboards.
 
 Keep the table window open: it runs the clocks. The game is saved continuously;
 after a crash, reopen the file and the game picks up where it left off (clocks stopped).

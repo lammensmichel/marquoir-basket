@@ -193,6 +193,7 @@
       </div>
       <div>
         <label class="ck"><input type="checkbox" id="s_show24OnMain"> Afficher aussi le 24 sur le marquoir principal</label>
+        <label class="ck"><input type="checkbox" id="s_playersOnMain"> Colonnes des joueurs et de leurs fautes sur le marquoir</label>
         <label class="ck"><input type="checkbox" id="s_gameOnShot"> Afficher le temps de jeu sous le 24 (écrans 24 s)</label>
         <label class="f" style="margin-top:6px">Mise à l'échelle des écrans
           <select id="s_scaleMode">
@@ -205,12 +206,14 @@
       <div>
         <h3 style="margin:6px 0">Équipe à domicile</h3>
         <div class="row"><input id="tHname" style="flex:1" placeholder="Nom"> <input type="color" id="tHcolor"></div>
+        <div class="row" style="margin-top:6px"><img id="tHlogoPv" style="height:48px;display:none;background:#fff;border-radius:6px;padding:2px"> <label class="hint">Logo : <input type="file" accept="image/*" data-logo="home"></label> <button data-act="rmLogo" data-team="home">Retirer</button></div>
         <p class="hint">Joueurs : un par ligne, « numéro nom » (ex. <code>4 Dupont</code>).</p>
         <textarea id="tHroster"></textarea>
       </div>
       <div>
         <h3 style="margin:6px 0">Équipe visiteuse</h3>
         <div class="row"><input id="tAname" style="flex:1" placeholder="Nom"> <input type="color" id="tAcolor"></div>
+        <div class="row" style="margin-top:6px"><img id="tAlogoPv" style="height:48px;display:none;background:#fff;border-radius:6px;padding:2px"> <label class="hint">Logo : <input type="file" accept="image/*" data-logo="away"></label> <button data-act="rmLogo" data-team="away">Retirer</button></div>
         <p class="hint">Joueurs : un par ligne, « numéro nom ».</p>
         <textarea id="tAroster"></textarea>
       </div>
@@ -265,7 +268,7 @@ const BASE_CFG = {
   preset:'seniors', periods:4, periodMin:10, otMin:5, shotClock:true, shot24:24, shot14:14,
   toH1:2, toH2:3, toOT:1, toLast2:2, toSec:60, teamFoulPenalty:4, playerFoulOut:5,
   breakShort:2, breakHalf:15, autoShotOff:true, autoStopLast2:true, show24OnMain:true,
-  gameOnShot:true, scaleMode:'fit', volume:0.8
+  gameOnShot:true, playersOnMain:true, scaleMode:'fit', volume:0.8
 };
 const STORE_KEY = 'marquoir-basket-v1';
 
@@ -514,8 +517,8 @@ function newMatch(){
   newArmed=0; b.textContent='Nouveau match'; b.classList.remove('stop');
   const keep={cfg:S.cfg, h:S.home, a:S.away};
   S=defaultState(); S.cfg=keep.cfg;
-  S.home.name=keep.h.name; S.home.color=keep.h.color; S.home.players=keep.h.players.map(p=>({...p,f:0}));
-  S.away.name=keep.a.name; S.away.color=keep.a.color; S.away.players=keep.a.players.map(p=>({...p,f:0}));
+  S.home.name=keep.h.name; S.home.color=keep.h.color; S.home.logo=keep.h.logo; S.home.players=keep.h.players.map(p=>({...p,f:0}));
+  S.away.name=keep.a.name; S.away.color=keep.a.color; S.away.logo=keep.a.logo; S.away.players=keep.a.players.map(p=>({...p,f:0}));
   game.stop(); shot.stop(); game.set(periodDur()); shot.set(C().shot24*1000);
   TO.active=false; BRK.active=false; flashMsg=null; undoStack.length=0; logLines.length=0; $('log').innerHTML='';
   addLog('Nouveau match'); buildTeams(); save(); toast('Nouveau match prêt');
@@ -523,7 +526,7 @@ function newMatch(){
 
 /* ---------- réglages ---------- */
 const CFG_NUM=['periods','periodMin','otMin','toH1','toH2','toOT','toLast2','teamFoulPenalty','playerFoulOut','shot24','shot14','toSec','breakShort','breakHalf','volume'];
-const CFG_CK=['shotClock','autoShotOff','autoStopLast2','show24OnMain','gameOnShot'];
+const CFG_CK=['shotClock','autoShotOff','autoStopLast2','show24OnMain','gameOnShot','playersOnMain'];
 function rosterToText(pl){ return pl.map(p=>p.n+(p.name?' '+p.name:'')).join('\n'); }
 function parseRoster(txt, old){
   const out=[], seen=new Set();
@@ -535,7 +538,23 @@ function parseRoster(txt, old){
   });
   return out;
 }
+const pendingLogo={};
+function showLogoPv(t, src){ const el=$(t==='home'?'tHlogoPv':'tAlogoPv'); el.style.display=src?'':'none'; if(src) el.src=src; }
+function loadLogo(t, file){
+  if(!file) return;
+  const rd=new FileReader();
+  rd.onload=()=>{ const img=new Image(); img.onload=()=>{
+      const k=Math.min(1, 256/Math.max(img.width,img.height)), c=document.createElement('canvas');
+      c.width=Math.max(1,Math.round(img.width*k)); c.height=Math.max(1,Math.round(img.height*k));
+      c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      pendingLogo[t]=c.toDataURL('image/png'); showLogoPv(t,pendingLogo[t]);
+    }; img.onerror=()=>toast('Image illisible'); img.src=rd.result; };
+  rd.readAsDataURL(file);
+}
 function openSettings(){
+  delete pendingLogo.home; delete pendingLogo.away;
+  showLogoPv('home',S.home.logo); showLogoPv('away',S.away.logo);
+  document.querySelectorAll('input[data-logo]').forEach(i=>i.value='');
   const c=C();
   $('sPreset').innerHTML=Object.entries(PRESETS).map(([k,p])=>`<option value="${k}">${esc(p.label)}</option>`).join('');
   $('sPreset').value=c.preset||'custom';
@@ -564,6 +583,7 @@ function applySettings(){
   S.cfg=c;
   S.home.name=($('tHname').value.trim()||'DOMICILE').toUpperCase(); S.home.color=$('tHcolor').value;
   S.away.name=($('tAname').value.trim()||'VISITEURS').toUpperCase(); S.away.color=$('tAcolor').value;
+  for(const t of ['home','away']) if(t in pendingLogo) S[t].logo=pendingLogo[t]||'';
   S.home.players=parseRoster($('tHroster').value, S.home.players);
   S.away.players=parseRoster($('tAroster').value, S.away.players);
   if(atStart) game.set(periodDur());
@@ -586,7 +606,7 @@ function teamPanelHTML(t){
   }).join('') : `<div class="hint" style="grid-column:1/-1">Aucun joueur : ajoutez les numéros dans ⚙ Réglages / équipes.</div>`;
   const keys = t==='home' ? ['A','Z','E','Q'] : ['I','O','P','M'];
   return `
-    <div class="tname" id="${t}Name" style="background:${T.color};color:${textOn(T.color)}">${esc(T.name)}</div>
+    <div class="tname" id="${t}Name" style="background:${T.color};color:${textOn(T.color)}">${T.logo?`<img src="${T.logo}" style="height:34px;vertical-align:middle;background:#fff;border-radius:5px;padding:2px;margin-right:8px">`:''}${esc(T.name)}</div>
     <div class="tscore num" id="${t}Score">${T.score}</div>
     <div class="row scorebtns">
       <button data-act="score" data-team="${t}" data-arg="1">+1 <span class="hint">${keys[0]}</span></button>
@@ -638,6 +658,42 @@ body.nocur{cursor:none}
 #msg{left:30px;top:925px;width:1860px;height:130px;line-height:130px;font-size:66px;border-radius:16px;text-overflow:ellipsis}
 #msg.foul{background:#333}
 #msg.out{background:#d50000}
+/* disposition avec colonnes de joueurs (comme les marquoirs FIBA) */
+.plist{display:none;top:20px;width:300px;height:1040px;border:3px solid #222;border-radius:14px;padding:6px 10px;box-sizing:border-box}
+.wp .plist{display:block}
+.plist .ph,.plist .pr{display:flex;justify-content:space-between;align-items:center}
+.plist .ph{height:50px;font-size:30px;color:#888;border-bottom:2px solid #222}
+.plist .pn{color:#fff;width:150px;text-align:left}
+.plist .pf{width:90px;text-align:center;border-radius:10px;color:#ffb300}
+.plist .pf.z{color:#3a3a3a}
+.plist .pf.f4{color:#ff9100}
+.plist .pf.out{background:#d50000;color:#fff}
+.plist .pr.out .pn{color:#ff5252}
+.wp .name{top:20px;height:110px;width:560px;line-height:110px}
+.wp #hName,.wp #hScore,.wp #hFB,.wp #hTB{left:340px !important}
+.wp #aName,.wp #aScore,.wp #aFB,.wp #aTB{right:340px !important}
+.wp #clock{left:560px;top:140px;width:800px;height:310px;line-height:310px;font-size:280px}
+.wp .fbox{top:160px;width:200px;height:270px}
+.wp .fbox .v{top:50px;font-size:160px;line-height:210px}
+.wp .fbox .lbl{font-size:30px;letter-spacing:0;top:14px}
+.wp .score{top:460px;height:320px;width:500px;line-height:320px;font-size:290px}
+.wp #perBox{left:845px;top:470px;width:230px;height:220px}
+.wp #perLbl{font-size:30px;letter-spacing:0}
+.wp #perNum{top:40px;font-size:150px}
+.wp .arrow{top:690px;width:110px;height:90px;line-height:90px;font-size:80px}
+.wp #pL{left:850px !important}
+.wp #pR{left:960px !important}
+.wp #hTB,.wp #aTB{top:790px;width:420px;height:140px}
+.wp .tdots{top:58px}
+.wp .tdots i{width:52px;height:52px}
+.wp #shotM{left:780px;top:780px;width:360px;height:160px;line-height:160px;font-size:150px}
+.wp #msg{left:340px;top:945px;width:1240px;height:115px;line-height:115px;font-size:54px}
+/* logos */
+.name{box-sizing:border-box}
+.logo{position:absolute;display:none;top:33px;width:114px;height:114px;object-fit:contain;background:#fff;border-radius:12px;padding:6px;box-sizing:border-box}
+#hLogo{left:38px} #aLogo{right:38px}
+.wp .logo{top:26px;width:98px;height:98px}
+.wp #hLogo{left:346px} .wp #aLogo{right:346px}
 /* écran 24 s */
 #sv{left:0;top:0;width:1920px;height:800px;line-height:800px;font-size:820px;color:#ff1744}
 #sv.solo{height:1080px;line-height:1080px;font-size:950px}
@@ -658,7 +714,10 @@ const MAIN_BODY = `
 <div class="a fbox" id="aFB" style="right:30px"><div class="lbl">FAUTES</div><div class="v" id="aF"></div></div>
 <div class="a arrow" id="pL" style="left:700px">◀</div>
 <div class="a arrow" id="pR" style="left:1000px">▶</div>
-<div class="a" id="msg"></div>`;
+<div class="a" id="msg"></div>
+<img class="logo" id="hLogo" alt=""><img class="logo" id="aLogo" alt="">
+<div class="a plist" id="hPl" style="left:20px"></div>
+<div class="a plist" id="aPl" style="right:20px"></div>`;
 const SHOT_BODY = `<div class="a" id="sv"></div><div class="a" id="sg"></div>`;
 const DISPLAY_JS = `
 window.fit=function(mode){
@@ -721,9 +780,17 @@ function put(d, id, prop, val){
   if(prop==='text') el.textContent=val;
   else if(prop==='html') el.innerHTML=val;
   else if(prop==='class') el.className=val;
+  else if(prop==='src') el.src=val;
   else el.style[prop]=val;
 }
 function nameSize(n){ const l=n.length; return l<=9?72: l<=12?58: l<=15?48: 40; }
+function plistHTML(t){
+  const pl=S[t].players, n=Math.max(12, pl.length), h=Math.floor(970/n), fs=Math.min(62, Math.floor(h*0.8));
+  const lim=C().playerFoulOut;
+  return `<div class="ph"><span class="pn" style="color:#888">N°</span><span class="pf" style="color:#888">F</span></div>` +
+    pl.map(p=>{ const c = p.f>=lim?'out': p.f===lim-1?'f4': p.f===0?'z':'';
+      return `<div class="pr${p.f>=lim?' out':''}" style="height:${h}px;font-size:${fs}px"><span class="pn">${esc(p.n)}</span><span class="pf ${c}">${p.f}</span></div>`; }).join('');
+}
 function dotsHTML(rem, max){ let s=''; for(let i=0;i<max;i++) s+=`<i class="${i<rem?'on':''}"></i>`; return s; }
 
 function viewModel(){
@@ -750,16 +817,22 @@ function renderDisplays(vm){
     if(!d.win || d.win.closed){ d.ready=false; continue; }
     try{
       if(d.kind==='main'){
+        const wpL = C().playersOnMain && (S.home.players.length || S.away.players.length);
         for(const [t,p] of [['home','h'],['away','a']]){
           const T=S[t], fouls=teamFouls(t);
           put(d,p+'Name','text',T.name); put(d,p+'Name','background',T.color); put(d,p+'Name','color',textOn(T.color));
-          put(d,p+'Name','fontSize',nameSize(T.name)+'px');
+          put(d,p+'Name','fontSize',Math.round(nameSize(T.name)*(T.logo?0.8:1)*(wpL?0.85:1))+'px');
           put(d,p+'Score','text',String(T.score));
+          put(d,p+'Logo','display', T.logo ? 'block' : 'none'); if(T.logo) put(d,p+'Logo','src',T.logo);
+          put(d,p+'Name', p==='h'?'paddingLeft':'paddingRight', T.logo ? (wpL?'115px':'130px') : '0px');
           put(d,p+'F','text',String(Math.min(fouls,99)));
           put(d,p+'FB','class','a fbox'+(fouls>=C().teamFoulPenalty?' pen':''));
           put(d,p+'T','html',dotsHTML(toRemaining(t), vm.toMax));
         }
-        put(d,'perLbl','text',vm.perLbl); put(d,'perNum','text',vm.perNum);
+        const wp = C().playersOnMain && (S.home.players.length || S.away.players.length);
+        put(d,'stage','class', wp ? 'wp' : '');
+        if(wp){ put(d,'hPl','html',plistHTML('home')); put(d,'aPl','html',plistHTML('away')); }
+        put(d,'perLbl','text', wp && vm.perLbl==='PROLONGATION' ? 'PROLONG.' : vm.perLbl); put(d,'perNum','text',vm.perNum);
         put(d,'clock','text',vm.clock); put(d,'clock','class','a'+(BRK.active?' brk':''));
         put(d,'shotM','text',C().show24OnMain ? vm.shot : '');
         put(d,'pL','class','a arrow'+(S.poss==='home'?' on':''));
@@ -852,6 +925,7 @@ document.addEventListener('click', e=>{
     case 'newMatch': newMatch(); break;
     case 'closeModal': closeModal(); break;
     case 'applySettings': applySettings(); break;
+    case 'rmLogo': pendingLogo[t]=''; showLogoPv(t,''); break;
     case 'toggleGame': toggleGame(); break;
     case 'adjGame': adjGame(+arg); break;
     case 'setGame': setGame(); break;
@@ -878,6 +952,7 @@ document.addEventListener('contextmenu', e=>{
   e.preventDefault(); playerFoul(b.dataset.team, +b.dataset.arg, -1);
 });
 $('sPreset').addEventListener('change', applyPreset);
+document.querySelectorAll('input[data-logo]').forEach(i=>i.addEventListener('change',()=>loadLogo(i.dataset.logo, i.files[0])));
 $('setGame').addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); setGame(); $('setGame').blur(); } e.stopPropagation(); });
 document.addEventListener('keydown', e=>{
   if(e.key==='Escape'){ closeModal(); return; }
