@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marquoir Basket — chrono et marquoir gratuits pour PC et Mac</title>
 <meta name="description" content="Marquoir de basket gratuit, hors ligne : chrono, 24 secondes, fautes des joueurs et d'équipe, temps morts, logos. Un seul fichier pour Windows et Mac.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <style>
   :root{--bg:#0f1115;--panel:#181b22;--line:#2c313c;--txt:#e8eaee;--mut:#9aa1ad;--amber:#ffb300;--red:#e53935}
   *{box-sizing:border-box}
@@ -16,6 +20,11 @@
   .lead{font-size:19px;color:var(--mut);max-width:680px;margin:0 auto 28px}
   .dl{display:inline-block;background:var(--amber);color:#000;font-weight:800;font-size:20px;padding:16px 30px;border-radius:12px;text-decoration:none}
   .dl:hover{filter:brightness(1.08)}
+  .dl.alt{background:transparent;color:var(--amber);border:2px solid var(--amber);cursor:pointer;font-family:inherit}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .two .card h3{font-size:19px}
+  .two .card ul{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:15px}
   .small{font-size:14px;color:var(--mut);margin-top:10px}
   h2{font-size:26px;margin:52px 0 14px}
   figure{margin:0 0 26px}
@@ -37,9 +46,25 @@
   <header>
     <h1>🏀 Marquoir <span>Basket</span></h1>
     <p class="lead">Chrono de match, 24 secondes, score, fautes et temps morts sur la TV, le projecteur ou un écran LED. Ça fonctionne sur un PC Windows ou un Mac, sans internet ni installation.</p>
-    <a class="dl" href="marquoir.html" download="marquoir.html">⬇ Télécharger le marquoir</a>
-    <p class="small">Un seul fichier (moins de 100 Ko). Il s'ouvre avec Chrome ou Edge.</p>
+    <div class="btns">
+      <button class="dl" id="installBtn">💻 Installer l'application</button>
+      <a class="dl alt" href="marquoir.html" download="marquoir.html">⬇ Télécharger le fichier</a>
+    </div>
+    <p class="small" id="installHelp">Version <span id="ver">__APP_VERSION__</span> · fonctionne sans internet</p>
   </header>
+
+  <h2>Deux façons de l'utiliser</h2>
+  <div class="two">
+    <div class="card"><h3>💻 Installer l'application (conseillé)</h3>
+      <p>Une icône sur le bureau, dans le menu Démarrer ou le Dock, comme un vrai logiciel.</p>
+      <ul><li>Fonctionne <b>sans internet</b> une fois installée.</li>
+      <li><b>Se met à jour toute seule</b> dès que le PC a internet : un bandeau propose « Mettre à jour » (jamais pendant que le chrono tourne, le match en cours est gardé).</li>
+      <li>Avec Chrome ou Edge : bouton « Installer l'application » ci-dessus, ou l'icône ⊕ dans la barre d'adresse.</li></ul></div>
+    <div class="card"><h3>⬇ Télécharger le fichier</h3>
+      <p>Pour un PC qui n'a jamais internet : copiez <b>marquoir.html</b> sur une clé USB.</p>
+      <ul><li>Ouvrez-le avec Chrome ou Edge, rien à installer.</li>
+      <li>Si le PC se connecte un jour à internet, le marquoir signale qu'une nouvelle version existe.</li></ul></div>
+  </div>
 
   <h2>Compatible avec tous les ordinateurs</h2>
   <div class="grid">
@@ -68,6 +93,7 @@
     <div class="card"><h3>✋ Fautes</h3><p>Par joueur (exclusion à la 5e) et par équipe (pénalité à partir de la 4e).</p></div>
     <div class="card"><h3>⏸ Temps morts</h3><p>Comptés selon les règles FIBA (2 + 3, 1 par prolongation), avec un compte à rebours de 60 s.</p></div>
     <div class="card"><h3>👶 Seniors et jeunes</h3><p>Préréglages 4×10, 4×8, avec ou sans 24 s, mini-basket. Tout est modifiable.</p></div>
+    <div class="card"><h3>🏷 Clubs AWBB</h3><p>Tapez le nom du club dans les réglages : nom et logo se remplissent tout seuls, même sans internet. Ou choisissez votre propre image.</p></div>
     <div class="card"><h3>🛡 Fiable</h3><p>Enregistrement continu : si l'ordinateur plante, rouvrez le fichier et le match reprend où il en était.</p></div>
   </div>
 
@@ -93,5 +119,22 @@
 
   <footer>Gratuit · fonctionne hors ligne · aucune donnée envoyée sur internet</footer>
 </div>
+<script>
+  const btn=document.getElementById('installBtn'), help=document.getElementById('installHelp');
+  let deferred=null;
+  const standalone=matchMedia('(display-mode: standalone)').matches;
+  addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); deferred=e; });
+  btn.addEventListener('click',async()=>{
+    if(deferred){ deferred.prompt(); const r=await deferred.userChoice; deferred=null; if(r.outcome==='accepted') btn.textContent='✅ Application installée'; return; }
+    const ua=navigator.userAgent;
+    help.innerHTML = /Edg\//.test(ua) ? 'Edge : menu <b>…</b> → <b>Applications</b> → <b>Installer ce site en tant qu\'application</b>.'
+      : /Chrome\//.test(ua) ? 'Chrome : icône ⊕ à droite de la barre d\'adresse, ou menu <b>⋮</b> → <b>Caster, enregistrer et partager</b> → <b>Installer la page en tant qu\'application</b>. Déjà installée ? Ouvrez « Marquoir » depuis vos applications.'
+      : /Safari\//.test(ua) ? 'Safari (Mac) : menu <b>Fichier</b> → <b>Ajouter au Dock</b>.'
+      : 'Utilisez Chrome ou Edge pour installer l\'application, ou téléchargez le fichier.';
+  });
+  addEventListener('appinstalled',()=>{ btn.textContent='✅ Application installée'; });
+  if(standalone) location.replace('marquoir.html');
+  if('serviceWorker' in navigator && window.isSecureContext && location.protocol!=='file:') navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
 </body>
 </html>

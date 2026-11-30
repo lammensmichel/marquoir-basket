@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marquoir Basket — Table de marque</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="icons/icon-192.png">
 <style>
   :root{
     --bg:#0f1115; --panel:#181b22; --panel2:#20242d; --line:#2c313c; --txt:#e8eaee; --mut:#9aa1ad;
@@ -69,6 +72,12 @@
   label.f input[type=number]{width:100%}
   label.ck{display:flex;gap:8px;align-items:center;font-size:14px}
   textarea{width:100%;min-height:220px;font-family:ui-monospace,Menlo,Consolas,monospace}
+  #updBar{display:none;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;background:#10301c;border-bottom:1px solid var(--green);font-size:15px}
+  #updBar a{color:#7dffaf}
+  .clubq{width:100%;margin-top:8px}
+  .clubres{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .clubres button{display:flex;align-items:center;gap:6px;padding:4px 8px;font-size:13px;text-align:left}
+  .clubres img{width:28px;height:28px;object-fit:contain;background:#fff;border-radius:4px}
   #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#000;border:1px solid var(--amber);color:#fff;padding:10px 18px;border-radius:10px;font-size:16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
   #toast.show{opacity:1}
   kbd{background:#000;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace}
@@ -89,6 +98,7 @@
   <button data-act="newMatch" id="btnNew">Nouveau match</button>
 </header>
 
+<div id="updBar"></div>
 <main>
   <section id="home"></section>
 
@@ -207,6 +217,8 @@
         <h3 style="margin:6px 0">Équipe à domicile</h3>
         <div class="row"><input id="tHname" style="flex:1" placeholder="Nom"> <input type="color" id="tHcolor"></div>
         <div class="row" style="margin-top:6px"><img id="tHlogoPv" style="height:48px;display:none;background:#fff;border-radius:6px;padding:2px"> <label class="hint">Logo : <input type="file" accept="image/*" data-logo="home"></label> <button data-act="rmLogo" data-team="home">Retirer</button></div>
+        <input class="clubq" data-club="home" placeholder="🔎 Chercher un club AWBB (nom, ville ou matricule)" autocomplete="off">
+        <div class="clubres" id="clubRes-home"></div>
         <p class="hint">Joueurs : un par ligne, « numéro nom » (ex. <code>4 Dupont</code>).</p>
         <textarea id="tHroster"></textarea>
       </div>
@@ -214,6 +226,8 @@
         <h3 style="margin:6px 0">Équipe visiteuse</h3>
         <div class="row"><input id="tAname" style="flex:1" placeholder="Nom"> <input type="color" id="tAcolor"></div>
         <div class="row" style="margin-top:6px"><img id="tAlogoPv" style="height:48px;display:none;background:#fff;border-radius:6px;padding:2px"> <label class="hint">Logo : <input type="file" accept="image/*" data-logo="away"></label> <button data-act="rmLogo" data-team="away">Retirer</button></div>
+        <input class="clubq" data-club="away" placeholder="🔎 Chercher un club AWBB (nom, ville ou matricule)" autocomplete="off">
+        <div class="clubres" id="clubRes-away"></div>
         <p class="hint">Joueurs : un par ligne, « numéro nom ».</p>
         <textarea id="tAroster"></textarea>
       </div>
@@ -228,7 +242,7 @@
 <!-- Aide -->
 <div class="modal hidden" id="mHelp">
   <div class="card">
-    <h2>Raccourcis clavier</h2>
+    <h2>Raccourcis clavier <span class="hint" id="verTxt"></span></h2>
     <table class="keys">
       <tr><td><kbd>Espace</kbd></td><td>Démarrer / arrêter le chrono (le 24 suit)</td></tr>
       <tr><td><kbd>V</kbd> / <kbd>B</kbd></td><td>Remettre le chrono des tirs à 24 / 14</td></tr>
@@ -249,6 +263,7 @@
 </div>
 
 <div id="toast"></div>
+<!--CLUBS_DATA-->
 
 <script>
 'use strict';
@@ -271,6 +286,10 @@ const BASE_CFG = {
   gameOnShot:true, playersOnMain:true, scaleMode:'fit', volume:0.8
 };
 const STORE_KEY = 'marquoir-basket-v1';
+const APP_VERSION = '__APP_VERSION__'.startsWith('__') ? 'dev' : '__APP_VERSION__';
+const APP_BUILD = Number('__APP_BUILD__') || 0;
+const SITE = 'https://lammensmichel.github.io/marquoir-basket/';
+const CLUBS_BASE = location.protocol==='https:' ? new URL('clubs/', location.href).href : SITE+'clubs/';
 
 function newTeam(name, color){ return {name, color, score:0, fouls:{}, to:{}, toL2:0, players:[]}; }
 function defaultState(){
@@ -540,6 +559,89 @@ function parseRoster(txt, old){
 }
 const pendingLogo={};
 function showLogoPv(t, src){ const el=$(t==='home'?'tHlogoPv':'tAlogoPv'); el.style.display=src?'':'none'; if(src) el.src=src; }
+/* ---------- clubs AWBB : liste + logos intégrés au fichier (hors ligne) ---------- */
+let clubsList=null; const clubHits={home:[],away:[]};
+function embeddedClubs(){
+  const el=document.getElementById('clubsData'); if(!el) return null;
+  try{ const j=JSON.parse(el.textContent); return (j.clubs&&j.clubs.length) ? j.clubs : null; }catch(e){ return null; }
+}
+async function getClubs(){
+  if(clubsList && clubsList.length) return clubsList;
+  clubsList=embeddedClubs();
+  if(clubsList) return clubsList;
+  try{                                   // version sans liste intégrée : on tente en ligne, puis la copie locale
+    const r=await fetch(CLUBS_BASE+'clubs.json',{cache:'no-cache'}); if(!r.ok) throw new Error(r.status);
+    const j=await r.json(); clubsList=j.clubs||j;
+    try{ localStorage.setItem('marquoir-clubs', JSON.stringify(clubsList)); }catch(e){}
+  }catch(e){
+    try{ clubsList=JSON.parse(localStorage.getItem('marquoir-clubs')||'null'); }catch(_){ clubsList=null; }
+  }
+  return clubsList||[];
+}
+const logoSrc = c => !c.logo ? '' : /^data:/.test(c.logo) ? c.logo : CLUBS_BASE+c.logo;
+function norm(s){ return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); }
+function searchClubs(list, q){
+  const words=norm(q).trim().split(/\s+/).filter(Boolean); if(!words.length || norm(q).trim().length<2) return [];
+  return list.filter(c=>{ const h=norm([c.name,c.short,c.city,c.ref].join(' ')); return words.every(w=>h.includes(w)); }).slice(0,12);
+}
+let clubT=0;
+function onClubInput(t, q){
+  clearTimeout(clubT);
+  clubT=setTimeout(async()=>{
+    const box=$('clubRes-'+t);
+    if(norm(q).trim().length<2){ box.innerHTML=''; return; }
+    const list=await getClubs();
+    if(!list.length){ box.innerHTML='<span class="hint">Liste des clubs indisponible : choisissez un logo à la main avec le bouton « Logo ».</span>'; return; }
+    const hits=searchClubs(list,q); clubHits[t]=hits;
+    box.innerHTML = hits.length ? hits.map((c,i)=>`<button data-act="pickClub" data-team="${t}" data-arg="${i}">${c.logo?`<img src="${esc(logoSrc(c))}" alt="">`:''}<span><b>${esc(c.short||c.name)}</b><br><span class="hint">${esc(c.city||'')}${c.ref?' · '+esc(c.ref):''}</span></span></button>`).join('')
+      : '<span class="hint">Aucun club trouvé</span>';
+  }, 150);
+}
+async function pickClub(t, i){
+  const c=clubHits[t][i]; if(!c) return;
+  $(t==='home'?'tHname':'tAname').value=(c.short||c.name).toUpperCase();
+  $('clubRes-'+t).innerHTML=''; document.querySelector(`input[data-club="${t}"]`).value='';
+  if(c.logo){
+    try{ const r=await fetch(logoSrc(c)); if(!r.ok) throw 0; loadLogo(t, await r.blob()); }
+    catch(e){ toast('Logo indisponible : choisissez une image avec le bouton « Logo »'); }
+  } else toast('Pas de logo pour ce club : choisissez une image avec le bouton « Logo »');
+}
+
+/* ---------- mises à jour automatiques ---------- */
+let swWaiting=null, updating=false;
+function showUpdate(html){ const b=$('updBar'); b.innerHTML=html; b.style.display='flex'; }
+function offerSwUpdate(){ showUpdate('🔄 Une nouvelle version est prête. <button class="go" data-act="applyUpdate">Mettre à jour maintenant</button><span class="hint">Le match en cours est conservé ; rouvrez ensuite les écrans.</span>'); }
+function applyUpdate(){
+  if(game.running){ toast('Arrêtez d\'abord le chrono'); return; }
+  if(!swWaiting) return;
+  updating=true; save(); swWaiting.postMessage('skipWaiting');
+}
+async function checkRemoteVersion(){
+  if(!navigator.onLine) return;
+  try{
+    const j=await (await fetch(SITE+'version.json',{cache:'no-store'})).json();
+    if(j.build > APP_BUILD) showUpdate(`🔄 Nouvelle version ${esc(j.version)} disponible (vous avez la ${esc(APP_VERSION)}). <a href="${SITE}" target="_blank" rel="noopener">Télécharger</a><span class="hint">— ou installez l'application depuis cette page : elle se mettra à jour toute seule.</span>`);
+  }catch(e){}
+}
+function setupUpdates(){
+  if(window.isSecureContext && location.protocol!=='file:' && 'serviceWorker' in navigator){
+    navigator.serviceWorker.register('sw.js').then(reg=>{
+      const ctl=()=>navigator.serviceWorker.controller;
+      if(reg.waiting && ctl()){ swWaiting=reg.waiting; offerSwUpdate(); }
+      reg.addEventListener('updatefound',()=>{
+        const w=reg.installing; if(!w) return;
+        w.addEventListener('statechange',()=>{ if(w.state==='installed' && ctl()){ swWaiting=w; offerSwUpdate(); } });
+      });
+      setInterval(()=>{ if(navigator.onLine) reg.update().catch(()=>{}); }, 30*60000);
+      addEventListener('online',()=>reg.update().catch(()=>{}));
+    }).catch(()=>{});
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(updating) location.reload(); });
+  } else if(location.protocol==='file:' && APP_BUILD>0){
+    checkRemoteVersion(); setInterval(checkRemoteVersion, 60*60000);
+    addEventListener('online', checkRemoteVersion);
+  }
+}
+
 function loadLogo(t, file){
   if(!file) return;
   const rd=new FileReader();
@@ -925,6 +1027,8 @@ document.addEventListener('click', e=>{
     case 'newMatch': newMatch(); break;
     case 'closeModal': closeModal(); break;
     case 'applySettings': applySettings(); break;
+    case 'pickClub': pickClub(t, +arg); break;
+    case 'applyUpdate': applyUpdate(); break;
     case 'rmLogo': pendingLogo[t]=''; showLogoPv(t,''); break;
     case 'toggleGame': toggleGame(); break;
     case 'adjGame': adjGame(+arg); break;
@@ -952,6 +1056,7 @@ document.addEventListener('contextmenu', e=>{
   e.preventDefault(); playerFoul(b.dataset.team, +b.dataset.arg, -1);
 });
 $('sPreset').addEventListener('change', applyPreset);
+document.querySelectorAll('input[data-club]').forEach(i=>i.addEventListener('input',()=>onClubInput(i.dataset.club, i.value)));
 document.querySelectorAll('input[data-logo]').forEach(i=>i.addEventListener('change',()=>loadLogo(i.dataset.logo, i.files[0])));
 $('setGame').addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); setGame(); $('setGame').blur(); } e.stopPropagation(); });
 document.addEventListener('keydown', e=>{
@@ -979,7 +1084,7 @@ document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState=
 /* ---------- démarrage ---------- */
 if(load()){ addLog('Match restauré (chronos arrêtés)'); toast('Match en cours restauré'); }
 else addLog('Prêt — ⚙ Réglages pour les équipes et les joueurs');
-buildTeams(); startTicker(); keepAwake();
+buildTeams(); startTicker(); keepAwake(); setupUpdates(); $('verTxt').textContent='version '+APP_VERSION;
 </script>
 </body>
 </html>
