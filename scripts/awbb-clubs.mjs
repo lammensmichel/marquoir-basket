@@ -56,5 +56,9 @@ for (const c of list) {
   if (club.name) clubs.push(club);
 }
 clubs.sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-fs.writeFileSync(path.join(dir, 'clubs.json'), JSON.stringify({ updated: new Date().toISOString().slice(0, 10), source: 'awbb.be', clubs }, null, 1));
+// La date ne change que si la liste a vraiment changé (sinon pas de nouvelle version publiée)
+const file = path.join(dir, 'clubs.json');
+let updated = new Date().toISOString().slice(0, 10);
+try { const old = JSON.parse(fs.readFileSync(file, 'utf8')); if (JSON.stringify(old.clubs) === JSON.stringify(clubs)) updated = old.updated; } catch {}
+fs.writeFileSync(file, JSON.stringify({ updated, source: 'awbb.be', clubs }, null, 1));
 console.log(`${clubs.length} clubs, ${ok} logos enregistrés dans clubs/`);

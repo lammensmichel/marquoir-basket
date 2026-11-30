@@ -1,0 +1,6423 @@
+{
+ "updated": "2026-11-30",
+ "source": "awbb.be",
+ "clubs": [
+  {
+   "id": 1245,
+   "ref": "999148",
+   "name": "56Erss",
+   "short": "56Erss",
+   "city": "Wanfercée-baulet",
+   "src": "/uploads/club1245/club_ref_148.png",
+   "logo": "logos/1245.png"
+  },
+  {
+   "id": 19895,
+   "ref": "2506",
+   "name": "A. Basket Pepinster",
+   "short": "A. Basket Pepinster",
+   "city": "Pepinster",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19786,
+   "ref": "1660",
+   "name": "A.M.P.Basket Bruxelles",
+   "short": "A.M.P.Basket Bruxelles",
+   "city": "Kampenhout",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19971,
+   "ref": "1529",
+   "name": "A.R.Ath",
+   "short": "A.R.Ath",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1460,
+   "ref": "2543",
+   "name": "A.S. Haren",
+   "short": "A.S. Haren",
+   "city": "Haren",
+   "src": "/uploads/club1460/club_ref_2543.png",
+   "logo": "logos/1460.png"
+  },
+  {
+   "id": 19788,
+   "ref": "1348",
+   "name": "A.S.A.28 BBC",
+   "short": "A.S.A.28 BBC",
+   "city": "Bruxelles (laeken)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19942,
+   "ref": "2578",
+   "name": "A.S.Flawinnoiseam",
+   "short": "A.S.Flawinnoiseam",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19756,
+   "ref": "2421",
+   "name": "A.S.P.U.B.Bruxelles",
+   "short": "A.S.P.U.B.Bruxelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19893,
+   "ref": "2512",
+   "name": "A.S.Remicourt e",
+   "short": "A.S.Remicourt e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19762,
+   "ref": "2369",
+   "name": "A.S.U.B.Asbl",
+   "short": "A.S.U.B.Asbl",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233660,
+   "ref": "1210",
+   "name": "AB Inbev Leuven Bears",
+   "short": "AB Inbev Leuven Bears",
+   "city": "Kessel-Lo",
+   "src": "uploads/club233660/stella-artois-leuven-bears-b.png",
+   "logo": "logos/233660.png"
+  },
+  {
+   "id": 1331,
+   "ref": "1232",
+   "name": "ABC B Péronnes",
+   "short": "ABC B Péronnes",
+   "city": "Péronnes-lez-binche",
+   "src": "uploads/club1331/abc-peronnes.jpg",
+   "logo": "logos/1331.png"
+  },
+  {
+   "id": 19865,
+   "ref": "1856",
+   "name": "Abc Beyne",
+   "short": "Abc Beyne",
+   "city": "Soumagne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1414,
+   "ref": "1953",
+   "name": "ABC Temploux",
+   "short": "ABC Temploux",
+   "city": "Assesse",
+   "src": "uploads/club1414/abc-temploux.jpg",
+   "logo": "logos/1414.png"
+  },
+  {
+   "id": 1491,
+   "ref": "2670",
+   "name": "ABCDE",
+   "short": "ABCDE",
+   "city": "Bruxelles",
+   "src": "uploads/club1491/awbb-png_2.png",
+   "logo": "logos/1491.png"
+  },
+  {
+   "id": 263104,
+   "ref": "785",
+   "name": "ABO LDP Donza",
+   "short": "ABO LDP Donza",
+   "city": "Temse",
+   "src": "uploads/club263104/ldp-donza-a.jpg",
+   "logo": "logos/263104.png"
+  },
+  {
+   "id": 1427,
+   "ref": "2261",
+   "name": "AC Gilly",
+   "short": "AC Gilly",
+   "city": "Gilly (charleroi)",
+   "src": "uploads/club1427/logo-ac-gilly.jpg",
+   "logo": "logos/1427.png"
+  },
+  {
+   "id": 19761,
+   "ref": "2375",
+   "name": "Acacias T.Bruxelles",
+   "short": "Acacias T.Bruxelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19810,
+   "ref": "2108",
+   "name": "Aclots Nivelles",
+   "short": "Aclots Nivelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19787,
+   "ref": "1819",
+   "name": "Aera Castors",
+   "short": "Aera Castors",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1321,
+   "ref": "1096",
+   "name": "Albert Declerck Jesyl Basket",
+   "short": "AD Jesyl BC",
+   "city": "Grivegnée",
+   "src": "uploads/club1321/258778069-4501947826559573-3570942846457200280-n.jpg",
+   "logo": "logos/1321.png"
+  },
+  {
+   "id": 19887,
+   "ref": "2534",
+   "name": "All Stars Awans e",
+   "short": "All Stars Awans e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1367,
+   "ref": "1555",
+   "name": "Alliance Flémalle",
+   "short": "Alliance Flémalle",
+   "city": "Awirs",
+   "src": "uploads/club1367/logo-alliance.jpg",
+   "logo": "logos/1367.png"
+  },
+  {
+   "id": 19791,
+   "ref": "1883",
+   "name": "Am.Sp.St.Augustin",
+   "short": "Am.Sp.St.Augustin",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1353,
+   "ref": "1401",
+   "name": "Amay Féminin BC",
+   "short": "Amay Féminin BC",
+   "city": "Amay",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19854,
+   "ref": "2004",
+   "name": "Amicale Athenee BC Dis",
+   "short": "Amicale Athenee BC Dis",
+   "city": "Andrimont",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1416,
+   "ref": "1981",
+   "name": "Amicale Athénée Jupille",
+   "short": "Amicale Athénée Jupille",
+   "city": "Dolembreux",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1283,
+   "ref": "709",
+   "name": "Amicale Basket Club Waremme",
+   "short": "ABC Waremme",
+   "city": "Waremme",
+   "src": "/uploads/club1283/club_ref_709.png",
+   "logo": "logos/1283.png"
+  },
+  {
+   "id": 19871,
+   "ref": "706",
+   "name": "Amicale Liers",
+   "short": "Amicale Liers",
+   "city": "Fexhe-slins",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19881,
+   "ref": "2582",
+   "name": "Amicale Sportive Awans",
+   "short": "Amicale Sportive Awans",
+   "city": "Awans",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263118,
+   "ref": "2595",
+   "name": "Amon Jeugd Gentson",
+   "short": "Amon Jeugd Gentson",
+   "city": "Mariakerke (Gent)",
+   "src": "uploads/club263118/amon-jeugd-gentson.png",
+   "logo": "logos/263118.png"
+  },
+  {
+   "id": 1422,
+   "ref": "2187",
+   "name": "Andenne Basket",
+   "short": "Andenne Basket",
+   "city": "Andenne",
+   "src": "/uploads/club1422/club_ref_2187.png",
+   "logo": "logos/1422.png"
+  },
+  {
+   "id": 1511,
+   "ref": "202187",
+   "name": "Andenne Basket",
+   "short": "Andenne Basket",
+   "city": "Warêt l'Evêque",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19946,
+   "ref": "1667",
+   "name": "Andenne Continental",
+   "short": "Andenne Continental",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1424,
+   "ref": "2204",
+   "name": "Anderlecht Basketball",
+   "short": "Anderlecht BB",
+   "city": "Groot-bijgaarden",
+   "src": "uploads/club1424/2204-anderlecht-basketball.jpeg",
+   "logo": "logos/1424.png"
+  },
+  {
+   "id": 1226,
+   "ref": "17",
+   "name": "Anderlecht BB",
+   "short": "Anderlecht BB",
+   "city": "Sint-Pieters-Leeuw",
+   "src": "uploads/club1226/0017-anderlecht-bb.png",
+   "logo": "logos/1226.png"
+  },
+  {
+   "id": 1382,
+   "ref": "1628",
+   "name": "Angleur Printability BC",
+   "short": "Angleur Printability BC",
+   "city": "Herstal",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233657,
+   "ref": "71",
+   "name": "Antwerp Giants",
+   "short": "Antwerp Giants",
+   "city": "Merksem",
+   "src": "uploads/club233657/71-antwerp.png",
+   "logo": "logos/233657.png"
+  },
+  {
+   "id": 263114,
+   "ref": "7000",
+   "name": "Arbitres BVL",
+   "short": "Arbitres BVL",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19819,
+   "ref": "2127",
+   "name": "Arena Wemmel",
+   "short": "Arena Wemmel",
+   "city": "Wemmel",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1279,
+   "ref": "619",
+   "name": "Argentine BBC",
+   "short": "Argentine BBC",
+   "city": "Rixensart",
+   "src": "uploads/club1279/argentine-bc.jpg",
+   "logo": "logos/1279.png"
+  },
+  {
+   "id": 1292,
+   "ref": "891",
+   "name": "AS Mazy-Spy",
+   "short": "AS Mazy-Spy",
+   "city": "Bossière",
+   "src": "uploads2/0891-as-mazy-spy.png",
+   "logo": "logos/1292.png"
+  },
+  {
+   "id": 1413,
+   "ref": "1949",
+   "name": "ASA Saint-Hubert Boitsfort",
+   "short": "ASA Saint-Hubert Boitsfort",
+   "city": "Watermael Boitsfort",
+   "src": "uploads/club1413/1949-asa-st-hubert-boitsfort.png",
+   "logo": "logos/1413.png"
+  },
+  {
+   "id": 19823,
+   "ref": "2586",
+   "name": "Ascel Bbl C Brt",
+   "short": "Ascel Bbl C Brt",
+   "city": "Strombeek-bever",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1287,
+   "ref": "836",
+   "name": "Ass.Sp.St.Augustin",
+   "short": "Ass.Sp.St.Augustin",
+   "city": "Forest",
+   "src": "uploads/club1287/logo-ass-sp-st-augustin.png",
+   "logo": "logos/1287.png"
+  },
+  {
+   "id": 262817,
+   "ref": "2715",
+   "name": "Association Sportive Quievrainoise",
+   "short": "Association Sportive Quievrainoise",
+   "city": "Boussu",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263093,
+   "ref": "6000",
+   "name": "Assurance Joueurs BNT AWBB",
+   "short": "Assu BNT",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1397,
+   "ref": "1759",
+   "name": "Aste Kain",
+   "short": "Aste Kain",
+   "city": "Kain",
+   "src": "uploads/club1397/1759-aste-kain.jpg",
+   "logo": "logos/1397.png"
+  },
+  {
+   "id": 263124,
+   "ref": "2736",
+   "name": "Asteras Brussels",
+   "short": "Asteras",
+   "city": "Bruxelles",
+   "src": "uploads/club263124/asteras.png",
+   "logo": "logos/263124.png"
+  },
+  {
+   "id": 19814,
+   "ref": "1966",
+   "name": "Asub Etterbeek",
+   "short": "Asub Etterbeek",
+   "city": "Wezembeek-oppem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1439,
+   "ref": "2392",
+   "name": "Athena Awans",
+   "short": "Athena Awans",
+   "city": "Hognoul",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263137,
+   "ref": "2742",
+   "name": "Athentia SC",
+   "short": "Athentia SC",
+   "city": "Uccle",
+   "src": "uploads/club263137/2742-bc-athentia.png",
+   "logo": "logos/263137.png"
+  },
+  {
+   "id": 1480,
+   "ref": "2646",
+   "name": "Athletic BC Brussels",
+   "short": "Athletic BC Brussels",
+   "city": "Bruxelles",
+   "src": "uploads/club1480/athletic-bc.png",
+   "logo": "logos/1480.png"
+  },
+  {
+   "id": 233175,
+   "ref": "2693",
+   "name": "Athletic Reform Program",
+   "short": "Athletic Reform Program",
+   "city": "Bruxelles (schaerbeek)",
+   "src": "/uploads/club233175/club_ref_2693.png",
+   "logo": "logos/233175.png"
+  },
+  {
+   "id": 19835,
+   "ref": "2620",
+   "name": "Atlas Basket Club",
+   "short": "Atlas Basket Club",
+   "city": "Laeken",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263135,
+   "ref": "2740",
+   "name": "Atlas Brussels Basketball Academy",
+   "short": "Atlas Brussels BB Academy",
+   "city": "Bruxelles",
+   "src": "uploads/club263135/2740-atlas-academy.jpg",
+   "logo": "logos/263135.png"
+  },
+  {
+   "id": 19837,
+   "ref": "2673",
+   "name": "Atomia Brussels Jeunes",
+   "short": "Atomia Brussels Jeunes",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19753,
+   "ref": "521",
+   "name": "Atomics",
+   "short": "Atomics",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19866,
+   "ref": "1119",
+   "name": "Aurore Thier",
+   "short": "Aurore Thier",
+   "city": "Liège 2",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263130,
+   "ref": "5049",
+   "name": "Avanti Brugge 2015",
+   "short": "Avanti Brugge 2015",
+   "city": "Brugge",
+   "src": "uploads/club263130/5049-avantu-brugge.png",
+   "logo": "logos/263130.png"
+  },
+  {
+   "id": 19770,
+   "ref": "2528",
+   "name": "Avenir BC Tubize",
+   "short": "Avenir BC Tubize",
+   "city": "Braine-l'alleud",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1513,
+   "ref": "2333",
+   "name": "Avenir Cuesmes",
+   "short": "Avenir Cuesmes",
+   "city": "Frameries",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1432,
+   "ref": "2316",
+   "name": "Avenir Evere BC",
+   "short": "Avenir Evere BC",
+   "city": "Schaerbeek",
+   "src": "uploads/club1432/logo-evere-bc.jpg",
+   "logo": "logos/1432.png"
+  },
+  {
+   "id": 1250,
+   "ref": "196",
+   "name": "Avenir Jupille",
+   "short": "Avenir Jupille",
+   "city": "Liège",
+   "src": "uploads/club1250/logo-avenir-jupille.jpg",
+   "logo": "logos/1250.png"
+  },
+  {
+   "id": 19913,
+   "ref": "475",
+   "name": "Avenir Namur",
+   "short": "Avenir Namur",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19907,
+   "ref": "2633",
+   "name": "Ay-Yildizerstal BC",
+   "short": "Ay-Yildizerstal BC",
+   "city": "Herstal",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1475,
+   "ref": "2631",
+   "name": "B Genappe Lothier",
+   "short": "B Genappe Lothier",
+   "city": "Vieux-genappe",
+   "src": "/uploads/club1475/club_ref_2631.png",
+   "logo": "logos/1475.png"
+  },
+  {
+   "id": 1350,
+   "ref": "1375",
+   "name": "B.B.C Braine-Le-Château",
+   "short": "B.B.C Braine-Le-Château",
+   "city": "Braine-Le-Château",
+   "src": "uploads/club1350/1375-bbc-braine-le-chateau.png",
+   "logo": "logos/1350.png"
+  },
+  {
+   "id": 1313,
+   "ref": "1047",
+   "name": "B.B.C.Leuze",
+   "short": "B.B.C.Leuze",
+   "city": "Leuze-en-hainaut",
+   "src": "uploads/club1313/1047-bbc-leuze.png",
+   "logo": "logos/1313.png"
+  },
+  {
+   "id": 19760,
+   "ref": "2397",
+   "name": "B.B.Wemmel",
+   "short": "B.B.Wemmel",
+   "city": "Wemmel",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263145,
+   "ref": "1170",
+   "name": "B.C. Gems Diepenbeek",
+   "short": "B.C. Gems Diepenbeek",
+   "city": "",
+   "src": "uploads/club263145/bc-gems-diepenbeek.png",
+   "logo": "logos/263145.png"
+  },
+  {
+   "id": 1451,
+   "ref": "2500",
+   "name": "B.C. L'9 Flénu-Frameries",
+   "short": "B.C. L'9 Flénu-Frameries",
+   "city": "La Bouverie",
+   "src": "uploads/club1451/image_2.jpeg",
+   "logo": "logos/1451.png"
+  },
+  {
+   "id": 19789,
+   "ref": "1756",
+   "name": "B.C. Lillois",
+   "short": "B.C. Lillois",
+   "city": "Braine-l'alleud",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19953,
+   "ref": "1334",
+   "name": "B.C.Asperule Arlon",
+   "short": "B.C.Asperule Arlon",
+   "city": "Arlon",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20010,
+   "ref": "2495",
+   "name": "B.C.Bois D'Hainet",
+   "short": "B.C.Bois D'Hainet",
+   "city": "Bellecourt",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19918,
+   "ref": "1457",
+   "name": "B.C.Couvinois",
+   "short": "B.C.Couvinois",
+   "city": "Nismes",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19982,
+   "ref": "1022",
+   "name": "B.C.Fleurus",
+   "short": "B.C.Fleurus",
+   "city": "Fleurus",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19993,
+   "ref": "1145",
+   "name": "B.C.Houdeng",
+   "short": "B.C.Houdeng",
+   "city": "Houdeng-goegnies",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19924,
+   "ref": "2513",
+   "name": "B.C.Keumieeam",
+   "short": "B.C.Keumieeam",
+   "city": "Keumiée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19948,
+   "ref": "2568",
+   "name": "B.C.Libinux",
+   "short": "B.C.Libinux",
+   "city": "Transinne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19757,
+   "ref": "2418",
+   "name": "B.C.P17 Anderlecht",
+   "short": "B.C.P17 Anderlecht",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19861,
+   "ref": "1572",
+   "name": "B.C.Remicourt",
+   "short": "B.C.Remicourt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19933,
+   "ref": "2243",
+   "name": "B.C.Sixters Bonneville",
+   "short": "B.C.Sixters Bonneville",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19962,
+   "ref": "1394",
+   "name": "B.C.Tournai",
+   "short": "B.C.Tournai",
+   "city": "Tournai",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1455,
+   "ref": "2518",
+   "name": "B.C.U.Ganshoren",
+   "short": "B.C.U.Ganshoren",
+   "city": "Berchem-Ste-Agathe",
+   "src": "uploads/club1455/2518-bcu-ganshoren.jpeg",
+   "logo": "logos/1455.png"
+  },
+  {
+   "id": 19855,
+   "ref": "1172",
+   "name": "B.C.Vivegnis",
+   "short": "B.C.Vivegnis",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19972,
+   "ref": "2637",
+   "name": "B.E.L. Chapellet",
+   "short": "B.E.L. Chapellet",
+   "city": "Mont-sainte-aldegonde",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1478,
+   "ref": "2640",
+   "name": "B55 Academy XL",
+   "short": "B55 Academy XL",
+   "city": "Ixelles",
+   "src": "uploads/club1478/2640-b55-academy-xl.PNG",
+   "logo": "logos/1478.png"
+  },
+  {
+   "id": 19769,
+   "ref": "2529",
+   "name": "Bad Boys De Rhoder",
+   "short": "Bad Boys De Rhoder",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1284,
+   "ref": "763",
+   "name": "Balai Uccle BBC",
+   "short": "Balai Uccle BBC",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263160,
+   "ref": "2749",
+   "name": "Ballers",
+   "short": "Ballers",
+   "city": "Marcinelle",
+   "src": "uploads/club263160/ballers-logo-fond-blanc.jpg",
+   "logo": "logos/263160.png"
+  },
+  {
+   "id": 19771,
+   "ref": "2525",
+   "name": "Banque Nationale De Be",
+   "short": "Banque Nationale De Be",
+   "city": "Evere",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19886,
+   "ref": "2537",
+   "name": "Barthelemy BC e",
+   "short": "Barthelemy BC e",
+   "city": "Liège",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19778,
+   "ref": "2479",
+   "name": "Basket 2000 Waterloo",
+   "short": "Basket 2000 Waterloo",
+   "city": "Anderlecht",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 256061,
+   "ref": "2710",
+   "name": "Basket Academy Villers-la-Ville",
+   "short": "Basket Academy VLV",
+   "city": "Marbais",
+   "src": "uploads2/2710-basket-academy-villers-la-ville.png",
+   "logo": "logos/256061.png"
+  },
+  {
+   "id": 19940,
+   "ref": "2634",
+   "name": "Basket Ball Sombreffe",
+   "short": "Basket Ball Sombreffe",
+   "city": "Sombreffe",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19989,
+   "ref": "2334",
+   "name": "Basket Brainois 1990",
+   "short": "Basket Brainois 1990",
+   "city": "Braine-le-comte",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19774,
+   "ref": "2521",
+   "name": "Basket Cles Bruxelles",
+   "short": "Basket Cles Bruxelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 248480,
+   "ref": "2704",
+   "name": "Basket Club Charleroi",
+   "short": "Basket Club Charleroi",
+   "city": "Marcinelle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263156,
+   "ref": "2746",
+   "name": "Basket Club Crisnée",
+   "short": "BC Crisnée",
+   "city": "Awans",
+   "src": "uploads/club263156/2746-bc-crisnee.jpg",
+   "logo": "logos/263156.png"
+  },
+  {
+   "id": 263100,
+   "ref": "927",
+   "name": "Basket Club Eagles St-Léger",
+   "short": "BC E St-Léger",
+   "city": "Châtillon",
+   "src": "uploads/club263100/logo-bc-e-st-l-ger.jpg",
+   "logo": "logos/263100.png"
+  },
+  {
+   "id": 255977,
+   "ref": "2706",
+   "name": "Basket Club Foxes Léglise",
+   "short": "Basket Club Foxes Léglise",
+   "city": "Leglise",
+   "src": "/uploads/club255977/club_ref_2706.png",
+   "logo": "logos/255977.png"
+  },
+  {
+   "id": 1363,
+   "ref": "1479",
+   "name": "Basket Club Genappe Lothier",
+   "short": "Genappe Lothier",
+   "city": "Bousval",
+   "src": "uploads2/1479-bc-genappe-lothier.png",
+   "logo": "logos/1363.png"
+  },
+  {
+   "id": 1243,
+   "ref": "145",
+   "name": "Basket Club Maccabi Charleroi",
+   "short": "Maccabi Charleroi",
+   "city": "Roux",
+   "src": "/uploads/club1243/club_ref_145.png",
+   "logo": "logos/1243.png"
+  },
+  {
+   "id": 263149,
+   "ref": "2745",
+   "name": "Basket Club Messancy",
+   "short": "BC Messancy",
+   "city": "Messancy",
+   "src": "uploads/club263149/2745-bc-messancy.jpeg",
+   "logo": "logos/263149.png"
+  },
+  {
+   "id": 19988,
+   "ref": "2520",
+   "name": "Basket Club Peronnes",
+   "short": "Basket Club Peronnes",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1442,
+   "ref": "2417",
+   "name": "Basket Club Sombreffe",
+   "short": "BC Sombreffe",
+   "city": "Jemeppe sur Sambre",
+   "src": "uploads/club1442/2417-bc-sombreffe.jpg",
+   "logo": "logos/1442.png"
+  },
+  {
+   "id": 240716,
+   "ref": "2702",
+   "name": "Basket Club Soumagne",
+   "short": "Basket Club Soumagne",
+   "city": "Grivegnée",
+   "src": "/uploads/club240716/club_ref_2702.png",
+   "logo": "logos/240716.png"
+  },
+  {
+   "id": 240547,
+   "ref": "2700",
+   "name": "Basket Club Verlaine",
+   "short": "Basket Club Verlaine",
+   "city": "Verlaine",
+   "src": "uploads/logo-basket-club-verlaine.jpg",
+   "logo": "logos/240547.png"
+  },
+  {
+   "id": 1314,
+   "ref": "1052",
+   "name": "Basket Entité Courcelles",
+   "short": "Basket Entité Courcelles",
+   "city": "Courcelles",
+   "src": "/uploads/club1314/club_ref_1052.png",
+   "logo": "logos/1314.png"
+  },
+  {
+   "id": 1410,
+   "ref": "1906",
+   "name": "Basket Féminin Montagnard",
+   "short": "BF Montagnard",
+   "city": "Montigny-le-tilleul",
+   "src": "/uploads/club1410/club_ref_1906.png",
+   "logo": "logos/1410.png"
+  },
+  {
+   "id": 1494,
+   "ref": "2674",
+   "name": "Basket Kids Fontaine",
+   "short": "Basket Kids Fontaine",
+   "city": "Ransart",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263109,
+   "ref": "1438",
+   "name": "Basket Lummen",
+   "short": "Basket Lummen",
+   "city": "Lummen",
+   "src": "uploads/club263109/basket-lummen-a.png",
+   "logo": "logos/263109.png"
+  },
+  {
+   "id": 1415,
+   "ref": "1969",
+   "name": "Basket Namur Capitale",
+   "short": "Basket Namur Capitale",
+   "city": "Saint-Servais",
+   "src": "uploads/club1415/basket-namur-capital-nouveau.png",
+   "logo": "logos/1415.png"
+  },
+  {
+   "id": 19880,
+   "ref": "845",
+   "name": "Basket Pontia Club Huy",
+   "short": "Basket Pontia Club Huy",
+   "city": "Engis",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1387,
+   "ref": "1677",
+   "name": "Basket Saint Mard",
+   "short": "Basket Saint Mard",
+   "city": "Saint-Mard",
+   "src": "/uploads/club1387/club_ref_1677.png",
+   "logo": "logos/1387.png"
+  },
+  {
+   "id": 263106,
+   "ref": "1150",
+   "name": "Basket Sijsele",
+   "short": "Basket Sijsele",
+   "city": "Sijsele",
+   "src": "uploads/club263106/basket-sijsele-a.png",
+   "logo": "logos/263106.png"
+  },
+  {
+   "id": 233677,
+   "ref": "2614",
+   "name": "Basket SKT Ieper",
+   "short": "Basket SKT Ieper",
+   "city": "Ieper",
+   "src": "uploads/club233677/basket-skt-ieper-a.jpg",
+   "logo": "logos/233677.png"
+  },
+  {
+   "id": 19784,
+   "ref": "2446",
+   "name": "Basket Team Cosmos Brx",
+   "short": "Basket Team Cosmos Brx",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233684,
+   "ref": "2607",
+   "name": "Basket Team Holstra Wevelgem.",
+   "short": "Basket Team Holstra Wevelgem.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263111,
+   "ref": "2174",
+   "name": "Basket Tongeren",
+   "short": "Basket Tongeren",
+   "city": "Tongeren",
+   "src": "uploads/club263111/basket-tongeren-a.png",
+   "logo": "logos/263111.png"
+  },
+  {
+   "id": 20018,
+   "ref": "2487",
+   "name": "Basket Torhout Wvl",
+   "short": "Basket Torhout Wvl",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233663,
+   "ref": "1422",
+   "name": "Basket Willebroek",
+   "short": "Basket Willebroek",
+   "city": "Willebroek",
+   "src": "uploads/club233663/1422-willebroek.png",
+   "logo": "logos/233663.png"
+  },
+  {
+   "id": 263140,
+   "ref": "1221",
+   "name": "Basket Zonhoven",
+   "short": "Basket Zonhoven",
+   "city": "Zonhoven",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1505,
+   "ref": "2690",
+   "name": "Basketball Brunehaut",
+   "short": "Basketball Brunehaut",
+   "city": "Bléharies",
+   "src": "/uploads/club1505/club_ref_2690.png",
+   "logo": "logos/1505.png"
+  },
+  {
+   "id": 19984,
+   "ref": "2298",
+   "name": "Basketball Fleurus",
+   "short": "Basketball Fleurus",
+   "city": "Fleurus",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1383,
+   "ref": "1630",
+   "name": "Baudets Maurage",
+   "short": "Baudets Maurage",
+   "city": "Obourg",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233678,
+   "ref": "5017",
+   "name": "Bavi Vilvoorde",
+   "short": "Bavi Vilvoorde",
+   "city": "Vilvoorde",
+   "src": "uploads/club233678/bavi-vilvoorde-a.png",
+   "logo": "logos/233678.png"
+  },
+  {
+   "id": 263147,
+   "ref": "2527",
+   "name": "Bazel Sobabee@Den Dulpop",
+   "short": "Bazel Sobabee@Den Dulpop",
+   "city": "",
+   "src": "uploads/club263147/2527-bazel.jpg",
+   "logo": "logos/263147.png"
+  },
+  {
+   "id": 19809,
+   "ref": "1315",
+   "name": "Bb Uccle",
+   "short": "Bb Uccle",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233687,
+   "ref": "1351",
+   "name": "BBC Croonen Lommel",
+   "short": "BBC Croonen Lommel",
+   "city": "Lommel",
+   "src": "uploads/club233687/1351-bbc-croonen.png",
+   "logo": "logos/233687.png"
+  },
+  {
+   "id": 233682,
+   "ref": "1256",
+   "name": "BBC Falco Gent",
+   "short": "BBC Falco Gent",
+   "city": "Lochristi",
+   "src": "uploads/club233682/bbc-falco-gent-a.png",
+   "logo": "logos/233682.png"
+  },
+  {
+   "id": 263139,
+   "ref": "1361",
+   "name": "BBC Garage Wille Hansbeke",
+   "short": "BBC Garage Wille Han",
+   "city": "",
+   "src": "uploads/club263139/logo-1361-bbc-garage-wille-hansbeke.jpg",
+   "logo": "logos/263139.png"
+  },
+  {
+   "id": 233688,
+   "ref": "1852",
+   "name": "BBC Geel",
+   "short": "BBC Geel",
+   "city": "Geel",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19896,
+   "ref": "586",
+   "name": "BBC Hamoir",
+   "short": "BBC Hamoir",
+   "city": "Comblain-la-tour",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263141,
+   "ref": "2462",
+   "name": "BBC Houtem Redwolves",
+   "short": "BBC Houtem Redwolves",
+   "city": "Zottegem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19986,
+   "ref": "2301",
+   "name": "BBC Jumet 2000t",
+   "short": "BBC Jumet 2000t",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19802,
+   "ref": "2283",
+   "name": "BBC Ketje St.Gilles",
+   "short": "BBC Ketje St.Gilles",
+   "city": "Bruxelles (uccle)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19996,
+   "ref": "1237",
+   "name": "BBC La Hestre",
+   "short": "BBC La Hestre",
+   "city": "Morlanwelz",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233683,
+   "ref": "1346",
+   "name": "BBC Latem - De Pinte.",
+   "short": "BBC Latem - De Pinte.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20017,
+   "ref": "1848",
+   "name": "BBC Lauwe Wv",
+   "short": "BBC Lauwe Wv",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19949,
+   "ref": "2473",
+   "name": "BBC Leopards Wellin",
+   "short": "BBC Leopards Wellin",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19976,
+   "ref": "2642",
+   "name": "BBC Ploegsteert",
+   "short": "BBC Ploegsteert",
+   "city": "Ploegsteert",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20014,
+   "ref": "2443",
+   "name": "BBC Quievraint",
+   "short": "BBC Quievraint",
+   "city": "Hensies",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19812,
+   "ref": "2018",
+   "name": "BBC Rixensart",
+   "short": "BBC Rixensart",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233662,
+   "ref": "288",
+   "name": "BBC Sint-Katelijne-Waver .",
+   "short": "BBC Sint-Katelijne-Waver .",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20012,
+   "ref": "2436",
+   "name": "BBC Strepyt",
+   "short": "BBC Strepyt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19843,
+   "ref": "1931",
+   "name": "BBC Tekniko A",
+   "short": "BBC Tekniko A",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19958,
+   "ref": "1643",
+   "name": "BBC Thimeon",
+   "short": "BBC Thimeon",
+   "city": "Pont-à-celles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1433,
+   "ref": "2320",
+   "name": "BBC Tournai",
+   "short": "BBC Tournai",
+   "city": "Vaulx",
+   "src": "uploads/club1433/bbc-tournai.png",
+   "logo": "logos/1433.png"
+  },
+  {
+   "id": 19848,
+   "ref": "1918",
+   "name": "BBC Wihogne",
+   "short": "BBC Wihogne",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19961,
+   "ref": "2549",
+   "name": "BC 2 Haine La Louviere",
+   "short": "BC 2 Haine La Louviere",
+   "city": "La Louvière",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19966,
+   "ref": "2661",
+   "name": "BC Aiseaut",
+   "short": "BC Aiseaut",
+   "city": "Pont-de-loup",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233158,
+   "ref": "2694",
+   "name": "BC Amitié",
+   "short": "BC Amitié",
+   "city": "Bastogne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1374,
+   "ref": "1592",
+   "name": "BC AMLL",
+   "short": "BC AMLL",
+   "city": "La Louvière",
+   "src": "uploads/club1374/1592-bc-amll.png",
+   "logo": "logos/1374.png"
+  },
+  {
+   "id": 263127,
+   "ref": "1696",
+   "name": "BC Asse-Ternat",
+   "short": "BC Asse-Ternat",
+   "city": "",
+   "src": "uploads/club263127/1696-asse-ternat.png",
+   "logo": "logos/263127.png"
+  },
+  {
+   "id": 19793,
+   "ref": "1638",
+   "name": "BC Ath.Roy.Koekelberg",
+   "short": "BC Ath.Roy.Koekelberg",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19910,
+   "ref": "2409",
+   "name": "BC Athenee Dison e",
+   "short": "BC Athenee Dison e",
+   "city": "Andrimont",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1402,
+   "ref": "1803",
+   "name": "BC Athus",
+   "short": "BC Athus",
+   "city": "Aubange",
+   "src": "uploads/club1402/bc-athus.jpg",
+   "logo": "logos/1402.png"
+  },
+  {
+   "id": 1420,
+   "ref": "2110",
+   "name": "BC Auderghem Girls",
+   "short": "BC Auderghem Girls",
+   "city": "Auderghem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20000,
+   "ref": "1330",
+   "name": "BC Avenir Dottignies",
+   "short": "BC Avenir Dottignies",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1316,
+   "ref": "1058",
+   "name": "BC Belleflamme",
+   "short": "BC Belleflamme",
+   "city": "Jupille-sur-meuse",
+   "src": "uploads/club1316/bc-belleflamme.jpg",
+   "logo": "logos/1316.png"
+  },
+  {
+   "id": 1473,
+   "ref": "2623",
+   "name": "BC Bomal",
+   "short": "BC Bomal",
+   "city": "Barvaux-Sur-Ourthe",
+   "src": "uploads/club1473/bbc-bomal.jpg",
+   "logo": "logos/1473.png"
+  },
+  {
+   "id": 1464,
+   "ref": "2555",
+   "name": "BC Boninne",
+   "short": "BC Boninne",
+   "city": "Boninne",
+   "src": "uploads/club1464/2555-bc-boninne.png",
+   "logo": "logos/1464.png"
+  },
+  {
+   "id": 1421,
+   "ref": "2149",
+   "name": "BC Braibant",
+   "short": "BC Braibant",
+   "city": "Braibant",
+   "src": "uploads/club1421/logo-bc-braibant.png",
+   "logo": "logos/1421.png"
+  },
+  {
+   "id": 1447,
+   "ref": "2448",
+   "name": "BC Brainois",
+   "short": "BC Brainois",
+   "city": "Braine-l'alleud",
+   "src": "uploads/club1447/bc-brainois.png",
+   "logo": "logos/1447.png"
+  },
+  {
+   "id": 1497,
+   "ref": "2679",
+   "name": "BC Bressoux",
+   "short": "BC Bressoux",
+   "city": "Grivegnée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1278,
+   "ref": "599",
+   "name": "BC Ceba Enghien",
+   "short": "BC Ceba Enghien",
+   "city": "Rebecq",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 262789,
+   "ref": "2713",
+   "name": "BC Centre Gaume",
+   "short": "BC Centre Gaume",
+   "city": "Etalle",
+   "src": "uploads/club262789/bc-centre-gaume_1.jpg",
+   "logo": "logos/262789.png"
+  },
+  {
+   "id": 1373,
+   "ref": "1589",
+   "name": "BC Centre Gaume Tintigny",
+   "short": "BC Centre Gaume Tintigny",
+   "city": "Tintigny",
+   "src": "/uploads/club1373/club_ref_1589.png",
+   "logo": "logos/1373.png"
+  },
+  {
+   "id": 19967,
+   "ref": "1471",
+   "name": "BC Centre Manage",
+   "short": "BC Centre Manage",
+   "city": "Manage",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19991,
+   "ref": "2042",
+   "name": "BC Centre Managet",
+   "short": "BC Centre Managet",
+   "city": "Manage",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19776,
+   "ref": "2430",
+   "name": "BC Centrum-West Molenb",
+   "short": "BC Centrum-West Molenb",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19983,
+   "ref": "1238",
+   "name": "BC Chatelet",
+   "short": "BC Chatelet",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1361,
+   "ref": "1459",
+   "name": "BC Cheratte",
+   "short": "BC Cheratte",
+   "city": "Cheratte",
+   "src": "uploads/club1361/logo-cheratte-1.jpeg",
+   "logo": "logos/1361.png"
+  },
+  {
+   "id": 19899,
+   "ref": "2632",
+   "name": "BC Constitution e",
+   "short": "BC Constitution e",
+   "city": "Liège 2",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19904,
+   "ref": "2323",
+   "name": "BC Dalhem e",
+   "short": "BC Dalhem e",
+   "city": "Loncin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1291,
+   "ref": "887",
+   "name": "BC Écaussinnes",
+   "short": "BC Écaussinnes",
+   "city": "Ecaussinnes",
+   "src": "uploads/club1291/ecaussines.jpg",
+   "logo": "logos/1291.png"
+  },
+  {
+   "id": 19931,
+   "ref": "2346",
+   "name": "BC Eclair Iata Namur",
+   "short": "BC Eclair Iata Namur",
+   "city": "Malonne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1436,
+   "ref": "2352",
+   "name": "BC École Européenne",
+   "short": "BC École Européenne",
+   "city": "Ixelles",
+   "src": "/uploads/club1436/club_ref_2352.png",
+   "logo": "logos/1436.png"
+  },
+  {
+   "id": 19758,
+   "ref": "890",
+   "name": "BC Education Bruxelles",
+   "short": "BC Education Bruxelles",
+   "city": "Anderlecht",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1500,
+   "ref": "2683",
+   "name": "Bc Elite",
+   "short": "Bc Elite",
+   "city": "Lede",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1428,
+   "ref": "2262",
+   "name": "BC Elouges Dour Entité",
+   "short": "BC Elouges Dour Entité",
+   "city": "Elouges",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19957,
+   "ref": "2608",
+   "name": "BC Entité Courcelles",
+   "short": "BC Entité Courcelles",
+   "city": "Trazegnies",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19767,
+   "ref": "955",
+   "name": "BC Etoile P1 Anderlech",
+   "short": "BC Etoile P1 Anderlech",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1356,
+   "ref": "1424",
+   "name": "BC Feluy-Obaix Seneffe",
+   "short": "BC Feluy-Obaix Seneffe",
+   "city": "Seneffe",
+   "src": "/uploads/club1356/club_ref_1424.png",
+   "logo": "logos/1356.png"
+  },
+  {
+   "id": 1437,
+   "ref": "2360",
+   "name": "BC Féminin Quaregnon",
+   "short": "BC Féminin Quaregnon",
+   "city": "Hornu",
+   "src": "/uploads/club1437/club_ref_2360.png",
+   "logo": "logos/1437.png"
+  },
+  {
+   "id": 1477,
+   "ref": "2639",
+   "name": "BC Fernelmont",
+   "short": "BC Fernelmont",
+   "city": "Fernelmont",
+   "src": "/uploads/club1477/club_ref_2639.png",
+   "logo": "logos/1477.png"
+  },
+  {
+   "id": 19902,
+   "ref": "2348",
+   "name": "BC Flemalle Bis Dames",
+   "short": "BC Flemalle Bis Dames",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1482,
+   "ref": "2650",
+   "name": "BC Floreffe",
+   "short": "BC Floreffe",
+   "city": "Tamines",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1398,
+   "ref": "1776",
+   "name": "BC Florenville",
+   "short": "BC Florenville",
+   "city": "Chiny",
+   "src": "uploads/club1398/bc-florenville.png",
+   "logo": "logos/1398.png"
+  },
+  {
+   "id": 19968,
+   "ref": "2658",
+   "name": "BC FontaineT",
+   "short": "BC FontaineT",
+   "city": "Lobbes",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1407,
+   "ref": "1861",
+   "name": "BC Fraire-Philippeville",
+   "short": "BC Fraire-Philippeville",
+   "city": "Fraire",
+   "src": "/uploads/club1407/club_ref_1861.png",
+   "logo": "logos/1407.png"
+  },
+  {
+   "id": 1342,
+   "ref": "1326",
+   "name": "Bc Franchimont",
+   "short": "Bc Franchimont",
+   "city": "Verviers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19926,
+   "ref": "2508",
+   "name": "BC Gedinneam",
+   "short": "BC Gedinneam",
+   "city": "Gedinne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1270,
+   "ref": "461",
+   "name": "BC Ghlinois",
+   "short": "BC Ghlinois",
+   "city": "Frameries",
+   "src": "uploads/club1270/0461-bc-ghlinois.jpg",
+   "logo": "logos/1270.png"
+  },
+  {
+   "id": 1461,
+   "ref": "2544",
+   "name": "BC Givet-Doische",
+   "short": "BC Givet-Doische",
+   "city": "Doische",
+   "src": "uploads/club1461/logo-bc-givet-doische.png",
+   "logo": "logos/1461.png"
+  },
+  {
+   "id": 19959,
+   "ref": "1340",
+   "name": "BC Gozee",
+   "short": "BC Gozee",
+   "city": "Gozée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263110,
+   "ref": "1518",
+   "name": "BC Guco Lier Vzw",
+   "short": "BC Guco Lier Vzw",
+   "city": "Lier",
+   "src": "uploads/club263110/bc-guco-lier-vzw-a.png",
+   "logo": "logos/263110.png"
+  },
+  {
+   "id": 19990,
+   "ref": "2299",
+   "name": "BC H 2000 Erquelinnes",
+   "short": "BC H 2000 Erquelinnes",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1423,
+   "ref": "2201",
+   "name": "BC Habay",
+   "short": "BC Habay",
+   "city": "Habay",
+   "src": "/uploads/club1423/club_ref_2201.png",
+   "logo": "logos/1423.png"
+  },
+  {
+   "id": 19839,
+   "ref": "2628",
+   "name": "BC Hakoah Bruxelles",
+   "short": "BC Hakoah Bruxelles",
+   "city": "Bruxelles (forest)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1358,
+   "ref": "1432",
+   "name": "BC Hamois",
+   "short": "BC Hamois",
+   "city": "Schaltin",
+   "src": "uploads/club1358/1432-bc-hamois.jpg",
+   "logo": "logos/1358.png"
+  },
+  {
+   "id": 19852,
+   "ref": "1159",
+   "name": "BC Hannut",
+   "short": "BC Hannut",
+   "city": "Hannut",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1431,
+   "ref": "2309",
+   "name": "BC Hannut",
+   "short": "BC Hannut",
+   "city": "Hannut",
+   "src": "/uploads/club1431/club_ref_2309.png",
+   "logo": "logos/1431.png"
+  },
+  {
+   "id": 1492,
+   "ref": "2671",
+   "name": "BC Hensies",
+   "short": "BC Hensies",
+   "city": "Quaregnon",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19872,
+   "ref": "2564",
+   "name": "BC Heusy e",
+   "short": "BC Heusy e",
+   "city": "Heusy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19952,
+   "ref": "2579",
+   "name": "BC Hottonux",
+   "short": "BC Hottonux",
+   "city": "Hotton",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263094,
+   "ref": "2723",
+   "name": "BC Irish",
+   "short": "BC Irish",
+   "city": "Neder Over Hembeek",
+   "src": "uploads/club263094/logo-bc-irish.jpg",
+   "logo": "logos/263094.png"
+  },
+  {
+   "id": 19995,
+   "ref": "2240",
+   "name": "BC Jeunes Chimay",
+   "short": "BC Jeunes Chimay",
+   "city": "Saint-remy (ht.)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1476,
+   "ref": "2636",
+   "name": "BC JS Estaimpuis",
+   "short": "BC JS Estaimpuis",
+   "city": "Estaimpuis",
+   "src": "uploads/club1476/logo-bc-js-estaimpuis.jpg",
+   "logo": "logos/1476.png"
+  },
+  {
+   "id": 20001,
+   "ref": "2483",
+   "name": "BC Jumet La Chapelle",
+   "short": "BC Jumet La Chapelle",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19803,
+   "ref": "2260",
+   "name": "BC Kortenberg",
+   "short": "BC Kortenberg",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1495,
+   "ref": "2676",
+   "name": "BC La Bruyère",
+   "short": "BC La Bruyère",
+   "city": "Bovesse",
+   "src": "uploads/club1495/labruyere.png",
+   "logo": "logos/1495.png"
+  },
+  {
+   "id": 1224,
+   "ref": "8",
+   "name": "BC La Cordiale Irish",
+   "short": "BC La Cordiale Irish",
+   "city": "Ganshoren",
+   "src": "/uploads/club1224/club_ref_8.png",
+   "logo": "logos/1224.png"
+  },
+  {
+   "id": 19981,
+   "ref": "2318",
+   "name": "BC Le Bizett",
+   "short": "BC Le Bizett",
+   "city": "Neerwaasten",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19821,
+   "ref": "2630",
+   "name": "BC Le Pas Uccle",
+   "short": "BC Le Pas Uccle",
+   "city": "Uccle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19815,
+   "ref": "1965",
+   "name": "BC Le Set.",
+   "short": "BC Le Set.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263136,
+   "ref": "2741",
+   "name": "BC Les Potos",
+   "short": "BC Les Potos",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19909,
+   "ref": "2232",
+   "name": "BC Lierneux",
+   "short": "BC Lierneux",
+   "city": "Vielsalm",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1399,
+   "ref": "1779",
+   "name": "BC Lillois",
+   "short": "BC Lillois",
+   "city": "Lillois",
+   "src": "uploads/club1399/1779-bc-lillois.jpg",
+   "logo": "logos/1399.png"
+  },
+  {
+   "id": 1337,
+   "ref": "1279",
+   "name": "BC Malonne",
+   "short": "BC Malonne",
+   "city": "Malonne",
+   "src": "uploads/club1337/bcmalonne-1279.JPG",
+   "logo": "logos/1337.png"
+  },
+  {
+   "id": 1411,
+   "ref": "1907",
+   "name": "BC Marche",
+   "short": "BC Marche",
+   "city": "Aye",
+   "src": "uploads/club1411/bc-marche.jpg",
+   "logo": "logos/1411.png"
+  },
+  {
+   "id": 1426,
+   "ref": "2234",
+   "name": "Bc Marcinelle Haies",
+   "short": "Bc Marcinelle Haies",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19919,
+   "ref": "2424",
+   "name": "BC Mazy Streetam",
+   "short": "BC Mazy Streetam",
+   "city": "Balâtre",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1502,
+   "ref": "2685",
+   "name": "BC Miavoye GH",
+   "short": "BC Miavoye GH",
+   "city": "Hastière",
+   "src": "uploads/club1502/bc-miavoye-2019.jpg",
+   "logo": "logos/1502.png"
+  },
+  {
+   "id": 19870,
+   "ref": "2565",
+   "name": "BC Mini Marchin e",
+   "short": "BC Mini Marchin e",
+   "city": "Ben-ahin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1499,
+   "ref": "2682",
+   "name": "BC Modave",
+   "short": "BC Modave",
+   "city": "Vinalmont",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263101,
+   "ref": "2729",
+   "name": "BC Modave 2.0",
+   "short": "BC Modave 2.0",
+   "city": "Andenne",
+   "src": "uploads/club263101/awbb-png_2.png",
+   "logo": "logos/263101.png"
+  },
+  {
+   "id": 19975,
+   "ref": "518",
+   "name": "BC Mons 2001t",
+   "short": "BC Mons 2001t",
+   "city": "Mons",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1405,
+   "ref": "1845",
+   "name": "BC Mons Capitale",
+   "short": "BC Mons Capitale",
+   "city": "Havré",
+   "src": "/uploads/club1405/club_ref_1845.png",
+   "logo": "logos/1405.png"
+  },
+  {
+   "id": 19929,
+   "ref": "1866",
+   "name": "BC Naninne",
+   "short": "BC Naninne",
+   "city": "Naninne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19830,
+   "ref": "2573",
+   "name": "BC Nato Bruxellesr",
+   "short": "BC Nato Bruxellesr",
+   "city": "Lillois-witterzée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1517,
+   "ref": "2660",
+   "name": "BC Neder-Over-Heembeek",
+   "short": "BC Neder-Over-Heembeek",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1463,
+   "ref": "2553",
+   "name": "BC Ohey",
+   "short": "BC Ohey",
+   "city": "Ohey",
+   "src": "uploads2/2553-bc-ohey.png",
+   "logo": "logos/1463.png"
+  },
+  {
+   "id": 262813,
+   "ref": "2714",
+   "name": "BC OLLNight",
+   "short": "BC OLLNight",
+   "city": "Ottignies",
+   "src": "uploads/club262813/bc-ollnight.jpg",
+   "logo": "logos/262813.png"
+  },
+  {
+   "id": 263115,
+   "ref": "2732",
+   "name": "BC Olne",
+   "short": "BC Olne",
+   "city": "Trooz",
+   "src": "uploads/club263115/bc-olne.jpeg",
+   "logo": "logos/263115.png"
+  },
+  {
+   "id": 233658,
+   "ref": "245",
+   "name": "BC Oostende",
+   "short": "BC Oostende",
+   "city": "Oostende",
+   "src": "uploads/club233658/bvbl1022-small.jpg",
+   "logo": "logos/233658.png"
+  },
+  {
+   "id": 19796,
+   "ref": "1491",
+   "name": "BC Ottignies",
+   "short": "BC Ottignies",
+   "city": "Waterloo",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1429,
+   "ref": "2293",
+   "name": "BC Oursons St-Ghislain",
+   "short": "BC Oursons St-Ghislain",
+   "city": "Baudour",
+   "src": "/uploads/club1429/club_ref_2293.png",
+   "logo": "logos/1429.png"
+  },
+  {
+   "id": 19960,
+   "ref": "2562",
+   "name": "BC Pepeteam Fontaine",
+   "short": "BC Pepeteam Fontaine",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20003,
+   "ref": "2491",
+   "name": "BC Petit Enghient",
+   "short": "BC Petit Enghient",
+   "city": "Obourg",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1472,
+   "ref": "2604",
+   "name": "BC Pont-De-Loup",
+   "short": "BC Pont-De-Loup",
+   "city": "Pont-de-loup",
+   "src": "/uploads/club1472/club_ref_2604.png",
+   "logo": "logos/1472.png"
+  },
+  {
+   "id": 20009,
+   "ref": "2358",
+   "name": "BC R.B.La Hestre",
+   "short": "BC R.B.La Hestre",
+   "city": "Trivières",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19820,
+   "ref": "2664",
+   "name": "BC Rambo Stars 2664",
+   "short": "BC Rambo Stars 2664",
+   "city": "Schaerbeek",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1315,
+   "ref": "1054",
+   "name": "BC Ransart Charleroi",
+   "short": "BC Ransart Charleroi",
+   "city": "Ransart",
+   "src": "uploads/club1315/logo-ransart-1054.png",
+   "logo": "logos/1315.png"
+  },
+  {
+   "id": 1385,
+   "ref": "1669",
+   "name": "BC Retinne",
+   "short": "BC Retinne",
+   "city": "Retinne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263103,
+   "ref": "2731",
+   "name": "BC Réveil",
+   "short": "BC Réveil",
+   "city": "Trooz",
+   "src": "uploads/club263103/bc-reveil.jpg",
+   "logo": "logos/263103.png"
+  },
+  {
+   "id": 1317,
+   "ref": "1066",
+   "name": "BC Rochefort",
+   "short": "BC Rochefort",
+   "city": "Wavreille",
+   "src": "uploads2/logo-rbc-rochefort.png",
+   "logo": "logos/1317.png"
+  },
+  {
+   "id": 19951,
+   "ref": "2612",
+   "name": "BC Rochois",
+   "short": "BC Rochois",
+   "city": "Samrée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19875,
+   "ref": "2465",
+   "name": "BC S.F.X.Verviers Bis",
+   "short": "BC S.F.X.Verviers Bis",
+   "city": "Stembert",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1297,
+   "ref": "927999",
+   "name": "BC Saint Léger Lorrain",
+   "short": "BC Saint Léger Lorrain",
+   "city": "Saint-léger (lux.)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1468,
+   "ref": "2566",
+   "name": "BC Sarrasins Chantemelle",
+   "short": "BC Sarrasins Chantemelle",
+   "city": "Chantemelle",
+   "src": "/uploads/club1468/club_ref_2566.png",
+   "logo": "logos/1468.png"
+  },
+  {
+   "id": 1506,
+   "ref": "2691",
+   "name": "BC Silly",
+   "short": "BC Silly",
+   "city": "Bassily",
+   "src": "uploads/club1506/logo-bc-silly.jpg",
+   "logo": "logos/1506.png"
+  },
+  {
+   "id": 19846,
+   "ref": "167",
+   "name": "BC Sint Truiden 81",
+   "short": "BC Sint Truiden 81",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1515,
+   "ref": "2627",
+   "name": "BC Space Ligny",
+   "short": "BC Space Ligny",
+   "city": "Les Bons Villers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1445,
+   "ref": "2429",
+   "name": "BC Speedy Mont-Saint-Guibert",
+   "short": "Speedy MSG",
+   "city": "Mont-Saint-Guibert",
+   "src": "uploads2/2429-bc-speedy-mont-saint-guibert.JPG",
+   "logo": "logos/1445.png"
+  },
+  {
+   "id": 1289,
+   "ref": "854",
+   "name": "BC Sprimont",
+   "short": "BC Sprimont",
+   "city": "Sprimont",
+   "src": "uploads/club1289/0854-bc-sprimont-25-02-04.jpg",
+   "logo": "logos/1289.png"
+  },
+  {
+   "id": 1434,
+   "ref": "2329",
+   "name": "BC Torés Liège",
+   "short": "BC Torés Liège",
+   "city": "Retinne",
+   "src": "uploads/club1434/bc-tor-s-li-ge-2329_3.png",
+   "logo": "logos/1434.png"
+  },
+  {
+   "id": 19997,
+   "ref": "2198",
+   "name": "BC Tournai-Estaimpuis",
+   "short": "BC Tournai-Estaimpuis",
+   "city": "Templeuve",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19892,
+   "ref": "686",
+   "name": "BC Trooz",
+   "short": "BC Trooz",
+   "city": "Romsée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1247,
+   "ref": "169",
+   "name": "BC Verviers",
+   "short": "BC Verviers",
+   "city": "Verviers",
+   "src": "uploads/club1247/0169-bc-verviers.jpg",
+   "logo": "logos/1247.png"
+  },
+  {
+   "id": 19911,
+   "ref": "92",
+   "name": "BC Wanze",
+   "short": "BC Wanze",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19780,
+   "ref": "748",
+   "name": "BC Zaventem",
+   "short": "BC Zaventem",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19857,
+   "ref": "1440",
+   "name": "BC.Mio Ath-Jupille",
+   "short": "BC.Mio Ath-Jupille",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1319,
+   "ref": "1083",
+   "name": "BCD Wavre",
+   "short": "BCD Wavre",
+   "city": "Wavre",
+   "src": "uploads/club1319/dyloiswavre.png",
+   "logo": "logos/1319.png"
+  },
+  {
+   "id": 1338,
+   "ref": "1284",
+   "name": "BCJ Ressaix",
+   "short": "BCJ Ressaix",
+   "city": "Ressaix",
+   "src": "uploads/club1338/logo-couleurs.png",
+   "logo": "logos/1338.png"
+  },
+  {
+   "id": 263099,
+   "ref": "2727",
+   "name": "BCJHP Quiévrain",
+   "short": "BCJHP Quiévrain",
+   "city": "Quiévrain",
+   "src": "uploads/club263099/bcjhp-quievrain.jpg",
+   "logo": "logos/263099.png"
+  },
+  {
+   "id": 1446,
+   "ref": "2440",
+   "name": "BCM Herstal",
+   "short": "BCM Herstal",
+   "city": "Herstal",
+   "src": "uploads/club1446/2440-bcm-herstal.jpg",
+   "logo": "logos/1446.png"
+  },
+  {
+   "id": 19956,
+   "ref": "1709",
+   "name": "Bcmj Bracquegnies",
+   "short": "Bcmj Bracquegnies",
+   "city": "Maurage",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1498,
+   "ref": "2680",
+   "name": "BCPC Bracquegnies",
+   "short": "BCPC Bracquegnies",
+   "city": "Strépy-bracquegnies",
+   "src": "uploads/club1498/logo-bcpc-bracquegnies.png",
+   "logo": "logos/1498.png"
+  },
+  {
+   "id": 1430,
+   "ref": "2303",
+   "name": "BCS 23 Bruxelles",
+   "short": "BCS 23 Bruxelles",
+   "city": "Jette",
+   "src": "uploads/club1430/bcs23.jpg",
+   "logo": "logos/1430.png"
+  },
+  {
+   "id": 1504,
+   "ref": "2689",
+   "name": "Beball Academy",
+   "short": "Beball Academy",
+   "city": "Buizingen",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1516,
+   "ref": "2641",
+   "name": "Beball Club",
+   "short": "Beball Club",
+   "city": "Anderlecht",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19970,
+   "ref": "200461",
+   "name": "Belfius Mons-Hainaut 2",
+   "short": "Belfius Mons-Hainaut 2",
+   "city": "Flénu",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19888,
+   "ref": "2540",
+   "name": "Belle Ile Basket e",
+   "short": "Belle Ile Basket e",
+   "city": "Liège 2",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1258,
+   "ref": "252",
+   "name": "Berchem BBC",
+   "short": "Berchem BBC",
+   "city": "Berchem-Sainte-Agathe",
+   "src": "/uploads/club1258/club_ref_252.png",
+   "logo": "logos/1258.png"
+  },
+  {
+   "id": 1408,
+   "ref": "1891",
+   "name": "Bertrix Basket",
+   "short": "Bertrix Basket",
+   "city": "Bertrix",
+   "src": "uploads2/new-logo.png",
+   "logo": "logos/1408.png"
+  },
+  {
+   "id": 19874,
+   "ref": "2466",
+   "name": "Best Of Rouheid e",
+   "short": "Best Of Rouheid e",
+   "city": "Verviers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19939,
+   "ref": "2654",
+   "name": "Black Panters Florenne",
+   "short": "Black Panters Florenne",
+   "city": "Morialmé",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1404,
+   "ref": "1830",
+   "name": "Black Star Gembloux",
+   "short": "Black Star Gembloux",
+   "city": "Gembloux",
+   "src": "uploads/club1404/black-star-gembloux.png",
+   "logo": "logos/1404.png"
+  },
+  {
+   "id": 1444,
+   "ref": "2428",
+   "name": "Blue and Gold Basket Club Celles",
+   "short": "BGBC Celles",
+   "city": "Celles",
+   "src": "uploads/club1444/bgbc-2428.JPG",
+   "logo": "logos/1444.png"
+  },
+  {
+   "id": 19923,
+   "ref": "1806",
+   "name": "Blue Wing Florennes",
+   "short": "Blue Wing Florennes",
+   "city": "Seilles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19932,
+   "ref": "2336",
+   "name": "Bluestar Club La Bruye",
+   "short": "Bluestar Club La Bruye",
+   "city": "Dhuy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263117,
+   "ref": "1640",
+   "name": "Bobcat Wielsbeke",
+   "short": "Bobcat Wielsbeke",
+   "city": "Harelbeke",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 261645,
+   "ref": "2712",
+   "name": "Borinage Handi Basket-Ball (BHBB)",
+   "short": "Borinage Handi BB (BHBB)",
+   "city": "Hornu",
+   "src": "uploads/club261645/awbb-png_2.png",
+   "logo": "logos/261645.png"
+  },
+  {
+   "id": 20015,
+   "ref": "1275",
+   "name": "Bosch Security Colfont",
+   "short": "Bosch Security Colfont",
+   "city": "Frameries",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1286,
+   "ref": "822",
+   "name": "Boussu Saint-Ghislain United",
+   "short": "BSGU",
+   "city": "Tertre",
+   "src": "uploads/club1286/0822-boussu-saint-ghislain-united.jpg",
+   "logo": "logos/1286.png"
+  },
+  {
+   "id": 19985,
+   "ref": "2531",
+   "name": "Brother Tournai t",
+   "short": "Brother Tournai t",
+   "city": "Herseaux",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19825,
+   "ref": "2597",
+   "name": "BSAJodoigne-Brt",
+   "short": "BSAJodoigne-Brt",
+   "city": "Opprebais",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19845,
+   "ref": "183",
+   "name": "Buffalo BBC Lier A",
+   "short": "Buffalo BBC Lier A",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 240700,
+   "ref": "2701",
+   "name": "Buffalo Grâce Hollogne Basket",
+   "short": "Buffalo Grâce Hollogne Basket",
+   "city": "Lanaye",
+   "src": "/uploads/club240700/club_ref_2701.png",
+   "logo": "logos/240700.png"
+  },
+  {
+   "id": 1489,
+   "ref": "2667",
+   "name": "Bulls B. Philippeville",
+   "short": "Bulls B. Philippeville",
+   "city": "YVES GOMEZEE",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263158,
+   "ref": "2748",
+   "name": "BX Basketball",
+   "short": "BX Basketball",
+   "city": "Anderlecht",
+   "src": "uploads/club263158/logo-bx-png.png",
+   "logo": "logos/263158.png"
+  },
+  {
+   "id": 263143,
+   "ref": "2743",
+   "name": "Bxl360basketball",
+   "short": "Bxl360",
+   "city": "Bruxelles",
+   "src": "uploads/club263143/2743-bxl360.jpg",
+   "logo": "logos/263143.png"
+  },
+  {
+   "id": 20004,
+   "ref": "2445",
+   "name": "C.B.P.Le Bizett",
+   "short": "C.B.P.Le Bizett",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1327,
+   "ref": "1169",
+   "name": "C.S.J.Chênée",
+   "short": "C.S.J.Chênée",
+   "city": "Chênée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19894,
+   "ref": "2507",
+   "name": "C.S.Liege Gretry e",
+   "short": "C.S.Liege Gretry e",
+   "city": "Grivegnée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1503,
+   "ref": "2686",
+   "name": "Carolo Tigers",
+   "short": "Carolo Tigers",
+   "city": "Dampremy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263128,
+   "ref": "2626",
+   "name": "Carrefour Market Basket Blankenberge",
+   "short": "Carrefour MB Blankenberge",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233156,
+   "ref": "200091",
+   "name": "Casino De Spa Basket Club",
+   "short": "Casino De Spa Basket Club",
+   "city": "Spa",
+   "src": "uploads/club233156/logo-casino-de-spa.jpg",
+   "logo": "logos/233156.png"
+  },
+  {
+   "id": 263165,
+   "ref": "200130",
+   "name": "Castors Braine",
+   "short": "Castors Braine",
+   "city": "Braine-l'Alleud",
+   "src": "uploads2/200130-castors-d1.jpg",
+   "logo": "logos/263165.png"
+  },
+  {
+   "id": 19828,
+   "ref": "294",
+   "name": "Castors Brainexxx",
+   "short": "Castors Brainexxx",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19813,
+   "ref": "1983",
+   "name": "Castors Braineyyy",
+   "short": "Castors Braineyyy",
+   "city": "Bruxelles (forest)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263168,
+   "ref": "200428",
+   "name": "CB Liège",
+   "short": "CB Liège",
+   "city": "Liège",
+   "src": "uploads2/200428-cb-liege.jpeg",
+   "logo": "logos/263168.png"
+  },
+  {
+   "id": 1248,
+   "ref": "176",
+   "name": "CB Royale-Fraternité",
+   "short": "CB Royale-Fraternité",
+   "city": "Mouscron",
+   "src": "uploads2/0176-cb-royale-fraternite.png",
+   "logo": "logos/1248.png"
+  },
+  {
+   "id": 19979,
+   "ref": "1461",
+   "name": "Cces Lambusart",
+   "short": "Cces Lambusart",
+   "city": "Wanfercée-baulet",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263089,
+   "ref": "69",
+   "name": "CEP Fleurus",
+   "short": "CEP Fleurus",
+   "city": "Fleurus",
+   "src": "uploads/club263089/logo-cfb-fleuris-200x200.jpg",
+   "logo": "logos/263089.png"
+  },
+  {
+   "id": 1403,
+   "ref": "1810",
+   "name": "CEP Ladies Basketball",
+   "short": "CEP Ladies Basketball",
+   "city": "Charleroi",
+   "src": "uploads/club1403/1810-logo.jpeg",
+   "logo": "logos/1403.png"
+  },
+  {
+   "id": 1462,
+   "ref": "2547",
+   "name": "Cerfontaine B.C.",
+   "short": "Cerfontaine B.C.",
+   "city": "Daussois",
+   "src": "/uploads/club1462/club_ref_2547.png",
+   "logo": "logos/1462.png"
+  },
+  {
+   "id": 1486,
+   "ref": "2659",
+   "name": "CFWB",
+   "short": "CFWB",
+   "city": "Jambes",
+   "src": "/uploads/club1486/club_ref_2659.png",
+   "logo": "logos/1486.png"
+  },
+  {
+   "id": 1326,
+   "ref": "1168",
+   "name": "Châlet Woluwé St.Pierre",
+   "short": "Châlet Woluwé St.Pierre",
+   "city": "Bruxelles",
+   "src": "uploads/club1326/bc-chalet-2019-2020.jpg",
+   "logo": "logos/1326.png"
+  },
+  {
+   "id": 19773,
+   "ref": "2523",
+   "name": "Charlatans Leuvenr",
+   "short": "Charlatans Leuvenr",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263162,
+   "ref": "2751",
+   "name": "Charleroi Basket Club",
+   "short": "Charleroi BC",
+   "city": "Jumet",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 240831,
+   "ref": "148",
+   "name": "Charleroi Expérience Performance",
+   "short": "Charl Exp Perf",
+   "city": "Charleroi",
+   "src": "uploads/club240831/0148-charleroi-exp-rience-performance.png",
+   "logo": "logos/240831.png"
+  },
+  {
+   "id": 1488,
+   "ref": "2665",
+   "name": "Charleroi Ravens",
+   "short": "Charleroi Ravens",
+   "city": "Marcinelle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1508,
+   "ref": "200959",
+   "name": "Circus Brussels",
+   "short": "Circus Brussels",
+   "city": "Neder Over Hembeek",
+   "src": "uploads/club1508/200959-circus-brussles.png",
+   "logo": "logos/1508.png"
+  },
+  {
+   "id": 19889,
+   "ref": "2548",
+   "name": "Citibank Spa BC e",
+   "short": "Citibank Spa BC e",
+   "city": "Saive",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263174,
+   "ref": "201036",
+   "name": "CityX Mons",
+   "short": "CityX Mons",
+   "city": "Jemappes",
+   "src": "uploads2/logo-cityx-mons.jpg",
+   "logo": "logos/263174.png"
+  },
+  {
+   "id": 19807,
+   "ref": "2190",
+   "name": "Clabecq BC",
+   "short": "Clabecq BC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1440,
+   "ref": "2398",
+   "name": "Club Basket Herseaux",
+   "short": "Club Basket Herseaux",
+   "city": "Mouscron",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263167,
+   "ref": "9999",
+   "name": "Club bye",
+   "short": "Bye",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263132,
+   "ref": "7001",
+   "name": "Club Etrangers",
+   "short": "Club etrangers",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1,
+   "ref": "999999",
+   "name": "Club fictif",
+   "short": "Club fictif",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 2,
+   "ref": "999998",
+   "name": "Club inconnu",
+   "short": "Club inconnu",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1339,
+   "ref": "1289",
+   "name": "Club Plaine Awans Basket Oreye",
+   "short": "Club Plaine Awans Basket Oreye",
+   "city": "Xhendremael",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263133,
+   "ref": "2046",
+   "name": "Cobras Schoten Brasschaat",
+   "short": "Cobras",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1340,
+   "ref": "1298",
+   "name": "Cointe BC Liège",
+   "short": "Cointe BC Liège",
+   "city": "Liège",
+   "src": "uploads/club1340/bccointe.jpg",
+   "logo": "logos/1340.png"
+  },
+  {
+   "id": 19906,
+   "ref": "2191",
+   "name": "College Sfx BC Vervier",
+   "short": "College Sfx BC Vervier",
+   "city": "Stembert",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1487,
+   "ref": "2663",
+   "name": "Collège St-Louis Basket",
+   "short": "Collège St-Louis Basket",
+   "city": "Grivegnée",
+   "src": "uploads/club1487/coll-ge-saint-louis-basket.png",
+   "logo": "logos/1487.png"
+  },
+  {
+   "id": 19829,
+   "ref": "2569",
+   "name": "Com.Helenique Brux",
+   "short": "Com.Helenique Brux",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263097,
+   "ref": "2725",
+   "name": "Condroz Modave Basketball",
+   "short": "Condroz Modave Basketball",
+   "city": "Modave",
+   "src": "uploads/club263097/logo-basket-modave-def-1-page-0001.jpg",
+   "logo": "logos/263097.png"
+  },
+  {
+   "id": 19908,
+   "ref": "2605",
+   "name": "Constitution Lge",
+   "short": "Constitution Lge",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1307,
+   "ref": "996",
+   "name": "Corpo Namur",
+   "short": "Corpo Namur",
+   "city": "Tamines",
+   "src": "uploads/club1307/awbb-png.png",
+   "logo": "logos/1307.png"
+  },
+  {
+   "id": 19935,
+   "ref": "2078",
+   "name": "Corroy Le Chateau",
+   "short": "Corroy Le Chateau",
+   "city": "Corroy-le-château",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 259791,
+   "ref": "2711",
+   "name": "CP BBW Sud",
+   "short": "CP BBW Sud",
+   "city": "Uccle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1223,
+   "ref": "5",
+   "name": "CRBB The Runners",
+   "short": "CRBB The Runners",
+   "city": "Bruxelles (forest)",
+   "src": "/uploads/club1223/club_ref_5.png",
+   "logo": "logos/1223.png"
+  },
+  {
+   "id": 263092,
+   "ref": "2722",
+   "name": "Cristal Seraing Grâce-Hollogne",
+   "short": "Cristal SGH",
+   "city": "Ougrée",
+   "src": "uploads/club263092/logo-cristal-basket-s.jpg",
+   "logo": "logos/263092.png"
+  },
+  {
+   "id": 19764,
+   "ref": "921",
+   "name": "Cs Brabant Sport C.B",
+   "short": "Cs Brabant Sport C.B",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1467,
+   "ref": "2563",
+   "name": "CS Outremeuse",
+   "short": "CS Outremeuse",
+   "city": "Saive",
+   "src": "uploads/club1467/logo-cs-outremeuse-page-0001.jpg",
+   "logo": "logos/1467.png"
+  },
+  {
+   "id": 1335,
+   "ref": "1264",
+   "name": "CSJB Tamines",
+   "short": "CSJB Tamines",
+   "city": "Aisemont",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233675,
+   "ref": "1817",
+   "name": "CUVA Houthalen .",
+   "short": "CUVA Houthalen .",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1493,
+   "ref": "2672",
+   "name": "Dalhem BC",
+   "short": "Dalhem BC",
+   "city": "Loncin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 262841,
+   "ref": "2716",
+   "name": "Dampremy Etoile Rouge",
+   "short": "Dampremy Etoile Rouge",
+   "city": "Jumet",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233667,
+   "ref": "2602",
+   "name": "DBC Houthalen",
+   "short": "DBC Houthalen",
+   "city": "Zolder",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20020,
+   "ref": "2493",
+   "name": "De Burcht Aalst O.Vl",
+   "short": "De Burcht Aalst O.Vl",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233664,
+   "ref": "1988",
+   "name": "Declercq Stortbeton Waregem .",
+   "short": "Declercq Stortbeton Waregem .",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19945,
+   "ref": "2611",
+   "name": "Devils Namur",
+   "short": "Devils Namur",
+   "city": "Jambes",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1514,
+   "ref": "2456",
+   "name": "Don Bosco Verviers",
+   "short": "Don Bosco Verviers",
+   "city": "Verviers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20019,
+   "ref": "2239",
+   "name": "Donza Deinze",
+   "short": "Donza Deinze",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1354,
+   "ref": "1408",
+   "name": "DPK Carnières Morlanwelz",
+   "short": "DPK Carnières Morlanwelz",
+   "city": "Morlanwelz",
+   "src": "uploads/club1354/1408-carni-res.jpeg",
+   "logo": "logos/1354.png"
+  },
+  {
+   "id": 1290,
+   "ref": "863",
+   "name": "DPK Charleroi",
+   "short": "DPK Charleroi",
+   "city": "Manage",
+   "src": "uploads/club1290/dpk-logo-1.jpg",
+   "logo": "logos/1290.png"
+  },
+  {
+   "id": 1485,
+   "ref": "2657",
+   "name": "Dragon Fly BC Malmedy",
+   "short": "Dragon Fly BC Malmedy",
+   "city": "Waimes",
+   "src": "uploads/club1485/logo-dragon-fly-bc.jpg",
+   "logo": "logos/1485.png"
+  },
+  {
+   "id": 1417,
+   "ref": "2045",
+   "name": "Droixhe BBC",
+   "short": "Droixhe BBC",
+   "city": "Heusy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19980,
+   "ref": "143",
+   "name": "E.R.Dampremy",
+   "short": "E.R.Dampremy",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 240442,
+   "ref": "2698",
+   "name": "Eagle'S De Châtelet",
+   "short": "Eagle'S De Châtelet",
+   "city": "Farciennes",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 256022,
+   "ref": "2708",
+   "name": "East Belgium Basket Clubs Association",
+   "short": "East Belgium BCA",
+   "city": "Ensival",
+   "src": "uploads/club256022/logo-bca-bleu.jpg",
+   "logo": "logos/256022.png"
+  },
+  {
+   "id": 233686,
+   "ref": "1132",
+   "name": "Ekeren BBC .",
+   "short": "Ekeren BBC .",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1377,
+   "ref": "1605",
+   "name": "Elan Fexhe",
+   "short": "Elan Fexhe",
+   "city": "Remicourt",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19805,
+   "ref": "1097",
+   "name": "Electrabel D.C.- C.B.",
+   "short": "Electrabel D.C.- C.B.",
+   "city": "Brussegem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19772,
+   "ref": "2524",
+   "name": "Electrabel Sport C.B",
+   "short": "Electrabel Sport C.B",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263134,
+   "ref": "1450",
+   "name": "Elektrooghe Gembas Knesselare",
+   "short": "Elektrooghe Gembas Knesse",
+   "city": "Evergem",
+   "src": "uploads/club263134/1450-gembas-knesselaere.png",
+   "logo": "logos/263134.png"
+  },
+  {
+   "id": 263148,
+   "ref": "5028",
+   "name": "Elite Academy Antwerp",
+   "short": "Elite Academy Antwerp",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19816,
+   "ref": "1951",
+   "name": "Ent.Helmet Schaerbeek",
+   "short": "Ent.Helmet Schaerbeek",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263095,
+   "ref": "201703",
+   "name": "Equipes Nationales",
+   "short": "Equ. Nat.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263121,
+   "ref": "2733",
+   "name": "Esneux St-Louis United",
+   "short": "ESL United",
+   "city": "Grivegnee",
+   "src": "uploads/club263121/esl-united.png",
+   "logo": "logos/263121.png"
+  },
+  {
+   "id": 1453,
+   "ref": "2504",
+   "name": "Espoir Hamoir 96 B.C",
+   "short": "Espoir Hamoir 96 B.C",
+   "city": "Hamoir",
+   "src": "/uploads/club1453/club_ref_2504.png",
+   "logo": "logos/1453.png"
+  },
+  {
+   "id": 19755,
+   "ref": "1534",
+   "name": "Espoir Wol-St-Lamb",
+   "short": "Espoir Wol-St-Lamb",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1318,
+   "ref": "1079",
+   "name": "Espoirs BHC Wasmuel",
+   "short": "Espoirs BHC Wasmuel",
+   "city": "Baudour",
+   "src": "uploads/club1318/logo-espoirs-bhc.jpg",
+   "logo": "logos/1318.png"
+  },
+  {
+   "id": 19903,
+   "ref": "2266",
+   "name": "Espoirs Haut-Pre BC",
+   "short": "Espoirs Haut-Pre BC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19850,
+   "ref": "2178",
+   "name": "Espoirs St.Michel",
+   "short": "Espoirs St.Michel",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19883,
+   "ref": "886",
+   "name": "Essor St.Louis",
+   "short": "Essor St.Louis",
+   "city": "Grivegnée",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20008,
+   "ref": "2516",
+   "name": "Essor Wasmuelt",
+   "short": "Essor Wasmuelt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19925,
+   "ref": "1821",
+   "name": "Etoile Bleue Jemeppes",
+   "short": "Etoile Bleue Jemeppes",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1441,
+   "ref": "2410",
+   "name": "Étoile Jupille",
+   "short": "Étoile Jupille",
+   "city": "Bressoux",
+   "src": "uploads/club1441/2410-etoile-jupille.jpg",
+   "logo": "logos/1441.png"
+  },
+  {
+   "id": 263102,
+   "ref": "2730",
+   "name": "Etterbeek Wolves",
+   "short": "Etterbeek Wolves",
+   "city": "Etterbeek",
+   "src": "uploads/club263102/awbb-png_2.png",
+   "logo": "logos/263102.png"
+  },
+  {
+   "id": 1448,
+   "ref": "2458",
+   "name": "Eupen BBC",
+   "short": "Eupen BBC",
+   "city": "Eupen",
+   "src": "/uploads/club1448/club_ref_2458.png",
+   "logo": "logos/1448.png"
+  },
+  {
+   "id": 19792,
+   "ref": "1455",
+   "name": "Euro B.B.C.- C.B.",
+   "short": "Euro B.B.C.- C.B.",
+   "city": "U.e.-commission",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19998,
+   "ref": "617",
+   "name": "Eveil MSM",
+   "short": "Eveil MSM",
+   "city": "Marcinelle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263169,
+   "ref": "2753",
+   "name": "Evere Basketball Academy",
+   "short": "Evere Basketball Academy",
+   "city": "Haren",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1309,
+   "ref": "201011",
+   "name": "Ex-CEP Fleurus",
+   "short": "Ex-CEP Fleurus",
+   "city": "Fleurus",
+   "src": "/uploads/club1309/club_ref_1011.png",
+   "logo": "logos/1309.png"
+  },
+  {
+   "id": 1324,
+   "ref": "1146",
+   "name": "Family Gaulois Quiévrain",
+   "short": "Family Gaulois Quiévrain",
+   "city": "Quiévrain",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1264,
+   "ref": "368",
+   "name": "FanincHr BC Blaton",
+   "short": "BC Blaton",
+   "city": "Blaton",
+   "src": "uploads/club1264/bc-blaton.jpg",
+   "logo": "logos/1264.png"
+  },
+  {
+   "id": 19999,
+   "ref": "2457",
+   "name": "Felob 2000 Seneffe",
+   "short": "Felob 2000 Seneffe",
+   "city": "Les Bons Villers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19927,
+   "ref": "2560",
+   "name": "Femina Bois De Villers",
+   "short": "Femina Bois De Villers",
+   "city": "Arbre (nam.)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1381,
+   "ref": "1624",
+   "name": "Fémina Docherie",
+   "short": "Fémina Docherie",
+   "city": "Lodelinsart",
+   "src": "uploads/club1381/logo-femina.png",
+   "logo": "logos/1381.png"
+  },
+  {
+   "id": 1518,
+   "ref": "2668",
+   "name": "Femina rapido",
+   "short": "Femina rapido",
+   "city": "Thuin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233670,
+   "ref": "592",
+   "name": "Finexa  Oostende",
+   "short": "KBG Ostende",
+   "city": "Westende",
+   "src": "uploads/club233670/592-kbgo.png",
+   "logo": "logos/233670.png"
+  },
+  {
+   "id": 263096,
+   "ref": "2724",
+   "name": "Fléron Basket-ball Club",
+   "short": "Fléron BBC",
+   "city": "Sprimont",
+   "src": "uploads/club263096/logo-fl-ron-bbc-2.JPG",
+   "logo": "logos/263096.png"
+  },
+  {
+   "id": 19763,
+   "ref": "2365",
+   "name": "Fleur Bleue Anderlecht",
+   "short": "Fleur Bleue Anderlecht",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1376,
+   "ref": "1603",
+   "name": "Floréal BCCA Neufchâteau",
+   "short": "Floréal BCCA Neufchâteau",
+   "city": "Hamipré",
+   "src": "uploads2/1603-floreal-bcca-neufchateau.jpeg",
+   "logo": "logos/1376.png"
+  },
+  {
+   "id": 20011,
+   "ref": "2400",
+   "name": "Fontaine Technict",
+   "short": "Fontaine Technict",
+   "city": "Monceau-sur-sambre",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19947,
+   "ref": "1986",
+   "name": "Fontenoille BBCux",
+   "short": "Fontenoille BBCux",
+   "city": "Fontenoille",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263173,
+   "ref": "5004",
+   "name": "Ford Unicars Avanti Brugge Dames",
+   "short": "Ford Unicars Brugge",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1435,
+   "ref": "2344",
+   "name": "Fresh Air",
+   "short": "Fresh Air",
+   "city": "Jette",
+   "src": "uploads/club1435/freshairlogo.jpg",
+   "logo": "logos/1435.png"
+  },
+  {
+   "id": 19783,
+   "ref": "2449",
+   "name": "Futurs Castors Braine",
+   "short": "Futurs Castors Braine",
+   "city": "Braine-l'alleud",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19964,
+   "ref": "1374",
+   "name": "G.P.H.Baskett",
+   "short": "G.P.H.Baskett",
+   "city": "Fontaine-l'evêque",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233669,
+   "ref": "320",
+   "name": "G&V Breakpoint Basket Waregem",
+   "short": "G&V BB Waregem",
+   "city": "Anzegem",
+   "src": "uploads/club233669/k-b-team-ion-waregem-a.jpg",
+   "logo": "logos/233669.png"
+  },
+  {
+   "id": 1456,
+   "ref": "2519",
+   "name": "Ganshoren Dames Basket",
+   "short": "Ganshoren Dames Basket",
+   "city": "Bruxelles",
+   "src": "/uploads/club1456/club_ref_2519.png",
+   "logo": "logos/1456.png"
+  },
+  {
+   "id": 263170,
+   "ref": "1681",
+   "name": "Gent Oost Eagles",
+   "short": "Gent Oost Eagles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1450,
+   "ref": "2499",
+   "name": "Giants B.C.Braives",
+   "short": "Giants B.C.Braives",
+   "city": "Braives",
+   "src": "uploads/club1450/2499-giants-braives.jpg",
+   "logo": "logos/1450.png"
+  },
+  {
+   "id": 19930,
+   "ref": "1879",
+   "name": "Golden Conti Andenne",
+   "short": "Golden Conti Andenne",
+   "city": "Andenne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19928,
+   "ref": "2416",
+   "name": "Golden Seillesam",
+   "short": "Golden Seillesam",
+   "city": "Couthuin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19890,
+   "ref": "2522",
+   "name": "Grâce-Hollogne Airline",
+   "short": "Grâce-Hollogne Airline",
+   "city": "Jemeppe-sur-meuse",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1490,
+   "ref": "2669",
+   "name": "Great Garlic",
+   "short": "Great Garlic",
+   "city": "Jette",
+   "src": "uploads/club1490/great-garlic.png",
+   "logo": "logos/1490.png"
+  },
+  {
+   "id": 1484,
+   "ref": "2653",
+   "name": "Groupe Gobert Basket Club Colfontaine",
+   "short": "GGBC Colfontaine",
+   "city": "Colfontaine",
+   "src": "uploads/club1484/bc-colfontaine.jpg",
+   "logo": "logos/1484.png"
+  },
+  {
+   "id": 233689,
+   "ref": "1888",
+   "name": "GSG Aarschot",
+   "short": "GSG Aarschot",
+   "city": "Aarschot",
+   "src": "uploads/club233689/gsg-aarschot-a.png",
+   "logo": "logos/233689.png"
+  },
+  {
+   "id": 1425,
+   "ref": "2211",
+   "name": "Harimalia",
+   "short": "Harimalia",
+   "city": "Oupeye",
+   "src": "uploads/club1425/bc-harimalia.jpg",
+   "logo": "logos/1425.png"
+  },
+  {
+   "id": 263105,
+   "ref": "936",
+   "name": "Hasselt BT",
+   "short": "Hasselt BT",
+   "city": "Kuringen",
+   "src": "uploads/club263105/hasselt-bt-a.png",
+   "logo": "logos/263105.png"
+  },
+  {
+   "id": 19941,
+   "ref": "2570",
+   "name": "Havelange B.C.- Nam",
+   "short": "Havelange B.C.- Nam",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263171,
+   "ref": "2754",
+   "name": "Hedgehogs Basketball Rixensart",
+   "short": "Hedgehogs Rixensart",
+   "city": "Rixensart",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1479,
+   "ref": "2643",
+   "name": "Hellas BC",
+   "short": "Hellas BC",
+   "city": "Bruxelles (laeken)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1351,
+   "ref": "1377",
+   "name": "Henri Chapelle",
+   "short": "Henri Chapelle",
+   "city": "Henri-Chapelle",
+   "src": "uploads/club1351/logo-henri-chapelle.png",
+   "logo": "logos/1351.png"
+  },
+  {
+   "id": 19847,
+   "ref": "2353",
+   "name": "Houthalen 90im",
+   "short": "Houthalen 90im",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263112,
+   "ref": "5035",
+   "name": "Hubo Limburg United",
+   "short": "Hubo Limburg Utd",
+   "city": "Hasselt",
+   "src": "uploads/club263112/hubo-limburg-united-b.jpg",
+   "logo": "logos/263112.png"
+  },
+  {
+   "id": 1336,
+   "ref": "1270",
+   "name": "Huy Basket",
+   "short": "Huy Basket",
+   "city": "Inconnu",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233685,
+   "ref": "723",
+   "name": "Insurea Kontich Wolves",
+   "short": "Insurea Kontich Wolves",
+   "city": "Kontich",
+   "src": "uploads/club233685/insurea-kontich-wolves-a.png",
+   "logo": "logos/233685.png"
+  },
+  {
+   "id": 19878,
+   "ref": "657",
+   "name": "Inter Herstal",
+   "short": "Inter Herstal",
+   "city": "Liers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19794,
+   "ref": "1462",
+   "name": "Iris BBC Bruxelles",
+   "short": "Iris BBC Bruxelles",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19869,
+   "ref": "1733",
+   "name": "Isc Basket",
+   "short": "Isc Basket",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19859,
+   "ref": "1458",
+   "name": "Isl Liege BC",
+   "short": "Isl Liege BC",
+   "city": "Liège",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19963,
+   "ref": "338",
+   "name": "J.S.B.C.Bosquetia Fram",
+   "short": "J.S.B.C.Bosquetia Fram",
+   "city": "La Bouverie",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19938,
+   "ref": "1569",
+   "name": "J.S.De Keumiee",
+   "short": "J.S.De Keumiee",
+   "city": "Spy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19994,
+   "ref": "2159",
+   "name": "J.S.Jumet",
+   "short": "J.S.Jumet",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1449,
+   "ref": "2472",
+   "name": "J.S.La Plante",
+   "short": "J.S.La Plante",
+   "city": "Beez",
+   "src": "uploads/club1449/logo-js-la-plante.jpg",
+   "logo": "logos/1449.png"
+  },
+  {
+   "id": 20013,
+   "ref": "2441",
+   "name": "Jbc Mouscront",
+   "short": "Jbc Mouscront",
+   "city": "Mouscron",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19877,
+   "ref": "2412",
+   "name": "Jehay Le Basket e",
+   "short": "Jehay Le Basket e",
+   "city": "Fize-fontaine",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19882,
+   "ref": "2188",
+   "name": "Jeun.Vaillante Jupille",
+   "short": "Jeun.Vaillante Jupille",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1483,
+   "ref": "2651",
+   "name": "Jeunesse Basket Hotton",
+   "short": "Jeunesse Basket Hotton",
+   "city": "Hotton",
+   "src": "uploads/club1483/2651-jb-hotton-removebg-preview.png",
+   "logo": "logos/1483.png"
+  },
+  {
+   "id": 19884,
+   "ref": "2413",
+   "name": "Jeunesse Fleron e",
+   "short": "Jeunesse Fleron e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1299,
+   "ref": "939",
+   "name": "Jeunesse Sportive Soignies",
+   "short": "JS Soignies",
+   "city": "Soignies",
+   "src": "uploads/club1299/logo-js-soignies1.png",
+   "logo": "logos/1299.png"
+  },
+  {
+   "id": 19779,
+   "ref": "2471",
+   "name": "Johnson Matthey C Br",
+   "short": "Johnson Matthey C Br",
+   "city": "Hélécine",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20007,
+   "ref": "1968",
+   "name": "Js Basecles",
+   "short": "Js Basecles",
+   "city": "Quevaucamps",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19822,
+   "ref": "37",
+   "name": "Js Bcu Ganshoren",
+   "short": "Js Bcu Ganshoren",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1458,
+   "ref": "2533",
+   "name": "JS Cuesmes",
+   "short": "JS Cuesmes",
+   "city": "Frameries",
+   "src": "uploads2/2533-js-cuesmes_1.png",
+   "logo": "logos/1458.png"
+  },
+  {
+   "id": 1496,
+   "ref": "2678",
+   "name": "JS Dottignies",
+   "short": "JS Dottignies",
+   "city": "Luingne",
+   "src": "uploads2/2678-js-dottignies.jpg",
+   "logo": "logos/1496.png"
+  },
+  {
+   "id": 1348,
+   "ref": "1355",
+   "name": "JS Fermoba Péruwelz",
+   "short": "JS Fermoba Péruwelz",
+   "city": "Wiers",
+   "src": "uploads/club1348/sans-titre_1.png",
+   "logo": "logos/1348.png"
+  },
+  {
+   "id": 19969,
+   "ref": "1524",
+   "name": "Js Frameries",
+   "short": "Js Frameries",
+   "city": "Frameries",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1305,
+   "ref": "981",
+   "name": "JS Luttre",
+   "short": "JS Luttre",
+   "city": "Pont-à-celles",
+   "src": "/uploads/club1305/club_ref_981.png",
+   "logo": "logos/1305.png"
+  },
+  {
+   "id": 1329,
+   "ref": "1208",
+   "name": "JS Stambruges",
+   "short": "JS Stambruges",
+   "city": "Quevauchamps",
+   "src": "uploads/club1329/1208-js-stambruges.png",
+   "logo": "logos/1329.png"
+  },
+  {
+   "id": 1234,
+   "ref": "1011",
+   "name": "JSB Maffle",
+   "short": "JSB Maffle",
+   "city": "Ath",
+   "src": "/uploads/club1234/club_ref_69.png",
+   "logo": "logos/1234.png"
+  },
+  {
+   "id": 1481,
+   "ref": "2647",
+   "name": "JSE Enghien",
+   "short": "JSE Enghien",
+   "city": "Enghien",
+   "src": "uploads/club1481/jse-enghien.jpg",
+   "logo": "logos/1481.png"
+  },
+  {
+   "id": 233679,
+   "ref": "159",
+   "name": "K-Basket Kortrijk Sport.",
+   "short": "K-Basket Kortrijk Sport.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233661,
+   "ref": "2238",
+   "name": "Kangoeroes Basket Mechelen",
+   "short": "K.B. Mechelen",
+   "city": "Miuzen",
+   "src": "uploads/club233661/2238-kb-mechelen.png",
+   "logo": "logos/233661.png"
+  },
+  {
+   "id": 19833,
+   "ref": "2656",
+   "name": "Kangoo Girls",
+   "short": "Kangoo Girls",
+   "city": "Seraing",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263108,
+   "ref": "1278",
+   "name": "KBBC Sparta Laarne",
+   "short": "Sparta Laarne",
+   "city": "Kalken",
+   "src": "uploads/club263108/1278-kbbc-sparta-laarne.png",
+   "logo": "logos/263108.png"
+  },
+  {
+   "id": 19768,
+   "ref": "2530",
+   "name": "Kingsball Jette",
+   "short": "Kingsball Jette",
+   "city": "Bruxelles (jette)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263138,
+   "ref": "267",
+   "name": "Kon Sint-Truidense Basketbal",
+   "short": "Kon Sint-Truidense BB",
+   "city": "",
+   "src": "uploads/club263138/logo-sint-truiden.jpg",
+   "logo": "logos/263138.png"
+  },
+  {
+   "id": 233680,
+   "ref": "811",
+   "name": "Koninklijke BBC Oostkamp.",
+   "short": "Koninklijke BBC Oostkamp.",
+   "city": "Sint-Kruis",
+   "src": "uploads/club233680/kon-bbc-oostkamp.jpg",
+   "logo": "logos/233680.png"
+  },
+  {
+   "id": 233674,
+   "ref": "1526",
+   "name": "Koninklijke Remant Basics Melsele-Beveren",
+   "short": "Basics Melsele",
+   "city": "Melsele",
+   "src": "uploads/club233674/remant-basic-melsele-bev-a.png",
+   "logo": "logos/233674.png"
+  },
+  {
+   "id": 233668,
+   "ref": "296",
+   "name": "Koninklijke St-Niklase Condors.",
+   "short": "Koninklijke St-Niklase Condors.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20016,
+   "ref": "2109",
+   "name": "Korda BBC Kortrijk W",
+   "short": "Korda BBC Kortrijk W",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263107,
+   "ref": "1218",
+   "name": "Kortrijk Spurs",
+   "short": "Kortrijk Spurs",
+   "city": "Zwevegem",
+   "src": "uploads/club263107/1218-spurs.png",
+   "logo": "logos/263107.png"
+  },
+  {
+   "id": 19781,
+   "ref": "2455",
+   "name": "L'Autre Souffle Argent",
+   "short": "L'Autre Souffle Argent",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19897,
+   "ref": "2559",
+   "name": "La Lanterne Bressoux",
+   "short": "La Lanterne Bressoux",
+   "city": "Bressoux",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19777,
+   "ref": "685",
+   "name": "La Roue Anderlecht.",
+   "short": "La Roue Anderlecht.",
+   "city": "Anderlecht",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1365,
+   "ref": "1535",
+   "name": "La Spéciale",
+   "short": "La Spéciale",
+   "city": "Louveigné",
+   "src": "uploads/club1365/logo-sp-ciale-aywaille.png",
+   "logo": "logos/1365.png"
+  },
+  {
+   "id": 1465,
+   "ref": "2558",
+   "name": "La Villersoise",
+   "short": "La Villersoise",
+   "city": "Antheit",
+   "src": "/uploads/club1465/club_ref_2558.png",
+   "logo": "logos/1465.png"
+  },
+  {
+   "id": 19811,
+   "ref": "2026",
+   "name": "Landbouwkrediet C Brt",
+   "short": "Landbouwkrediet C Brt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 20002,
+   "ref": "2486",
+   "name": "Le Lignee De Beloeil",
+   "short": "Le Lignee De Beloeil",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1357,
+   "ref": "1429",
+   "name": "Le Royal Haut Pré Ougrée",
+   "short": "Le Royal Haut Pré Ougrée",
+   "city": "Ougrée",
+   "src": "uploads/club1357/logo-le-royal-1.jpg",
+   "logo": "logos/1357.png"
+  },
+  {
+   "id": 263172,
+   "ref": "2755",
+   "name": "Legacy BC",
+   "short": "Legacy BC",
+   "city": "Vaux-sur-Sûre",
+   "src": "uploads2/2755-legacy-bc.png",
+   "logo": "logos/263172.png"
+  },
+  {
+   "id": 1386,
+   "ref": "1670",
+   "name": "Les Gaulois Ombret",
+   "short": "Les Gaulois Ombret",
+   "city": "Saint-georges-sur-meuse",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1349,
+   "ref": "1367",
+   "name": "Liège Basket",
+   "short": "Liège Basket",
+   "city": "Aywaille",
+   "src": "/uploads/club1349/club_ref_1367.png",
+   "logo": "logos/1349.png"
+  },
+  {
+   "id": 240503,
+   "ref": "2699",
+   "name": "Liège Panthers",
+   "short": "Liège Panthers",
+   "city": "Saint-Georges-sur-Meuse",
+   "src": "uploads/club240503/2699-cimede-li-ge-panthers.jpg",
+   "logo": "logos/240503.png"
+  },
+  {
+   "id": 233155,
+   "ref": "200854",
+   "name": "Liège Panthers x",
+   "short": "Liège Panthers",
+   "city": "Sprimont",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19900,
+   "ref": "100",
+   "name": "Liege Saint Louis",
+   "short": "Liege Saint Louis",
+   "city": "Liège",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19885,
+   "ref": "2459",
+   "name": "Linaigrettes Stavelot",
+   "short": "Linaigrettes Stavelot",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1225,
+   "ref": "12",
+   "name": "Logis Boitsfort",
+   "short": "Logis Boitsfort",
+   "city": "Ixelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1443,
+   "ref": "2420",
+   "name": "Maca Dames Wavre",
+   "short": "Maca Dames Wavre",
+   "city": "Jumet",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1268,
+   "ref": "428",
+   "name": "Mailleux Comblain",
+   "short": "Mailleux Comblain",
+   "city": "Comblain-au-Pont",
+   "src": "/uploads/club1268/club_ref_428.png",
+   "logo": "logos/1268.png"
+  },
+  {
+   "id": 19868,
+   "ref": "1764",
+   "name": "Mailleux Comblain St.M",
+   "short": "Mailleux Comblain St.M",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263144,
+   "ref": "2744",
+   "name": "Marchin Basket",
+   "short": "Marchin Basket",
+   "city": "Huy",
+   "src": "uploads/club263144/2744-marchin-basket.jpg",
+   "logo": "logos/263144.png"
+  },
+  {
+   "id": 233160,
+   "ref": "2692",
+   "name": "Marsu BC",
+   "short": "Marsu BC",
+   "city": "Lodelinsart",
+   "src": "/uploads/club233160/club_ref_2692.png",
+   "logo": "logos/233160.png"
+  },
+  {
+   "id": 263119,
+   "ref": "77",
+   "name": "Mercurius BBC Berchem",
+   "short": "Mer. BBC Berchem",
+   "city": "Berchem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233666,
+   "ref": "2596",
+   "name": "Merelbeke Hawks",
+   "short": "Merelbeke Hawks",
+   "city": "Harelbeke",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1312,
+   "ref": "1036",
+   "name": "Mons Basketball",
+   "short": "Mons Basketball",
+   "city": "Jemappes",
+   "src": "uploads2/838300725-10248781630978988-9201023879141580308-n.jpg",
+   "logo": "logos/1312.png"
+  },
+  {
+   "id": 19934,
+   "ref": "1913",
+   "name": "Mosa Jambes Namur",
+   "short": "Mosa Jambes Namur",
+   "city": "Saint-marc",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263142,
+   "ref": "5071",
+   "name": "Neteland Basket Ladies",
+   "short": "Neteland Basket Ladies",
+   "city": "Nijlen",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263129,
+   "ref": "2738",
+   "name": "New Basket Club La Bruyère asbl",
+   "short": "NBCLB",
+   "city": "Rhisnes",
+   "src": "uploads/club263129/2738-new-bc-la-bruyere.jpg",
+   "logo": "logos/263129.png"
+  },
+  {
+   "id": 19922,
+   "ref": "2538",
+   "name": "New BC Gerinam",
+   "short": "New BC Gerinam",
+   "city": "Gerin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19920,
+   "ref": "2349",
+   "name": "New Belgradeam",
+   "short": "New Belgradeam",
+   "city": "Dave",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 248423,
+   "ref": "2703",
+   "name": "New Conti 21",
+   "short": "New Conti 21",
+   "city": "Andenne",
+   "src": "/uploads/club248423/club_ref_2703.png",
+   "logo": "logos/248423.png"
+  },
+  {
+   "id": 20005,
+   "ref": "605",
+   "name": "Nimy Mons",
+   "short": "Nimy Mons",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1509,
+   "ref": "201200",
+   "name": "Ninane Basket Promotion",
+   "short": "Ninane Basket Promotion",
+   "city": "Chaudfontaine",
+   "src": "uploads/club1509/ninane-basket-promotion.png",
+   "logo": "logos/1509.png"
+  },
+  {
+   "id": 1328,
+   "ref": "1200",
+   "name": "Ninane Chaudfontaine",
+   "short": "Ninane Chaudfontaine",
+   "city": "Chaudfontaine",
+   "src": "/uploads/club1328/club_ref_1200.png",
+   "logo": "logos/1328.png"
+  },
+  {
+   "id": 19943,
+   "ref": "1721",
+   "name": "Novia Munalux Namur",
+   "short": "Novia Munalux Namur",
+   "city": "Saint-marc",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1333,
+   "ref": "1246",
+   "name": "Nuts Bastogne",
+   "short": "Nuts Bastogne",
+   "city": "Tavigny",
+   "src": "/uploads/club1333/club_ref_1246.png",
+   "logo": "logos/1333.png"
+  },
+  {
+   "id": 19801,
+   "ref": "1001",
+   "name": "O.S.T.T.C.Brt",
+   "short": "O.S.T.T.C.Brt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1390,
+   "ref": "1724",
+   "name": "Olympic Mont Sur Marchienne",
+   "short": "Olympic Mont Sur Marchienne",
+   "city": "Fontaine L'Eveque",
+   "src": "/uploads/club1390/club_ref_1724.png",
+   "logo": "logos/1390.png"
+  },
+  {
+   "id": 1359,
+   "ref": "1436",
+   "name": "Optica Hannut",
+   "short": "Optica Hannut",
+   "city": "Liège 2",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1419,
+   "ref": "2069",
+   "name": "Oreye BBC",
+   "short": "Oreye BBC",
+   "city": "Ans",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1298,
+   "ref": "928",
+   "name": "Orp Jauche",
+   "short": "Orp Jauche",
+   "city": "Orp-jauche",
+   "src": "uploads2/0928-bc-orp-jauche.png",
+   "logo": "logos/1298.png"
+  },
+  {
+   "id": 233672,
+   "ref": "1484",
+   "name": "Oxaco BBC Boechout",
+   "short": "Oxaco BBC Boechout",
+   "city": "Ranst",
+   "src": "uploads/club233672/oxac.png",
+   "logo": "logos/233672.png"
+  },
+  {
+   "id": 19818,
+   "ref": "2311",
+   "name": "Pallacanestro Woluwe",
+   "short": "Pallacanestro Woluwe",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233681,
+   "ref": "1123",
+   "name": "Panters Baasrode.",
+   "short": "Panters Baasrode.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233659,
+   "ref": "249",
+   "name": "Partena Professional Okapi Aalst",
+   "short": "Okapi Aalst",
+   "city": "",
+   "src": "uploads/club233659/okapi-aalst.png",
+   "logo": "logos/233659.png"
+  },
+  {
+   "id": 263116,
+   "ref": "2317",
+   "name": "Partena Professional Osiris Okapi Aalst",
+   "short": "DBC Osiris Okapi Aalst",
+   "city": "Aalst",
+   "src": "uploads/club263116/dbc-osiris-okapi-aalst-a.jpg",
+   "logo": "logos/263116.png"
+  },
+  {
+   "id": 256044,
+   "ref": "2709",
+   "name": "Pegasus Basketball Academy",
+   "short": "Pegasus Basketball Academy",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19849,
+   "ref": "2185",
+   "name": "Pepinster B.I.S.",
+   "short": "Pepinster B.I.S.",
+   "city": "Pepinster",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19806,
+   "ref": "1118",
+   "name": "Pers.Comm.Uccle C.B.",
+   "short": "Pers.Comm.Uccle C.B.",
+   "city": "Uccle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263113,
+   "ref": "5039",
+   "name": "Phantoms Basket Boom",
+   "short": "Phantoms Boom",
+   "city": "Kontich",
+   "src": "uploads/club263113/phantoms-basket-boom-a.png",
+   "logo": "logos/263113.png"
+  },
+  {
+   "id": 263159,
+   "ref": "202710",
+   "name": "Phoenix Villers La Ville",
+   "short": "Phoenix VLV",
+   "city": "Villers-la-Ville",
+   "src": "uploads/club263159/202710-phoenix-vlv.png",
+   "logo": "logos/263159.png"
+  },
+  {
+   "id": 19955,
+   "ref": "1402",
+   "name": "Ploegsteert Cb.",
+   "short": "Ploegsteert Cb.",
+   "city": "Ploegsteert",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1501,
+   "ref": "2684",
+   "name": "Pro BC Verviers Pepinster",
+   "short": "Pro BC Verviers Pepinster",
+   "city": "Beaufays",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19914,
+   "ref": "484",
+   "name": "Profondeville BC",
+   "short": "Profondeville BC",
+   "city": "Profondeville",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1474,
+   "ref": "2624",
+   "name": "Profondeville Sharks",
+   "short": "Profondeville Sharks",
+   "city": "Profondeville",
+   "src": "uploads/club1474/2624-profondeville-sharks.jpg",
+   "logo": "logos/1474.png"
+  },
+  {
+   "id": 19824,
+   "ref": "2601",
+   "name": "Promotion Rixensart",
+   "short": "Promotion Rixensart",
+   "city": "Grez-doiceau",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1507,
+   "ref": "200284",
+   "name": "Proximus Spirou Basket",
+   "short": "Proximus Spirou Basket",
+   "city": "Jumet",
+   "src": "/uploads/club1507/club_ref_200284.png",
+   "logo": "logos/1507.png"
+  },
+  {
+   "id": 1233,
+   "ref": "68",
+   "name": "R.B. Union Liège",
+   "short": "R.B. Union Liège",
+   "city": "Liège",
+   "src": "uploads/club1233/logo-r-b-union-li-ge-page-0001.jpg",
+   "logo": "logos/1233.png"
+  },
+  {
+   "id": 19834,
+   "ref": "6",
+   "name": "R.B.B.C.St Josse",
+   "short": "R.B.B.C.St Josse",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19765,
+   "ref": "2356",
+   "name": "R.B.B.C.U.A.A.Etterbee",
+   "short": "R.B.B.C.U.A.A.Etterbee",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1510,
+   "ref": "201795",
+   "name": "R.P.C Anderlecht",
+   "short": "RPC Anderlecht",
+   "city": "Saint-Gilles",
+   "src": "uploads/club1510/rpc-anderlecht_2.png",
+   "logo": "logos/1510.png"
+  },
+  {
+   "id": 19752,
+   "ref": "2373",
+   "name": "R.S.C.Anderlecht T.",
+   "short": "R.S.C.Anderlecht T.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19795,
+   "ref": "1488",
+   "name": "R.S.C.Stib C.B.",
+   "short": "R.S.C.Stib C.B.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263120,
+   "ref": "200961",
+   "name": "R.S.W. Liège Basket",
+   "short": "R.S.W. Liège Bas",
+   "city": "Huy",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1272,
+   "ref": "493",
+   "name": "RABC Ensival",
+   "short": "RABC Ensival",
+   "city": "Verviers",
+   "src": "/uploads/club1272/club_ref_493.png",
+   "logo": "logos/1272.png"
+  },
+  {
+   "id": 1257,
+   "ref": "242",
+   "name": "Racing BCS Uccle",
+   "short": "Racing BCS Uccle",
+   "city": "Uccle",
+   "src": "uploads/club1257/logo-bcs-uccle.jpg",
+   "logo": "logos/1257.png"
+  },
+  {
+   "id": 19775,
+   "ref": "555",
+   "name": "Racing Jet Bruxelles",
+   "short": "Racing Jet Bruxelles",
+   "city": "Vilvoorde",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263086,
+   "ref": "201584",
+   "name": "Rallye Uccle Basket Club",
+   "short": "Rallye Uccle Basket Club",
+   "city": "Forest",
+   "src": "uploads/club263086/logo-rallye-uccle.jpg",
+   "logo": "logos/263086.png"
+  },
+  {
+   "id": 1438,
+   "ref": "2377",
+   "name": "Rallye-Longchamp T.Bruxelles",
+   "short": "Rallye-Longchamp T.Bruxelles",
+   "city": "Linkebeek",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263123,
+   "ref": "2735",
+   "name": "Ramillies Basket Club",
+   "short": "Ramillies BC",
+   "city": "Ramillies",
+   "src": "uploads/club263123/2735-ramillies-bc.jpg",
+   "logo": "logos/263123.png"
+  },
+  {
+   "id": 1379,
+   "ref": "1620",
+   "name": "Rapido B.C.T.L.",
+   "short": "Rapido B.C.T.L.",
+   "city": "Beaumont",
+   "src": "uploads/club1379/rapido-tuin-lobbes.png",
+   "logo": "logos/1379.png"
+  },
+  {
+   "id": 19987,
+   "ref": "2321",
+   "name": "Rapido Thuin",
+   "short": "Rapido Thuin",
+   "city": "Thuin",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1285,
+   "ref": "781",
+   "name": "RB Alliance Arlon",
+   "short": "RB Alliance Arlon",
+   "city": "Arlon",
+   "src": "uploads/club1285/0781-alliance-arlon.png",
+   "logo": "logos/1285.png"
+  },
+  {
+   "id": 1239,
+   "ref": "97",
+   "name": "RB Tilff",
+   "short": "RB Tilff",
+   "city": "Tilff",
+   "src": "/uploads/club1239/club_ref_97.png",
+   "logo": "logos/1239.png"
+  },
+  {
+   "id": 1366,
+   "ref": "1542",
+   "name": "RB Tubize",
+   "short": "RB Tubize",
+   "city": "Rebecq",
+   "src": "uploads/club1366/tubize-basketball.jpeg",
+   "logo": "logos/1366.png"
+  },
+  {
+   "id": 1325,
+   "ref": "1152",
+   "name": "RBB Gembloux",
+   "short": "RBB Gembloux",
+   "city": "Walhain",
+   "src": "uploads/club1325/rbbgx-gembloux.png",
+   "logo": "logos/1325.png"
+  },
+  {
+   "id": 1274,
+   "ref": "524",
+   "name": "RBC 4A Aywaille-Hamoir",
+   "short": "RBC 4A Aywaille-Hamoir",
+   "city": "Aywaille",
+   "src": "uploads/club1274/logo-les-4a-aywaille.png",
+   "logo": "logos/1274.png"
+  },
+  {
+   "id": 1352,
+   "ref": "1388",
+   "name": "RBC Aubel",
+   "short": "RBC Aubel",
+   "city": "Clermont",
+   "src": "uploads/club1352/rbc-aubel.jpg",
+   "logo": "logos/1352.png"
+  },
+  {
+   "id": 1282,
+   "ref": "697",
+   "name": "RBC Auderghem",
+   "short": "RBC Auderghem",
+   "city": "Auderghem",
+   "src": "uploads/club1282/rbc-auderghem.png",
+   "logo": "logos/1282.png"
+  },
+  {
+   "id": 1375,
+   "ref": "1595",
+   "name": "RBC Blégny",
+   "short": "RBC Blégny",
+   "city": "Vivegnis",
+   "src": "uploads/club1375/1595-les-miniers-rbc-blegny.jpeg",
+   "logo": "logos/1375.png"
+  },
+  {
+   "id": 1310,
+   "ref": "1020",
+   "name": "RBC Centre Gaume La Rulles",
+   "short": "RBC Centre Gaume La Rulles",
+   "city": "Rulles Habay",
+   "src": "uploads/club1310/logo-rulles.jpg",
+   "logo": "logos/1310.png"
+  },
+  {
+   "id": 1231,
+   "ref": "57",
+   "name": "RBC Châssis Delhez Liège Atlas Jupille",
+   "short": "RBC Châssis Delhez LAAJ",
+   "city": "Bressoux",
+   "src": "uploads2/57-laaj.jpg",
+   "logo": "logos/1231.png"
+  },
+  {
+   "id": 1323,
+   "ref": "1130",
+   "name": "RBC Ciney",
+   "short": "RBC Ciney",
+   "city": "Ciney",
+   "src": "/uploads/club1323/club_ref_1130.png",
+   "logo": "logos/1323.png"
+  },
+  {
+   "id": 1294,
+   "ref": "914",
+   "name": "RBC Croatia Oupeye",
+   "short": "RBC Oupeye",
+   "city": "Oupeye",
+   "src": "uploads/club1294/cerf-croate-logo-oupeye-256x256.jpg",
+   "logo": "logos/1294.png"
+  },
+  {
+   "id": 1330,
+   "ref": "1215",
+   "name": "RBC Dison Andrimont",
+   "short": "RBC Dison Andrimont",
+   "city": "Andrimont",
+   "src": "uploads/club1330/1215-rbc-dison-andrimont.png",
+   "logo": "logos/1330.png"
+  },
+  {
+   "id": 1228,
+   "ref": "45",
+   "name": "RBC Éclair",
+   "short": "RBC Éclair",
+   "city": "Bruxelles",
+   "src": "/uploads/club1228/club_ref_45.png",
+   "logo": "logos/1228.png"
+  },
+  {
+   "id": 1369,
+   "ref": "1578",
+   "name": "RBC Erpent",
+   "short": "RBC Erpent",
+   "city": "Erpent",
+   "src": "uploads2/logo-royal-bce-fond-transparent.png",
+   "logo": "logos/1369.png"
+  },
+  {
+   "id": 1227,
+   "ref": "44",
+   "name": "RBC Esneux",
+   "short": "RBC Esneux",
+   "city": "Esneux",
+   "src": "uploads/club1227/rbc-esneux-2019.png",
+   "logo": "logos/1227.png"
+  },
+  {
+   "id": 1311,
+   "ref": "1034",
+   "name": "RBC Haneffe",
+   "short": "RBC Haneffe",
+   "city": "Awans",
+   "src": "uploads/club1311/1034-rbc-haneffe.jpeg",
+   "logo": "logos/1311.png"
+  },
+  {
+   "id": 1393,
+   "ref": "1741",
+   "name": "RBC Herve-Battice",
+   "short": "RBC Herve-Battice",
+   "city": "Battice",
+   "src": "uploads/club1393/3472-rbchb-logo-net.jpg",
+   "logo": "logos/1393.png"
+  },
+  {
+   "id": 1303,
+   "ref": "967",
+   "name": "RBC Montagnard",
+   "short": "RBC Montagnard",
+   "city": "Montigny-Le-Tilleul",
+   "src": "uploads/club1303/rbc-montagnard.JPG",
+   "logo": "logos/1303.png"
+  },
+  {
+   "id": 1265,
+   "ref": "397",
+   "name": "RBC Morlanwelz",
+   "short": "RBC Morlanwelz",
+   "city": "Dour",
+   "src": "/uploads/club1265/club_ref_397.png",
+   "logo": "logos/1265.png"
+  },
+  {
+   "id": 1229,
+   "ref": "46",
+   "name": "RBC Pepinster East Belgium",
+   "short": "RBC Pepinster",
+   "city": "Pepinster",
+   "src": "uploads/club1229/0046-rbc-pepinster-eb.png",
+   "logo": "logos/1229.png"
+  },
+  {
+   "id": 1520,
+   "ref": "200046",
+   "name": "RBC Verviers Pepinster",
+   "short": "RBC Verviers Pepinster",
+   "city": "Verviers",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1332,
+   "ref": "1245",
+   "name": "RBC Visé",
+   "short": "RBC Visé",
+   "city": "Visé",
+   "src": "uploads2/1245-rbc-vise_1.png",
+   "logo": "logos/1332.png"
+  },
+  {
+   "id": 1275,
+   "ref": "550",
+   "name": "RBC Wanze",
+   "short": "RBC Wanze",
+   "city": "Wanze",
+   "src": "uploads/club1275/0550-rbc-wanze.jpg",
+   "logo": "logos/1275.png"
+  },
+  {
+   "id": 19842,
+   "ref": "73",
+   "name": "RBC Waterloo-B",
+   "short": "RBC Waterloo-B",
+   "city": "Bruxelles (ixelles)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1276,
+   "ref": "565",
+   "name": "RBC Welkenraedt",
+   "short": "RBC Welkenraedt",
+   "city": "Lontzen",
+   "src": "/uploads/club1276/club_ref_565.png",
+   "logo": "logos/1276.png"
+  },
+  {
+   "id": 1341,
+   "ref": "1325",
+   "name": "RCBE 2000",
+   "short": "RCBE 2000",
+   "city": "Erquelinnes",
+   "src": "uploads/club1341/1325-rcbe-2000.jpg",
+   "logo": "logos/1341.png"
+  },
+  {
+   "id": 1320,
+   "ref": "1090",
+   "name": "RCS Faulx Les Tombes",
+   "short": "RCS Faulx Les Tombes",
+   "city": "Gesves",
+   "src": "/uploads/club1320/club_ref_1090.png",
+   "logo": "logos/1320.png"
+  },
+  {
+   "id": 1452,
+   "ref": "2502",
+   "name": "Rebond Musson",
+   "short": "Rebond Musson",
+   "city": "Musson",
+   "src": "/uploads/club1452/club_ref_2502.png",
+   "logo": "logos/1452.png"
+  },
+  {
+   "id": 1380,
+   "ref": "1623",
+   "name": "Rebond Neuvillois",
+   "short": "Rebond Neuvillois",
+   "city": "Seraing",
+   "src": "uploads/club1380/logo-rebond-neuvillois.jpeg",
+   "logo": "logos/1380.png"
+  },
+  {
+   "id": 255980,
+   "ref": "2707",
+   "name": "Red Sox Marcinelle",
+   "short": "Red Sox Marcinelle",
+   "city": "Monceau-sur-Sambre",
+   "src": "uploads/club255980/red-sox-marcinelle.jpeg",
+   "logo": "logos/255980.png"
+  },
+  {
+   "id": 263146,
+   "ref": "1304",
+   "name": "Red Vic Wilrijk",
+   "short": "Red Vic Wilrijk",
+   "city": "",
+   "src": "uploads/club263146/1304-red-vic-wilrijk.png",
+   "logo": "logos/263146.png"
+  },
+  {
+   "id": 263125,
+   "ref": "2737",
+   "name": "Renouveau Basket Club De Mettet",
+   "short": "RBC Mettet",
+   "city": "Hanzinelle",
+   "src": "uploads/club263125/2737-rbc-mettet.png",
+   "logo": "logos/263125.png"
+  },
+  {
+   "id": 263098,
+   "ref": "2726",
+   "name": "Renouveau Eclairs Pont-de-Loup",
+   "short": "RE Pont-de-Loup",
+   "city": "Ransart",
+   "src": "uploads/club263098/pole-elite-pdl.png",
+   "logo": "logos/263098.png"
+  },
+  {
+   "id": 19804,
+   "ref": "2220",
+   "name": "Rhode Basket 2001r",
+   "short": "Rhode Basket 2001r",
+   "city": "Rhode-saint-genèse",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19841,
+   "ref": "2557",
+   "name": "Rixensart B.C.rt",
+   "short": "Rixensart B.C.rt",
+   "city": "Rixensart",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19965,
+   "ref": "2635",
+   "name": "Roquette Cl. Honnelles",
+   "short": "Roquette Cl. Honnelles",
+   "city": "Hensies",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19826,
+   "ref": "226",
+   "name": "Roy.Belge Wat.Boitsfor",
+   "short": "Roy.Belge Wat.Boitsfor",
+   "city": "Grimbergen",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19797,
+   "ref": "1493",
+   "name": "Roy.Ch.Quint",
+   "short": "Roy.Ch.Quint",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19838,
+   "ref": "75",
+   "name": "Roy.Rac.Club Bruxelles",
+   "short": "Roy.Rac.Club Bruxelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19901,
+   "ref": "993",
+   "name": "Roy.Un.Corpo.Verviers",
+   "short": "Roy.Un.Corpo.Verviers",
+   "city": "Stembert",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19856,
+   "ref": "1183",
+   "name": "Royal 66 Haut Pre BC",
+   "short": "Royal 66 Haut Pre BC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19759,
+   "ref": "2401",
+   "name": "Royal A.S.Maccabi Brux",
+   "short": "Royal A.S.Maccabi Brux",
+   "city": "Bruxelles (ixelles)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1262,
+   "ref": "329",
+   "name": "Royal Anderlecht",
+   "short": "Royal Anderlecht",
+   "city": "Wauthier-Braine",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1267,
+   "ref": "425",
+   "name": "Royal Ans BBC",
+   "short": "Royal Ans BBC",
+   "city": "Alleur",
+   "src": "/uploads/club1267/club_ref_425.png",
+   "logo": "logos/1267.png"
+  },
+  {
+   "id": 1241,
+   "ref": "123",
+   "name": "Royal APSA 1865",
+   "short": "Royal APSA 1865",
+   "city": "Neder-Over-Heembeek",
+   "src": "uploads/club1241/royal-apsa-32.jpg",
+   "logo": "logos/1241.png"
+  },
+  {
+   "id": 1388,
+   "ref": "1702",
+   "name": "Royal Basket Club Belgrade",
+   "short": "R.B.C. Belgrade",
+   "city": "Belgrade",
+   "src": "uploads/club1388/1702-rbc-belgrade.jpg",
+   "logo": "logos/1388.png"
+  },
+  {
+   "id": 1384,
+   "ref": "1655",
+   "name": "Royal Basket Club Libramont",
+   "short": "RBC Libramont",
+   "city": "Libramont-chevigny",
+   "src": "uploads/club1384/1655-rbc-libramont.jpg",
+   "logo": "logos/1384.png"
+  },
+  {
+   "id": 263088,
+   "ref": "201702",
+   "name": "Royal Basket Club Namur-Belgrade",
+   "short": "R.B.C. Namur-Belgrade",
+   "city": "Belgrade",
+   "src": "uploads/club263088/1702-rbc-belgrade.jpg",
+   "logo": "logos/263088.png"
+  },
+  {
+   "id": 1364,
+   "ref": "1500",
+   "name": "Royal Basket Junior Arlonais",
+   "short": "Junior Arlonais",
+   "city": "Arlon",
+   "src": "uploads/club1364/logo-junior-arlonais-2020-icone.png",
+   "logo": "logos/1364.png"
+  },
+  {
+   "id": 1409,
+   "ref": "1898",
+   "name": "Royal Basketball Club Sankt Vith",
+   "short": "RBC Sankt Vith",
+   "city": "Saint-Vith",
+   "src": "uploads2/1898-royal-bc-sankt-vith.png",
+   "logo": "logos/1409.png"
+  },
+  {
+   "id": 1394,
+   "ref": "1752",
+   "name": "Royal BBC Brainois",
+   "short": "RBBC Brainois",
+   "city": "Braine le Comte",
+   "src": "uploads/club1394/1752-bbc-brainois.jpg",
+   "logo": "logos/1394.png"
+  },
+  {
+   "id": 1362,
+   "ref": "1466",
+   "name": "Royal BC Alleur",
+   "short": "RBC Alleur",
+   "city": "Ans",
+   "src": "uploads/club1362/bc-alleur-16-01-20.jpg",
+   "logo": "logos/1362.png"
+  },
+  {
+   "id": 1255,
+   "ref": "236",
+   "name": "Royal BC Awans",
+   "short": "Royal BC Awans",
+   "city": "Awans",
+   "src": "uploads/club1255/0236-rbc-awans.jpg",
+   "logo": "logos/1255.png"
+  },
+  {
+   "id": 1400,
+   "ref": "1792",
+   "name": "Royal BC Éghezée",
+   "short": "RBC Éghezée",
+   "city": "Leuze (nam.)",
+   "src": "uploads/club1400/1792-rbc-eghezee.png",
+   "logo": "logos/1400.png"
+  },
+  {
+   "id": 1293,
+   "ref": "910",
+   "name": "Royal BC Fonds De Foret",
+   "short": "Royal BC Fonds De Foret",
+   "city": "Trooz",
+   "src": "uploads/club1293/awbb-logo-couleur-vectoriel.jpg",
+   "logo": "logos/1293.png"
+  },
+  {
+   "id": 1370,
+   "ref": "1579",
+   "name": "Royal BC Loyers",
+   "short": "RBC Loyers",
+   "city": "Loyers",
+   "src": "uploads/club1370/logo-rbcl-1.png",
+   "logo": "logos/1370.png"
+  },
+  {
+   "id": 1296,
+   "ref": "925",
+   "name": "Royal BC Maillen",
+   "short": "Royal BC Maillen",
+   "city": "Assesse",
+   "src": "uploads/club1296/0925-rbc-maillen.jpg",
+   "logo": "logos/1296.png"
+  },
+  {
+   "id": 1244,
+   "ref": "146",
+   "name": "Royal BC Marcinelle",
+   "short": "RBC Marcinelle",
+   "city": "Marcinelle",
+   "src": "uploads2/marcinele-logo-no-bg.png",
+   "logo": "logos/1244.png"
+  },
+  {
+   "id": 1392,
+   "ref": "1728",
+   "name": "Royal BC Othée",
+   "short": "RBC Othée",
+   "city": "Fexhe le haut clocher",
+   "src": "uploads/club1392/1728-bc-othee.png",
+   "logo": "logos/1392.png"
+  },
+  {
+   "id": 1347,
+   "ref": "1353",
+   "name": "Royal BC Saint-Hubert",
+   "short": "Royal BC Saint-Hubert",
+   "city": "St-Hubert",
+   "src": "/uploads/club1347/club_ref_1353.png",
+   "logo": "logos/1347.png"
+  },
+  {
+   "id": 19912,
+   "ref": "366",
+   "name": "Royal BC Sin Sombreffe",
+   "short": "Royal BC Sin Sombreffe",
+   "city": "Sombreffe",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1343,
+   "ref": "1331",
+   "name": "Royal BC Wezembeek Oppem",
+   "short": "Royal BC Wezembeek Oppem",
+   "city": "Etterbeek",
+   "src": "/uploads/club1343/club_ref_1331.png",
+   "logo": "logos/1343.png"
+  },
+  {
+   "id": 1236,
+   "ref": "78",
+   "name": "Royal BC.Prayon",
+   "short": "Royal BC.Prayon",
+   "city": "Trooz",
+   "src": "uploads/club1236/0078-rbc-prayon.jpg",
+   "logo": "logos/1236.png"
+  },
+  {
+   "id": 1322,
+   "ref": "1106",
+   "name": "Royal Blaregnies BC",
+   "short": "Royal Blaregnies BC",
+   "city": "Blaregnies",
+   "src": "uploads/club1322/logo-rbbc-1106.jpg",
+   "logo": "logos/1322.png"
+  },
+  {
+   "id": 1230,
+   "ref": "48",
+   "name": "Royal CA Jette",
+   "short": "Royal CA Jette",
+   "city": "Anderlecht",
+   "src": "uploads/club1230/logo-royal-ca-jette-page-0001.jpg",
+   "logo": "logos/1230.png"
+  },
+  {
+   "id": 1344,
+   "ref": "1336",
+   "name": "Royal Canter Schaerbeek",
+   "short": "Royal Canter Schaerbeek",
+   "city": "Schaerbeek",
+   "src": "/uploads/club1344/club_ref_1336.png",
+   "logo": "logos/1344.png"
+  },
+  {
+   "id": 1242,
+   "ref": "130",
+   "name": "Royal Castors Braine",
+   "short": "Royal Castors Braine",
+   "city": "Braine-l'Alleud",
+   "src": "uploads/club1242/castors-braine.jpg",
+   "logo": "logos/1242.png"
+  },
+  {
+   "id": 1334,
+   "ref": "1249",
+   "name": "Royal Club Sportif Bouge",
+   "short": "RCS Bouge",
+   "city": "Bouge",
+   "src": "uploads/club1334/1249-rcs-bouge-basket_1.png",
+   "logo": "logos/1334.png"
+  },
+  {
+   "id": 19974,
+   "ref": "154",
+   "name": "Royal CPH Spirou Gilly",
+   "short": "Royal CPH Spirou Gilly",
+   "city": "Ransart",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1271,
+   "ref": "466",
+   "name": "Royal CS Natoye",
+   "short": "Royal CS Natoye",
+   "city": "Natoye",
+   "src": "uploads2/0466-rcs-natoye.jpg",
+   "logo": "logos/1271.png"
+  },
+  {
+   "id": 1263,
+   "ref": "363",
+   "name": "Royal Eclair BC Sombreffe",
+   "short": "Royal Eclair BC Sombreffe",
+   "city": "Sombreffe",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1246,
+   "ref": "151",
+   "name": "Royal Eclairs Pont-De-Loup",
+   "short": "RE Pont-de-Loup",
+   "city": "Roselies",
+   "src": "uploads/club1246/0151-eclairs-pont-de-loup.jpg",
+   "logo": "logos/1246.png"
+  },
+  {
+   "id": 1273,
+   "ref": "496",
+   "name": "Royal Essor BC Templeuve",
+   "short": "REBC Templeuve",
+   "city": "Tournai",
+   "src": "uploads/club1273/rebc-templeuve.JPG",
+   "logo": "logos/1273.png"
+  },
+  {
+   "id": 1301,
+   "ref": "959",
+   "name": "Royal Excelsior Brussels",
+   "short": "Royal Excelsior Brussels",
+   "city": "Neder-Over-Heembeek",
+   "src": "uploads2/0959-royal-excelsior-brussels.jpg",
+   "logo": "logos/1301.png"
+  },
+  {
+   "id": 1470,
+   "ref": "2585",
+   "name": "Royal Fortis club Brux",
+   "short": "Royal Fortis club Brux",
+   "city": "Heverlee",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1259,
+   "ref": "266",
+   "name": "Royal Gallia BC Beez",
+   "short": "Royal Gallia BC Beez",
+   "city": "Beez",
+   "src": "/uploads/club1259/club_ref_266.png",
+   "logo": "logos/1259.png"
+  },
+  {
+   "id": 1253,
+   "ref": "206",
+   "name": "Royal Herbuchenne Dinant",
+   "short": "Royal Herbuchenne Dinant",
+   "city": "Foy-Notre-Dame",
+   "src": "uploads/club1253/rbch-dinant.JPG",
+   "logo": "logos/1253.png"
+  },
+  {
+   "id": 1306,
+   "ref": "994",
+   "name": "Royal Intercorporation Liège",
+   "short": "Royal Intercorporation Liège",
+   "city": "Ans",
+   "src": "uploads/club1306/awbb-png.png",
+   "logo": "logos/1306.png"
+  },
+  {
+   "id": 1355,
+   "ref": "1423",
+   "name": "Royal IV Brussels",
+   "short": "Royal IV Brussels",
+   "city": "Bruxelles",
+   "src": "/uploads/club1355/club_ref_1423.png",
+   "logo": "logos/1355.png"
+  },
+  {
+   "id": 19817,
+   "ref": "1225",
+   "name": "Royal Ixelles Fem",
+   "short": "Royal Ixelles Fem",
+   "city": "Kraainem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19831,
+   "ref": "2581",
+   "name": "Royal Ixelles S.P.r",
+   "short": "Royal Ixelles S.P.r",
+   "city": "Bruxelles (ixelles)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1280,
+   "ref": "689",
+   "name": "Royal Jodoigne Basket",
+   "short": "Royal Jodoigne Basket",
+   "city": "Jodoigne",
+   "src": "/uploads/club1280/club_ref_689.png",
+   "logo": "logos/1280.png"
+  },
+  {
+   "id": 1251,
+   "ref": "197",
+   "name": "Royal JS Grivegnee",
+   "short": "Royal JS Grivegnee",
+   "city": "Jemeppe-Sur-Meuse",
+   "src": "uploads/club1251/0197-rjs-grivegnee.jpg",
+   "logo": "logos/1251.png"
+  },
+  {
+   "id": 1371,
+   "ref": "1584",
+   "name": "Royal La Chenaie Uccle Basket Club",
+   "short": "Royal La Chenaie Uccle BC",
+   "city": "Bruxelles (uccle)",
+   "src": "uploads/club1371/1584-la-chenaie.jpg",
+   "logo": "logos/1371.png"
+  },
+  {
+   "id": 1378,
+   "ref": "1610",
+   "name": "Royal Linthout BC W.S.",
+   "short": "Royal Linthout BC W.S.",
+   "city": "Woluwé-Saint-Lambert",
+   "src": "uploads/club1378/royal-linthout-bc.png",
+   "logo": "logos/1378.png"
+  },
+  {
+   "id": 1466,
+   "ref": "2561",
+   "name": "Royal Maccabi A.S.",
+   "short": "Royal Maccabi A.S.",
+   "city": "Bruxelles",
+   "src": "uploads/club1466/awbb-png_2.png",
+   "logo": "logos/1466.png"
+  },
+  {
+   "id": 1240,
+   "ref": "108",
+   "name": "Royal Mosa Athletic Club 1941",
+   "short": "Royal Mosa Athletic Club",
+   "city": "Angleur",
+   "src": "uploads/club1240/0108-royal-mosa-ac.jpg",
+   "logo": "logos/1240.png"
+  },
+  {
+   "id": 1249,
+   "ref": "193",
+   "name": "Royal Mosa Jambes",
+   "short": "Royal Mosa Jambes",
+   "city": "Jambes",
+   "src": "/uploads/club1249/club_ref_193.png",
+   "logo": "logos/1249.png"
+  },
+  {
+   "id": 1266,
+   "ref": "400",
+   "name": "Royal Murprotec Nivelles Basketball",
+   "short": "Royal Nivelles Basketball",
+   "city": "Nivelles",
+   "src": "uploads2/470-royal-nivelles-basketball.png",
+   "logo": "logos/1266.png"
+  },
+  {
+   "id": 1256,
+   "ref": "237",
+   "name": "Royal OIBC Dolhain",
+   "short": "Royal OIBC Dolhain",
+   "city": "Limbourg",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19840,
+   "ref": "55",
+   "name": "Royal Olympic Femina C",
+   "short": "Royal Olympic Femina C",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1389,
+   "ref": "1704",
+   "name": "Royal Rebond Ottignies-LLN",
+   "short": "R. Rebond Ottignies-LLN",
+   "city": "Céroux-Mousty",
+   "src": "uploads/club1389/1704-rebond-ottignies.png",
+   "logo": "logos/1389.png"
+  },
+  {
+   "id": 1345,
+   "ref": "1338",
+   "name": "Royal Renaissance Basket Montegnée",
+   "short": "Royal Renaissance Basket Montegnée",
+   "city": "Saint-Nicolas",
+   "src": "uploads/club1345/logo-royal-renaissance-basket-montegn-e.jpg",
+   "logo": "logos/1345.png"
+  },
+  {
+   "id": 19867,
+   "ref": "47",
+   "name": "Royal Reveil Liege BC",
+   "short": "Royal Reveil Liege BC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19858,
+   "ref": "29",
+   "name": "Royal Rouheid B.C.",
+   "short": "Royal Rouheid B.C.",
+   "city": "Wegnez",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1238,
+   "ref": "91",
+   "name": "Royal Spa Basket Club",
+   "short": "Royal Spa Basket Club",
+   "city": "Spa",
+   "src": "/uploads/club1238/club_ref_91.png",
+   "logo": "logos/1238.png"
+  },
+  {
+   "id": 1235,
+   "ref": "70",
+   "name": "Royal UAA Etterbeek",
+   "short": "Royal UAA Etterbeek",
+   "city": "Etterbeek",
+   "src": "/uploads/club1235/club_ref_70.png",
+   "logo": "logos/1235.png"
+  },
+  {
+   "id": 1269,
+   "ref": "434",
+   "name": "Royal Union Bellaire",
+   "short": "Royal Union Bellaire",
+   "city": "Beyne-Heusay",
+   "src": "/uploads/club1269/club_ref_434.png",
+   "logo": "logos/1269.png"
+  },
+  {
+   "id": 1304,
+   "ref": "970",
+   "name": "Royal Waterloo Basket",
+   "short": "Royal Waterloo Basket",
+   "city": "Waterloo",
+   "src": "/uploads/club1304/club_ref_970.png",
+   "logo": "logos/1304.png"
+  },
+  {
+   "id": 1277,
+   "ref": "572",
+   "name": "Royale Dottignies",
+   "short": "Royale Dottignies",
+   "city": "Mouscron",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1391,
+   "ref": "1727",
+   "name": "Royale US Awans",
+   "short": "Royale US Awans",
+   "city": "Awans",
+   "src": "uploads/club1391/1727-royal-us-awans.png",
+   "logo": "logos/1391.png"
+  },
+  {
+   "id": 1401,
+   "ref": "1795",
+   "name": "RPC Anderlecht",
+   "short": "RPC Anderlecht",
+   "city": "Jette",
+   "src": "uploads/club1401/rpc-anderlecht.png",
+   "logo": "logos/1401.png"
+  },
+  {
+   "id": 1512,
+   "ref": "19",
+   "name": "RS Femina Visé",
+   "short": "RS Femina Visé",
+   "city": "Visé",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1302,
+   "ref": "961",
+   "name": "RSW Liège Basket",
+   "short": "RSW Liège Basket",
+   "city": "Esneux",
+   "src": "uploads/club1302/rsw-li-ge.png",
+   "logo": "logos/1302.png"
+  },
+  {
+   "id": 233671,
+   "ref": "1389",
+   "name": "Rucon Gembo Koninklijke Basketbalclub",
+   "short": "Rucon Gembo Kon. Basketba",
+   "city": "Hoboken",
+   "src": "uploads/club233671/gembo-borgerhout-a.jpg",
+   "logo": "logos/233671.png"
+  },
+  {
+   "id": 1295,
+   "ref": "924",
+   "name": "Rus Centre Gaume Fratin",
+   "short": "Rus Centre Gaume Fratin",
+   "city": "Fratin",
+   "src": "/uploads/club1295/club_ref_924.png",
+   "logo": "logos/1295.png"
+  },
+  {
+   "id": 1372,
+   "ref": "1588",
+   "name": "RUS Mariembourg",
+   "short": "RUS Mariembourg",
+   "city": "Beauraing",
+   "src": "/uploads/club1372/club_ref_1588.png",
+   "logo": "logos/1372.png"
+  },
+  {
+   "id": 19978,
+   "ref": "96",
+   "name": "Rus Tournai",
+   "short": "Rus Tournai",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19921,
+   "ref": "2539",
+   "name": "S.L.S.Bois De Villers",
+   "short": "S.L.S.Bois De Villers",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19836,
+   "ref": "2648",
+   "name": "S.W.I.F.T. BBC",
+   "short": "S.W.I.F.T. BBC",
+   "city": "Schaerbeek",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19827,
+   "ref": "358",
+   "name": "Sabena Welfare C.B.",
+   "short": "Sabena Welfare C.B.",
+   "city": "Zaventem",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19799,
+   "ref": "858",
+   "name": "Saint Roch BBC",
+   "short": "Saint Roch BBC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19936,
+   "ref": "1834",
+   "name": "Saint Servaitoise",
+   "short": "Saint Servaitoise",
+   "city": "Belgrade",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19916,
+   "ref": "963",
+   "name": "Sambrien Moustier S/s",
+   "short": "Sambrien Moustier S/s",
+   "city": "Moustier-sur-sambre",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19754,
+   "ref": "2422",
+   "name": "Sapeurs Pompiers Bruxe",
+   "short": "Sapeurs Pompiers Bruxe",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19785,
+   "ref": "2444",
+   "name": "Sardarabad Bruxelles",
+   "short": "Sardarabad Bruxelles",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19950,
+   "ref": "1827",
+   "name": "Schoppach Arlonux",
+   "short": "Schoppach Arlonux",
+   "city": "Arlon",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263153,
+   "ref": "2596146",
+   "name": "Sélection Provinciale BBW",
+   "short": "Sélection prov. BBW",
+   "city": "",
+   "src": "uploads/club263153/diapositive4.JPG",
+   "logo": "logos/263153.png"
+  },
+  {
+   "id": 263151,
+   "ref": "2596145",
+   "name": "Sélection provinciale Hainaut",
+   "short": "Sélection prov. Hainaut",
+   "city": "",
+   "src": "uploads/club263151/diapositive5.JPG",
+   "logo": "logos/263151.png"
+  },
+  {
+   "id": 263150,
+   "ref": "2596144",
+   "name": "Sélection Provinciale Liège",
+   "short": "Sélection prov. Liège",
+   "city": "",
+   "src": "uploads/club263150/diapositive1.JPG",
+   "logo": "logos/263150.png"
+  },
+  {
+   "id": 263155,
+   "ref": "2596148",
+   "name": "Sélection Provinciale Luxembourg",
+   "short": "Sélection prov. Lux",
+   "city": "",
+   "src": "uploads/club263155/diapositive3.JPG",
+   "logo": "logos/263155.png"
+  },
+  {
+   "id": 263154,
+   "ref": "2596147",
+   "name": "Sélection Provinciale Namur",
+   "short": "Sélection prov. Namur",
+   "city": "",
+   "src": "uploads/club263154/logo-provinces.jpg",
+   "logo": "logos/263154.png"
+  },
+  {
+   "id": 19954,
+   "ref": "1960",
+   "name": "Semois Etalleux",
+   "short": "Semois Etalleux",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1232,
+   "ref": "65",
+   "name": "Seraing Basket Club",
+   "short": "Seraing Basket Club",
+   "city": "Seraing",
+   "src": "/uploads/club1232/club_ref_65.png",
+   "logo": "logos/1232.png"
+  },
+  {
+   "id": 19862,
+   "ref": "1511",
+   "name": "Seraing BC Fem.",
+   "short": "Seraing BC Fem.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19800,
+   "ref": "1000",
+   "name": "Service Social de La P",
+   "short": "Service Social de La P",
+   "city": "Lede",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233673,
+   "ref": "1499",
+   "name": "Soba Antwerpen.",
+   "short": "Soba Antwerpen.",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263166,
+   "ref": "253",
+   "name": "Sobabee Bazel@Den Draver",
+   "short": "Sobabee Den Draver",
+   "city": "Burcht",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1395,
+   "ref": "1755",
+   "name": "Soleil Levant Ellignies Ste Anne",
+   "short": "Soleil Levant Ellignies Ste Anne",
+   "city": "Quevaucamps",
+   "src": "uploads/club1395/logo-soleil-levant.jpg",
+   "logo": "logos/1395.png"
+  },
+  {
+   "id": 19917,
+   "ref": "1404",
+   "name": "Souvenir Jambes",
+   "short": "Souvenir Jambes",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19873,
+   "ref": "2468",
+   "name": "Spa Femina e",
+   "short": "Spa Femina e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19905,
+   "ref": "2403",
+   "name": "Speciale Nessonvaux",
+   "short": "Speciale Nessonvaux",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19879,
+   "ref": "2442",
+   "name": "Speciale Spa Fraineuse",
+   "short": "Speciale Spa Fraineuse",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19844,
+   "ref": "2490",
+   "name": "Spinbabee Dessel Ant",
+   "short": "Spinbabee Dessel Ant",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1261,
+   "ref": "284",
+   "name": "Spirou Basket",
+   "short": "Spirou Basket",
+   "city": "Charleroi",
+   "src": "uploads2/0284-val-dieu-spirou.png",
+   "logo": "logos/1261.png"
+  },
+  {
+   "id": 19977,
+   "ref": "2645",
+   "name": "Spirou Basket Jeunes a",
+   "short": "Spirou Basket Jeunes a",
+   "city": "Charleroi",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 248515,
+   "ref": "2705",
+   "name": "Spirou BasketS",
+   "short": "Spirou BasketS",
+   "city": "Charleroi",
+   "src": "/uploads/club248515/club_ref_2705.png",
+   "logo": "logos/248515.png"
+  },
+  {
+   "id": 1308,
+   "ref": "998",
+   "name": "Sportfed.Gehandicapten",
+   "short": "Sportfed.Gehandicapten",
+   "city": "Overijse",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19876,
+   "ref": "2460",
+   "name": "Sprimont Bis e",
+   "short": "Sprimont Bis e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263087,
+   "ref": "2718",
+   "name": "Squadra Mouscron",
+   "short": "Squadra Mouscron",
+   "city": "Estaimpuis",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19864,
+   "ref": "1272",
+   "name": "Standard BC Liege",
+   "short": "Standard BC Liege",
+   "city": "Grâce-hollogne",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1346,
+   "ref": "1344",
+   "name": "Standard Hélécine",
+   "short": "Standard Hélécine",
+   "city": "Orp-jauche",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19853,
+   "ref": "1179",
+   "name": "Standard Perron B.C.Li",
+   "short": "Standard Perron B.C.Li",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1281,
+   "ref": "691",
+   "name": "Stavelot RBC",
+   "short": "Stavelot RBC",
+   "city": "Stavelot",
+   "src": "uploads2/691-stavelot-rbc.jpg",
+   "logo": "logos/1281.png"
+  },
+  {
+   "id": 263126,
+   "ref": "1989",
+   "name": "Stevoort BBC",
+   "short": "Stevoort BBC",
+   "city": "",
+   "src": "uploads/club263126/1989-steevoort.png",
+   "logo": "logos/263126.png"
+  },
+  {
+   "id": 1260,
+   "ref": "268",
+   "name": "T.C.Irish St.Josse",
+   "short": "T.C.Irish St.Josse",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263091,
+   "ref": "2721",
+   "name": "Tatete Basket Club",
+   "short": "TBC",
+   "city": "Koekelberg",
+   "src": "uploads/tatete-basket-club_1.jpg",
+   "logo": "logos/263091.png"
+  },
+  {
+   "id": 20006,
+   "ref": "202320",
+   "name": "TBC Wallonie-Picarde",
+   "short": "TBC Wallonie-Picarde",
+   "city": "Tournai",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19832,
+   "ref": "2629",
+   "name": "Team A2R Molenbeek",
+   "short": "Team A2R Molenbeek",
+   "city": "Uccle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1418,
+   "ref": "2061",
+   "name": "Theux BC",
+   "short": "Theux BC",
+   "city": "Theux",
+   "src": "/uploads/club1418/club_ref_2061.png",
+   "logo": "logos/1418.png"
+  },
+  {
+   "id": 263164,
+   "ref": "2752",
+   "name": "Thunder Condroz Basket",
+   "short": "Thunder Condroz",
+   "city": "Anthisnes",
+   "src": "uploads2/photo-2025-12-16-16-12-33.jpeg",
+   "logo": "logos/263164.png"
+  },
+  {
+   "id": 19944,
+   "ref": "2591",
+   "name": "Total New Team Namur",
+   "short": "Total New Team Namur",
+   "city": "Saint-servais",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1300,
+   "ref": "958",
+   "name": "Tournai E.F. Kain",
+   "short": "TEF Kain",
+   "city": "Tournai",
+   "src": "/uploads/club1300/club_ref_958.png",
+   "logo": "logos/1300.png"
+  },
+  {
+   "id": 263122,
+   "ref": "2734",
+   "name": "Tournai Wapiti Basketball",
+   "short": "Tournai Wapiti",
+   "city": "Montroeul-au-Bois",
+   "src": "uploads/club263122/tournai-wapiti-basketball.jpg",
+   "logo": "logos/263122.png"
+  },
+  {
+   "id": 1406,
+   "ref": "1846",
+   "name": "Tremplin Mouscron",
+   "short": "Tremplin Mouscron",
+   "city": "Mouscron",
+   "src": "/uploads/club1406/club_ref_1846.png",
+   "logo": "logos/1406.png"
+  },
+  {
+   "id": 19782,
+   "ref": "2452",
+   "name": "Tubize B.C.rt",
+   "short": "Tubize B.C.rt",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 233665,
+   "ref": "2536",
+   "name": "Tulikivi Deerlijk .",
+   "short": "Tulikivi Deerlijk .",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1459,
+   "ref": "2535",
+   "name": "UBC Binche",
+   "short": "UBC Binche",
+   "city": "Ressaix",
+   "src": "uploads/club1459/logoubc-2018-def.jpg",
+   "logo": "logos/1459.png"
+  },
+  {
+   "id": 20021,
+   "ref": "166",
+   "name": "Uccle BBC",
+   "short": "Uccle BBC",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1252,
+   "ref": "205",
+   "name": "Uccle Europe",
+   "short": "Uccle Europe",
+   "city": "Petit-Enghien",
+   "src": "/uploads/club1252/club_ref_205.png",
+   "logo": "logos/1252.png"
+  },
+  {
+   "id": 19790,
+   "ref": "1386",
+   "name": "Uccle Tomberg",
+   "short": "Uccle Tomberg",
+   "city": "Bruxelles (uccle)",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1288,
+   "ref": "847",
+   "name": "UJ Koekelberg",
+   "short": "UJ Koekelberg",
+   "city": "Drogenbos",
+   "src": "uploads/club1288/ujk.jpg",
+   "logo": "logos/1288.png"
+  },
+  {
+   "id": 19798,
+   "ref": "1533",
+   "name": "Ulb Rixensart",
+   "short": "Ulb Rixensart",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19915,
+   "ref": "1228",
+   "name": "Un.Roy.Namur",
+   "short": "Un.Roy.Namur",
+   "city": "Namur",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1360,
+   "ref": "1453",
+   "name": "Union Basket Lessines Flobecq",
+   "short": "UBLF",
+   "city": "Lessines",
+   "src": "uploads/club1360/1453-ublf-lessines.jpg",
+   "logo": "logos/1360.png"
+  },
+  {
+   "id": 1368,
+   "ref": "1567",
+   "name": "Union BC Quaregnon",
+   "short": "Union BC Quaregnon",
+   "city": "Erquennes",
+   "src": "uploads/club1368/union-bc-quaregnon-1567.jpeg",
+   "logo": "logos/1368.png"
+  },
+  {
+   "id": 1471,
+   "ref": "2589",
+   "name": "Union Boraine Quaregnon",
+   "short": "UB Quaregnon",
+   "city": "Quaregnon",
+   "src": "/uploads/club1471/club_ref_2589.png",
+   "logo": "logos/1471.png"
+  },
+  {
+   "id": 19891,
+   "ref": "2488",
+   "name": "Union Cointoise e",
+   "short": "Union Cointoise e",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19851,
+   "ref": "1158",
+   "name": "Union Herstal",
+   "short": "Union Herstal",
+   "city": "Liège",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1454,
+   "ref": "2511",
+   "name": "Union Huy Basket",
+   "short": "Union Huy Basket",
+   "city": "Huy",
+   "src": "uploads/club1454/logouhb-noir-copier.jpg",
+   "logo": "logos/1454.png"
+  },
+  {
+   "id": 240823,
+   "ref": "201914",
+   "name": "Union Sportive Vieux Campinaire",
+   "short": "Union Sportive Vieux Campinaire",
+   "city": "Fleurus",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1469,
+   "ref": "2576",
+   "name": "United Basket Woluwé",
+   "short": "United Basket Woluwé",
+   "city": "Woluwe-Saint-Lambert",
+   "src": "/uploads/club1469/club_ref_2576.png",
+   "logo": "logos/1469.png"
+  },
+  {
+   "id": 19808,
+   "ref": "2116",
+   "name": "United Woluwe Girls",
+   "short": "United Woluwe Girls",
+   "city": "Bruxelles",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1396,
+   "ref": "1757",
+   "name": "US Amay",
+   "short": "US Amay",
+   "city": "Flémalle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19898,
+   "ref": "134",
+   "name": "Us Bressoux",
+   "short": "Us Bressoux",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19973,
+   "ref": "155",
+   "name": "US Dampremy",
+   "short": "US Dampremy",
+   "city": "Marcinelle",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1254,
+   "ref": "217",
+   "name": "US Lambusart",
+   "short": "US Lambusart",
+   "city": "Châtelineau",
+   "src": "/uploads/club1254/club_ref_217.png",
+   "logo": "logos/1254.png"
+  },
+  {
+   "id": 1412,
+   "ref": "2719",
+   "name": "US Vieux-Campinaire EBC",
+   "short": "US Vieux-Campinaire EBC",
+   "city": "Fleurus",
+   "src": "uploads/club1412/logo2black.png",
+   "logo": "logos/1412.png"
+  },
+  {
+   "id": 19860,
+   "ref": "200088",
+   "name": "Vaill. Jupille  a Hann",
+   "short": "Vaill. Jupille  a Hann",
+   "city": "Hannut",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1237,
+   "ref": "88",
+   "name": "Vaillante Jupille",
+   "short": "Vaillante Jupille",
+   "city": "Liège",
+   "src": "uploads/club1237/logo-vaillante-jupille.jpg",
+   "logo": "logos/1237.png"
+  },
+  {
+   "id": 19863,
+   "ref": "1785",
+   "name": "Vivegnis BC Dames",
+   "short": "Vivegnis BC Dames",
+   "city": "Hannut",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 19766,
+   "ref": "2340",
+   "name": "Waikiki BBC Ittrois",
+   "short": "Waikiki BBC Ittrois",
+   "city": "",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 1457,
+   "ref": "2532",
+   "name": "Wapiti BBC Beauraing",
+   "short": "Wapiti BBC Beauraing",
+   "city": "Beauraing",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263157,
+   "ref": "2747",
+   "name": "Warriors Basket Club",
+   "short": "WBC",
+   "city": "Lessines",
+   "src": "uploads/club263157/2747-warriors-bc.jpg",
+   "logo": "logos/263157.png"
+  },
+  {
+   "id": 19992,
+   "ref": "2112",
+   "name": "Waudrez BBC",
+   "short": "Waudrez BBC",
+   "city": "Ressaix",
+   "src": "",
+   "logo": null
+  },
+  {
+   "id": 263090,
+   "ref": "2720",
+   "name": "White Tigers Basket",
+   "short": "WTB asbl",
+   "city": "Pepinster",
+   "src": "uploads/club263090/white-tigers-logo-exte-rieur.png",
+   "logo": "logos/263090.png"
+  },
+  {
+   "id": 263131,
+   "ref": "2739",
+   "name": "Wolves Les Bons Villers",
+   "short": "LBV Wolves",
+   "city": "Obaix",
+   "src": "uploads/club263131/2739-wolves-les-bons-villers.png",
+   "logo": "logos/263131.png"
+  },
+  {
+   "id": 263161,
+   "ref": "2750",
+   "name": "Women's Basket Club",
+   "short": "Women's BC",
+   "city": "Anderlecht",
+   "src": "uploads2/2750-womens-basket-club.jpg",
+   "logo": "logos/263161.png"
+  }
+ ]
+}
