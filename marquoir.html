@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquoir Basket — Table de marque</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#181b22; --panel2:#20242d; --line:#2c313c; --txt:#e8eaee; --mut:#9aa1ad;
+    --amber:#ffb300; --red:#ff3b3b; --green:#20b35a; --blue:#3d7bff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px}
+  button{font:inherit;color:inherit;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;user-select:none}
+  button:hover{border-color:#4a5262}
+  button:active{transform:translateY(1px)}
+  button.big{font-size:20px;font-weight:700;padding:12px 16px}
+  button.go{background:var(--green);border-color:var(--green);color:#fff}
+  button.stop{background:var(--red);border-color:var(--red);color:#fff}
+  button.warn{background:#6b4b00;border-color:var(--amber)}
+  button.on{background:var(--amber);border-color:var(--amber);color:#000}
+  input,select,textarea{font:inherit;color:var(--txt);background:#0c0e12;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+  .num{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+  header{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:var(--panel);border-bottom:1px solid var(--line)}
+  header .title{font-weight:800;font-size:18px;margin-right:8px}
+  header .sp{flex:1}
+  .dstat{font-size:12px;color:var(--mut)}
+  .dstat b{color:var(--green)}
+  main{display:grid;grid-template-columns:1fr minmax(420px,1.05fr) 1fr;gap:10px;padding:10px}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
+  .tname{font-size:22px;font-weight:800;padding:8px 12px;border-radius:8px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tscore{font-size:96px;line-height:1;text-align:center;margin:8px 0}
+  .row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .row.c{justify-content:center}
+  .scorebtns button{flex:1;font-size:22px;font-weight:800;padding:12px 0}
+  .box{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:10px}
+  .box h4{margin:0 0 6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:700}
+  .fcount{font-size:40px;min-width:56px;text-align:center;border-radius:8px;padding:0 8px}
+  .fcount.pen{background:var(--red);color:#fff}
+  .dots{font-size:26px;letter-spacing:4px;color:var(--amber)}
+  .players{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:6px}
+  .pl{padding:6px 4px;text-align:center;line-height:1.1}
+  .pl .n{font-size:24px;font-weight:800;font-family:Arial,Helvetica,sans-serif}
+  .pl .nm{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pl .pf{font-size:13px;letter-spacing:1px;color:var(--amber)}
+  .pl.f4{border-color:var(--amber)}
+  .pl.out{background:#4a1010;border-color:var(--red)}
+  .pl.out .n{text-decoration:line-through}
+  .hint{font-size:12px;color:var(--mut)}
+  .center{text-align:center}
+  .per{font-size:22px;font-weight:800}
+  .clock{font-size:110px;line-height:1;color:var(--amber);margin:4px 0}
+  .clock.run{color:#ffd54f}
+  .shot{font-size:72px;line-height:1;color:var(--red)}
+  .shot.off{color:#553}
+  .startbtn{width:100%;font-size:30px !important;padding:16px !important;margin:6px 0}
+  .poss button{min-width:140px}
+  #toBox{display:none;background:#2d2200;border-color:var(--amber)}
+  #brkBox{display:none;background:#0e2233;border-color:var(--blue)}
+  #log{padding:0 10px 10px;color:var(--mut);font-size:13px}
+  #log div{padding:2px 0;border-bottom:1px solid #1d2027}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 10px;z-index:10}
+  .modal.hidden{display:none}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;width:min(980px,100%)}
+  .card h2{margin:0 0 12px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 14px}
+  label.f{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mut)}
+  label.f input[type=number]{width:100%}
+  label.ck{display:flex;gap:8px;align-items:center;font-size:14px}
+  textarea{width:100%;min-height:220px;font-family:ui-monospace,Menlo,Consolas,monospace}
+  #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#000;border:1px solid var(--amber);color:#fff;padding:10px 18px;border-radius:10px;font-size:16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+  #toast.show{opacity:1}
+  kbd{background:#000;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:ui-monospace,Menlo,Consolas,monospace}
+  table.keys td{padding:4px 10px 4px 0}
+</style>
+</head>
+<body>
+<header>
+  <span class="title">🏀 Marquoir Basket</span>
+  <button data-act="open" data-arg="main">📺 Ouvrir le marquoir</button>
+  <button data-act="open" data-arg="shot1">⏱ Écran 24 s n°1</button>
+  <button data-act="open" data-arg="shot2">⏱ Écran 24 s n°2</button>
+  <span class="dstat" id="dstat"></span>
+  <span class="sp"></span>
+  <button data-act="undo" title="Ctrl+Z">↶ Annuler</button>
+  <button data-act="settings">⚙ Réglages / équipes</button>
+  <button data-act="help">⌨ Raccourcis</button>
+  <button data-act="newMatch" id="btnNew">Nouveau match</button>
+</header>
+
+<main>
+  <section id="home"></section>
+
+  <section class="center">
+    <div class="row c">
+      <button data-act="prevPeriod" title="Période précédente">◀</button>
+      <span class="per" id="cPer">PÉRIODE 1</span>
+      <button data-act="nextPeriod" title="Période suivante">▶</button>
+    </div>
+    <div class="clock num" id="cClock">10:00</div>
+    <button class="big go startbtn" id="btnStart" data-act="toggleGame">▶ DÉMARRER <span class="hint">(espace)</span></button>
+    <div class="row c">
+      <button data-act="adjGame" data-arg="-1000">−1 s</button>
+      <button data-act="adjGame" data-arg="-100">−0,1</button>
+      <button data-act="adjGame" data-arg="100">+0,1</button>
+      <button data-act="adjGame" data-arg="1000">+1 s</button>
+      <input id="setGame" size="7" placeholder="mm:ss" title="ex. 7:32 ou 45.3">
+      <button data-act="setGame">Régler</button>
+    </div>
+
+    <div class="box" id="shotBox">
+      <h4>Chrono des tirs</h4>
+      <div class="row c">
+        <span class="shot num" id="cShot">24</span>
+      </div>
+      <div class="row c" style="margin-top:6px">
+        <button class="big" data-act="shotReset" data-arg="24">24 <span class="hint">(V)</span></button>
+        <button class="big" data-act="shotReset" data-arg="14">14 <span class="hint">(B)</span></button>
+        <button data-act="shotToggle" id="btnShotRun">Marche/arrêt 24 seul <span class="hint">(N)</span></button>
+      </div>
+      <div class="row c" style="margin-top:6px">
+        <button data-act="adjShot" data-arg="-1000">−1 s</button>
+        <button data-act="adjShot" data-arg="1000">+1 s</button>
+        <button data-act="shotOff" id="btnShotOff">Éteindre le 24</button>
+      </div>
+    </div>
+
+    <div class="box" id="toBox">
+      <h4>Temps mort en cours</h4>
+      <div class="row c"><span id="toTxt" style="font-size:26px;font-weight:800"></span>
+        <button data-act="endTimeout">Fin du temps mort</button></div>
+    </div>
+    <div class="box" id="brkBox">
+      <h4 id="brkLbl">Pause</h4>
+      <div class="row c"><span id="brkTxt" class="num" style="font-size:34px"></span>
+        <button data-act="brkToggle" id="btnBrk">Pause/reprise</button>
+        <button data-act="endBreak">Arrêter</button></div>
+    </div>
+
+    <div class="box poss">
+      <h4>Flèche de possession <span class="hint">(← →)</span></h4>
+      <div class="row c">
+        <button data-act="poss" data-arg="home" id="btnPossH">◀ Domicile</button>
+        <button data-act="poss" data-arg="none">—</button>
+        <button data-act="poss" data-arg="away" id="btnPossA">Visiteurs ▶</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <h4>Pauses entre périodes</h4>
+      <div class="row c">
+        <button data-act="startBreak" data-arg="short" id="btnBrkShort">Pause 2 min</button>
+        <button data-act="startBreak" data-arg="half" id="btnBrkHalf">Mi-temps 15 min</button>
+        <button class="warn" data-act="horn" title="H">📢 Klaxon <span class="hint">(H)</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="away"></section>
+</main>
+<div id="log"></div>
+
+<!-- Réglages -->
+<div class="modal hidden" id="mSettings">
+  <div class="card">
+    <h2>Réglages du match</h2>
+    <div class="grid3" style="margin-bottom:12px">
+      <label class="f" style="grid-column:span 3">Préréglage
+        <select id="sPreset"></select>
+      </label>
+      <label class="f">Nombre de périodes <input type="number" id="s_periods" min="1" max="8"></label>
+      <label class="f">Durée d'une période (min) <input type="number" id="s_periodMin" min="1" max="30" step="0.5"></label>
+      <label class="f">Durée prolongation (min) <input type="number" id="s_otMin" min="1" max="15" step="0.5"></label>
+      <label class="f">Temps morts 1re mi-temps <input type="number" id="s_toH1" min="0" max="9"></label>
+      <label class="f">Temps morts 2e mi-temps <input type="number" id="s_toH2" min="0" max="9"></label>
+      <label class="f">Temps morts par prolongation <input type="number" id="s_toOT" min="0" max="9"></label>
+      <label class="f">Max. temps morts dans les 2 dernières min (0 = pas de règle) <input type="number" id="s_toLast2" min="0" max="9"></label>
+      <label class="f">Pénalité (lancers) à partir de … fautes d'équipe <input type="number" id="s_teamFoulPenalty" min="1" max="20"></label>
+      <label class="f">Joueur exclu à … fautes <input type="number" id="s_playerFoulOut" min="1" max="10"></label>
+      <label class="f">Chrono des tirs (s) <input type="number" id="s_shot24" min="5" max="60"></label>
+      <label class="f">Remise courte (s) <input type="number" id="s_shot14" min="5" max="60"></label>
+      <label class="f">Durée d'un temps mort (s) <input type="number" id="s_toSec" min="10" max="180"></label>
+      <label class="f">Pause courte (min) <input type="number" id="s_breakShort" min="0" max="30" step="0.5"></label>
+      <label class="f">Mi-temps (min) <input type="number" id="s_breakHalf" min="0" max="30" step="0.5"></label>
+      <label class="f">Volume du klaxon <input type="range" id="s_volume" min="0" max="1" step="0.05"></label>
+    </div>
+    <div class="grid2" style="margin-bottom:12px">
+      <div>
+        <label class="ck"><input type="checkbox" id="s_shotClock"> Utiliser le chrono des tirs (24 s)</label>
+        <label class="ck"><input type="checkbox" id="s_autoShotOff"> Éteindre le 24 quand le temps de jeu restant est plus court</label>
+        <label class="ck"><input type="checkbox" id="s_autoStopLast2"> Arrêter le chrono après un panier dans les 2 dernières min (4e période et prolongations)</label>
+      </div>
+      <div>
+        <label class="ck"><input type="checkbox" id="s_show24OnMain"> Afficher aussi le 24 sur le marquoir principal</label>
+        <label class="ck"><input type="checkbox" id="s_gameOnShot"> Afficher le temps de jeu sous le 24 (écrans 24 s)</label>
+        <label class="f" style="margin-top:6px">Mise à l'échelle des écrans
+          <select id="s_scaleMode">
+            <option value="fit">Garder les proportions (TV, projecteur)</option>
+            <option value="stretch">Remplir tout l'écran (écran LED de format spécial)</option>
+          </select></label>
+      </div>
+    </div>
+    <div class="grid2">
+      <div>
+        <h3 style="margin:6px 0">Équipe à domicile</h3>
+        <div class="row"><input id="tHname" style="flex:1" placeholder="Nom"> <input type="color" id="tHcolor"></div>
+        <p class="hint">Joueurs : un par ligne, « numéro nom » (ex. <code>4 Dupont</code>).</p>
+        <textarea id="tHroster"></textarea>
+      </div>
+      <div>
+        <h3 style="margin:6px 0">Équipe visiteuse</h3>
+        <div class="row"><input id="tAname" style="flex:1" placeholder="Nom"> <input type="color" id="tAcolor"></div>
+        <p class="hint">Joueurs : un par ligne, « numéro nom ».</p>
+        <textarea id="tAroster"></textarea>
+      </div>
+    </div>
+    <div class="row" style="justify-content:flex-end;margin-top:14px">
+      <button data-act="closeModal">Annuler</button>
+      <button class="go big" data-act="applySettings">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Aide -->
+<div class="modal hidden" id="mHelp">
+  <div class="card">
+    <h2>Raccourcis clavier</h2>
+    <table class="keys">
+      <tr><td><kbd>Espace</kbd></td><td>Démarrer / arrêter le chrono (le 24 suit)</td></tr>
+      <tr><td><kbd>V</kbd> / <kbd>B</kbd></td><td>Remettre le chrono des tirs à 24 / 14</td></tr>
+      <tr><td><kbd>N</kbd></td><td>Démarrer / arrêter le 24 seul</td></tr>
+      <tr><td><kbd>A</kbd> <kbd>Z</kbd> <kbd>E</kbd> / <kbd>Q</kbd></td><td>Domicile +1 +2 +3 / −1</td></tr>
+      <tr><td><kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> / <kbd>M</kbd></td><td>Visiteurs +1 +2 +3 / −1</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Flèche de possession</td></tr>
+      <tr><td><kbd>H</kbd></td><td>Klaxon</td></tr>
+      <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Annuler la dernière action (points, fautes, temps morts)</td></tr>
+    </table>
+    <h3>Fautes des joueurs</h3>
+    <p>Clic sur un joueur = +1 faute (et +1 faute d'équipe). Clic droit (ou Maj+clic) = retirer une faute.</p>
+    <h3>Écrans</h3>
+    <p>Ouvrez le marquoir et/ou les écrans 24 s, glissez chaque fenêtre sur la TV, le projecteur ou l'écran LED, puis <b>double-cliquez</b> dessus pour passer en plein écran (ou touche F11). Sous Windows, <kbd>Win</kbd>+<kbd>Maj</kbd>+<kbd>→</kbd> envoie la fenêtre sur l'écran suivant.</p>
+    <p>Laissez cette fenêtre de table ouverte : c'est elle qui fait tourner les chronos. Le match est enregistré en continu ; si le navigateur se ferme, rouvrez le fichier : le match reprend où il en était, chronos arrêtés.</p>
+    <div class="row" style="justify-content:flex-end"><button data-act="closeModal">Fermer</button></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+'use strict';
+/* ================================================================
+   Marquoir Basket — un seul fichier, hors ligne, Chrome/Edge/Safari
+   ================================================================ */
+
+const PRESETS = {
+  seniors:  {label:'Seniors FIBA — 4 × 10 min, 24 s',         periods:4, periodMin:10, otMin:5, shotClock:true},
+  jeunes10: {label:'Jeunes — 4 × 10 min, 24 s',                periods:4, periodMin:10, otMin:5, shotClock:true},
+  jeunes8:  {label:'Jeunes — 4 × 8 min, 24 s',                 periods:4, periodMin:8,  otMin:4, shotClock:true},
+  jeunes8s: {label:'Jeunes — 4 × 8 min, sans 24 s',            periods:4, periodMin:8,  otMin:4, shotClock:false},
+  mini:     {label:'Mini-basket — 6 × 6 min, sans 24 s',       periods:6, periodMin:6,  otMin:3, shotClock:false},
+  custom:   {label:'Personnalisé'}
+};
+const BASE_CFG = {
+  preset:'seniors', periods:4, periodMin:10, otMin:5, shotClock:true, shot24:24, shot14:14,
+  toH1:2, toH2:3, toOT:1, toLast2:2, toSec:60, teamFoulPenalty:4, playerFoulOut:5,
+  breakShort:2, breakHalf:15, autoShotOff:true, autoStopLast2:true, show24OnMain:true,
+  gameOnShot:true, scaleMode:'fit', volume:0.8
+};
+const STORE_KEY = 'marquoir-basket-v1';
+
+function newTeam(name, color){ return {name, color, score:0, fouls:{}, to:{}, toL2:0, players:[]}; }
+function defaultState(){
+  return { cfg:{...BASE_CFG}, home:newTeam('DOMICILE','#c62828'), away:newTeam('VISITEURS','#1565c0'),
+           period:1, poss:null, shotOff:false };
+}
+
+/* ---------- chronos basés sur l'horloge (pas de dérive) ---------- */
+class Timer{
+  constructor(ms){ this.base=ms; this.t0=0; this.running=false; }
+  get ms(){ return this.running ? Math.max(0, this.base-(performance.now()-this.t0)) : this.base; }
+  set(ms){ this.base=Math.max(0, Math.round(ms)); this.t0=performance.now(); }
+  start(){ if(this.running || this.base<=0) return false; this.t0=performance.now(); this.running=true; return true; }
+  stop(){ if(!this.running) return; this.base=this.ms; this.running=false; }
+}
+
+let S = defaultState();
+const game = new Timer(S.cfg.periodMin*60000);
+const shot = new Timer(S.cfg.shot24*1000);
+const TO  = {active:false, team:null, timer:new Timer(60000), warned:false};
+const BRK = {active:false, label:'', timer:new Timer(0)};
+let flashMsg = null;            // {text, kind, team, until}
+const undoStack = [];
+const logLines = [];
+
+/* ---------- utilitaires ---------- */
+const $ = id => document.getElementById(id);
+const C = () => S.cfg;
+const other = t => t==='home'?'away':'home';
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function fmtGame(ms){
+  if(ms<60000){ const t=Math.floor(ms/100); return Math.floor(t/10)+'.'+(t%10); }
+  const s=Math.ceil(ms/1000); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+}
+function fmtMMSS(ms){ const s=Math.ceil(ms/1000); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
+function fmtShot(ms){
+  if(ms<=0) return '0';
+  if(ms<5000){ const t=Math.floor(ms/100); return Math.floor(t/10)+'.'+(t%10); }
+  return String(Math.ceil(ms/1000));
+}
+function parseTime(str){
+  str=String(str).trim().replace(',', '.');
+  if(!str) return null;
+  let sec;
+  if(str.includes(':')){ const [m,s]=str.split(':'); sec=(parseInt(m,10)||0)*60+(parseFloat(s)||0); }
+  else sec=parseFloat(str);
+  return isFinite(sec) && sec>=0 ? Math.round(sec*1000) : null;
+}
+function textOn(hex){
+  const h=hex.replace('#',''); const r=parseInt(h.substr(0,2),16), g=parseInt(h.substr(2,2),16), b=parseInt(h.substr(4,2),16);
+  return (0.299*r+0.587*g+0.114*b) > 150 ? '#000' : '#fff';
+}
+let toastT=0;
+function toast(msg){ const t=$('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('show'),2200); }
+
+/* ---------- règles ---------- */
+const isOT = (p=S.period) => p > C().periods;
+const periodDur = (p=S.period) => (isOT(p)?C().otMin:C().periodMin)*60000;
+const foulKey = (p=S.period) => Math.min(p, C().periods);           // en prolongation : fautes de la dernière période
+function periodName(p=S.period){ return isOT(p) ? 'PROLONGATION'+(p-C().periods>1?' '+(p-C().periods):'') : 'PÉRIODE '+p; }
+function teamFouls(t){ return S[t].fouls[foulKey()]||0; }
+function toSeg(p=S.period){ const half=Math.ceil(C().periods/2); return p>C().periods ? 'ot'+p : (p<=half?'h1':'h2'); }
+function toAllowed(seg){ return seg==='h1'?C().toH1 : seg==='h2'?C().toH2 : C().toOT; }
+function inLast2(){ return S.period===C().periods && game.ms<=120000; }
+function toRemaining(t){
+  const seg=toSeg(); let r=toAllowed(seg)-(S[t].to[seg]||0);
+  if(seg==='h2' && inLast2() && C().toLast2>0) r=Math.min(r, C().toLast2-(S[t].toL2||0));
+  return Math.max(0,r);
+}
+function toMaxNow(){ return toAllowed(toSeg()); }
+function shotBlank(){
+  if(!C().shotClock || S.shotOff) return true;
+  if(C().autoShotOff && game.ms < shot.ms) return true;
+  return false;
+}
+
+/* ---------- son (klaxon généré, aucun fichier) ---------- */
+let AC=null;
+function ensureAudio(){
+  if(!AC){ try{ AC=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} }
+  if(AC && AC.state==='suspended') AC.resume();
+}
+function horn(dur=1.6){
+  ensureAudio(); if(!AC) return;
+  const v=C().volume; if(v<=0) return;
+  const t=AC.currentTime, g=AC.createGain(), f=AC.createBiquadFilter();
+  f.type='lowpass'; f.frequency.value=2200;
+  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(0.35*v,t+0.03);
+  g.gain.setValueAtTime(0.35*v,t+dur-0.06); g.gain.linearRampToValueAtTime(0,t+dur);
+  f.connect(g); g.connect(AC.destination);
+  [233,294,349,466].forEach(fr=>{ const o=AC.createOscillator(); o.type='sawtooth'; o.frequency.value=fr; o.connect(f); o.start(t); o.stop(t+dur+0.02); });
+}
+function beep(n=2){
+  ensureAudio(); if(!AC) return;
+  const v=C().volume;
+  for(let i=0;i<n;i++){
+    const t=AC.currentTime+i*0.3, o=AC.createOscillator(), g=AC.createGain();
+    o.type='square'; o.frequency.value=880; g.gain.setValueAtTime(0.18*v,t); g.gain.setValueAtTime(0,t+0.18);
+    o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t+0.2);
+  }
+}
+
+/* ---------- journal / annuler / sauvegarde ---------- */
+function addLog(txt){
+  const line = `${periodName()} ${fmtGame(game.ms)} — ${txt}`;
+  logLines.unshift(line); if(logLines.length>12) logLines.pop();
+  $('log').innerHTML = logLines.map(l=>`<div>${esc(l)}</div>`).join('');
+}
+function snap(label, kind=''){
+  undoStack.push({label, kind, data:JSON.stringify({home:S.home, away:S.away, poss:S.poss})});
+  if(undoStack.length>200) undoStack.shift();
+}
+function undo(){
+  const u=undoStack.pop();
+  if(!u){ toast('Rien à annuler'); return; }
+  Object.assign(S, JSON.parse(u.data));
+  if(u.kind==='timeout' && TO.active) TO.active=false;
+  addLog('Annulé : '+u.label); toast('Annulé : '+u.label);
+  buildTeams(); save();
+}
+function save(){
+  try{
+    localStorage.setItem(STORE_KEY, JSON.stringify({S, game:game.ms, shot:shot.ms, at:Date.now()}));
+  }catch(e){}
+}
+function load(){
+  try{
+    const raw=localStorage.getItem(STORE_KEY); if(!raw) return false;
+    const d=JSON.parse(raw);
+    const def=defaultState();
+    S = {...def, ...d.S, cfg:{...BASE_CFG, ...(d.S.cfg||{})}};
+    game.set(d.game); shot.set(d.shot);
+    return true;
+  }catch(e){ return false; }
+}
+
+/* ---------- actions ---------- */
+function toggleGame(){
+  ensureAudio();
+  if(game.running){ game.stop(); shot.stop(); save(); return; }
+  if(game.ms<=0){ toast('Période terminée : passez à la période suivante ▶'); return; }
+  if(TO.active) endTimeout(true);
+  if(BRK.active) endBreak(true);
+  game.start();
+  if(C().shotClock && !S.shotOff && shot.ms>0) shot.start();
+}
+function adjGame(d){ game.set(Math.min(periodDur(), Math.max(0, game.ms+d))); save(); }
+function setGame(){
+  const ms=parseTime($('setGame').value);
+  if(ms===null){ toast('Format : 7:32 ou 45.3'); return; }
+  game.set(ms); $('setGame').value=''; addLog('Chrono réglé à '+fmtGame(ms)); save();
+}
+function shotReset(sec){
+  if(!C().shotClock) return;
+  S.shotOff=false;
+  shot.set(sec*1000);
+  if(game.running && !shot.running) shot.start();
+  save();
+}
+function shotToggle(){
+  if(!C().shotClock) return;
+  if(shot.running) shot.stop(); else { S.shotOff=false; shot.start(); }
+}
+function adjShot(d){ shot.set(Math.min(C().shot24*1000, Math.max(0, shot.ms+d))); save(); }
+function shotOffToggle(){ S.shotOff=!S.shotOff; if(S.shotOff) shot.stop(); save(); }
+
+function addScore(t, pts){
+  const team=S[t];
+  if(pts<0 && team.score<=0) return;
+  snap(`${team.name} ${pts>0?'+':''}${pts}`);
+  team.score=Math.max(0, team.score+pts);
+  addLog(`${team.name} ${pts>0?'+':''}${pts}  (${S.home.score} – ${S.away.score})`);
+  if(pts>1 && C().autoStopLast2 && game.running && S.period>=C().periods && game.ms<=120000){
+    game.stop(); shot.stop(); toast('Panier dans les 2 dernières minutes : chrono arrêté');
+  }
+  buildTeamsLight(); save();
+}
+function teamFoulAdj(t, d){
+  const k=foulKey(), cur=S[t].fouls[k]||0;
+  if(d<0 && cur<=0) return;
+  snap(`Faute d'équipe ${S[t].name} ${d>0?'+1':'−1'}`);
+  S[t].fouls[k]=cur+d;
+  addLog(`Faute d'équipe ${S[t].name} ${d>0?'+1':'−1'} (${S[t].fouls[k]})`);
+  save();
+}
+function playerFoul(t, i, d){
+  const p=S[t].players[i]; if(!p) return;
+  if(d<0 && p.f<=0) return;
+  snap(`Faute n°${p.n} ${S[t].name} ${d>0?'+1':'−1'}`);
+  p.f+=d;
+  const k=foulKey(); S[t].fouls[k]=Math.max(0,(S[t].fouls[k]||0)+d);
+  const who=`n°${p.n}${p.name?' '+p.name:''}`;
+  if(d>0){
+    const out = p.f>=C().playerFoulOut;
+    flash(out ? `${who} — ${p.f}e FAUTE — EXCLU` : `FAUTE ${who} — ${p.f} faute${p.f>1?'s':''}`, out?'out':'foul', t, out?12:6);
+    if(out) beep(3);
+    addLog(`Faute ${S[t].name} ${who} → ${p.f} (équipe ${teamFouls(t)})`);
+  } else addLog(`Faute retirée ${S[t].name} ${who} → ${p.f}`);
+  buildTeams(); save();
+}
+function callTimeout(t){
+  if(TO.active){ toast('Un temps mort est déjà en cours'); return; }
+  if(toRemaining(t)<=0){ toast(`${S[t].name} n'a plus de temps mort`); return; }
+  game.stop(); shot.stop();
+  snap(`Temps mort ${S[t].name}`, 'timeout');
+  const seg=toSeg();
+  S[t].to[seg]=(S[t].to[seg]||0)+1;
+  if(seg==='h2' && inLast2()) S[t].toL2=(S[t].toL2||0)+1;
+  TO.active=true; TO.team=t; TO.warned=false; TO.timer.set(C().toSec*1000); TO.timer.start();
+  horn(0.8);
+  addLog(`Temps mort ${S[t].name}`);
+  save();
+}
+function endTimeout(silent){ TO.active=false; TO.timer.stop(); if(!silent) addLog('Fin du temps mort'); }
+function startBreak(kind){
+  const min = kind==='half' ? C().breakHalf : C().breakShort;
+  if(game.running){ toast('Arrêtez d\'abord le chrono'); return; }
+  BRK.active=true; BRK.label = kind==='half' ? 'MI-TEMPS' : 'PAUSE';
+  BRK.timer.set(min*60000); BRK.timer.start();
+  addLog(`${BRK.label} ${min} min`);
+}
+function endBreak(silent){ BRK.active=false; BRK.timer.stop(); if(!silent) addLog('Fin de la pause'); }
+function brkToggle(){ if(BRK.timer.running) BRK.timer.stop(); else BRK.timer.start(); }
+
+function nextPeriod(){
+  if(game.running){ toast('Arrêtez d\'abord le chrono'); return; }
+  S.period++;
+  game.set(periodDur()); shot.stop(); shot.set(C().shot24*1000); S.shotOff=false;
+  addLog('Début '+periodName()); buildTeams(); save();
+}
+function prevPeriod(){
+  if(game.running){ toast('Arrêtez d\'abord le chrono'); return; }
+  if(S.period<=1) return;
+  S.period--; addLog('Retour '+periodName()+' (chrono inchangé, réglez-le si besoin)'); buildTeams(); save();
+}
+function setPoss(v){ S.poss = v==='none'?null:v; save(); }
+function flash(text, kind, team, sec=6){ flashMsg={text, kind, team, until:performance.now()+sec*1000}; }
+
+let newArmed=0;
+function newMatch(){
+  const b=$('btnNew');
+  if(performance.now()-newArmed>3000){ newArmed=performance.now(); b.textContent='Confirmer : tout remettre à zéro ?'; b.classList.add('stop');
+    setTimeout(()=>{ b.textContent='Nouveau match'; b.classList.remove('stop'); }, 3000); return; }
+  newArmed=0; b.textContent='Nouveau match'; b.classList.remove('stop');
+  const keep={cfg:S.cfg, h:S.home, a:S.away};
+  S=defaultState(); S.cfg=keep.cfg;
+  S.home.name=keep.h.name; S.home.color=keep.h.color; S.home.players=keep.h.players.map(p=>({...p,f:0}));
+  S.away.name=keep.a.name; S.away.color=keep.a.color; S.away.players=keep.a.players.map(p=>({...p,f:0}));
+  game.stop(); shot.stop(); game.set(periodDur()); shot.set(C().shot24*1000);
+  TO.active=false; BRK.active=false; flashMsg=null; undoStack.length=0; logLines.length=0; $('log').innerHTML='';
+  addLog('Nouveau match'); buildTeams(); save(); toast('Nouveau match prêt');
+}
+
+/* ---------- réglages ---------- */
+const CFG_NUM=['periods','periodMin','otMin','toH1','toH2','toOT','toLast2','teamFoulPenalty','playerFoulOut','shot24','shot14','toSec','breakShort','breakHalf','volume'];
+const CFG_CK=['shotClock','autoShotOff','autoStopLast2','show24OnMain','gameOnShot'];
+function rosterToText(pl){ return pl.map(p=>p.n+(p.name?' '+p.name:'')).join('\n'); }
+function parseRoster(txt, old){
+  const out=[], seen=new Set();
+  txt.split(/\r?\n/).forEach(line=>{
+    const m=line.trim().match(/^#?(\d{1,2})\s*[-.:]?\s*(.*)$/); if(!m) return;
+    const n=String(parseInt(m[1],10)); if(seen.has(n)) return; seen.add(n);
+    const prev=old.find(p=>p.n===n);
+    out.push({n, name:m[2].trim(), f:prev?prev.f:0});
+  });
+  return out;
+}
+function openSettings(){
+  const c=C();
+  $('sPreset').innerHTML=Object.entries(PRESETS).map(([k,p])=>`<option value="${k}">${esc(p.label)}</option>`).join('');
+  $('sPreset').value=c.preset||'custom';
+  CFG_NUM.forEach(k=>$('s_'+k).value=c[k]);
+  CFG_CK.forEach(k=>$('s_'+k).checked=!!c[k]);
+  $('s_scaleMode').value=c.scaleMode;
+  $('tHname').value=S.home.name; $('tHcolor').value=S.home.color; $('tHroster').value=rosterToText(S.home.players);
+  $('tAname').value=S.away.name; $('tAcolor').value=S.away.color; $('tAroster').value=rosterToText(S.away.players);
+  $('mSettings').classList.remove('hidden');
+}
+function applyPreset(){
+  const p=PRESETS[$('sPreset').value]; if(!p || !p.periods) return;
+  ['periods','periodMin','otMin'].forEach(k=>$('s_'+k).value=p[k]);
+  $('s_shotClock').checked=p.shotClock;
+}
+function applySettings(){
+  const oldDur=periodDur(), atStart = !game.running && game.ms===oldDur;
+  const c={...C()};
+  CFG_NUM.forEach(k=>{ const v=parseFloat($('s_'+k).value); if(isFinite(v)) c[k]=v; });
+  CFG_CK.forEach(k=>c[k]=$('s_'+k).checked);
+  c.scaleMode=$('s_scaleMode').value;
+  c.preset=$('sPreset').value;
+  const p=PRESETS[c.preset];
+  if(p && p.periods && (p.periods!==c.periods || p.periodMin!==c.periodMin || p.otMin!==c.otMin || p.shotClock!==c.shotClock)) c.preset='custom';
+  c.periods=Math.max(1,Math.round(c.periods));
+  S.cfg=c;
+  S.home.name=($('tHname').value.trim()||'DOMICILE').toUpperCase(); S.home.color=$('tHcolor').value;
+  S.away.name=($('tAname').value.trim()||'VISITEURS').toUpperCase(); S.away.color=$('tAcolor').value;
+  S.home.players=parseRoster($('tHroster').value, S.home.players);
+  S.away.players=parseRoster($('tAroster').value, S.away.players);
+  if(atStart) game.set(periodDur());
+  if(!shot.running && shot.ms>c.shot24*1000) shot.set(c.shot24*1000);
+  if(!c.shotClock) shot.stop();
+  closeModal(); buildTeams(); save();
+  Object.values(DISPLAYS).forEach(d=>{ if(d.ready) try{ d.win.fit(C().scaleMode); }catch(e){} });
+  toast('Réglages enregistrés');
+}
+function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); }
+
+/* ---------- panneaux équipes (table) ---------- */
+function teamPanelHTML(t){
+  const T=S[t];
+  const pl = T.players.length ? T.players.map((p,i)=>{
+    const out=p.f>=C().playerFoulOut, f4=p.f===C().playerFoulOut-1;
+    return `<button class="pl ${out?'out':f4?'f4':''}" data-act="pfoul" data-team="${t}" data-arg="${i}" title="Clic : +1 faute · clic droit : −1">
+      <div class="n">${esc(p.n)}</div><div class="nm">${esc(p.name||' ')}</div>
+      <div class="pf">${'●'.repeat(Math.min(p.f,C().playerFoulOut))}${'○'.repeat(Math.max(0,C().playerFoulOut-p.f))}</div></button>`;
+  }).join('') : `<div class="hint" style="grid-column:1/-1">Aucun joueur : ajoutez les numéros dans ⚙ Réglages / équipes.</div>`;
+  const keys = t==='home' ? ['A','Z','E','Q'] : ['I','O','P','M'];
+  return `
+    <div class="tname" id="${t}Name" style="background:${T.color};color:${textOn(T.color)}">${esc(T.name)}</div>
+    <div class="tscore num" id="${t}Score">${T.score}</div>
+    <div class="row scorebtns">
+      <button data-act="score" data-team="${t}" data-arg="1">+1 <span class="hint">${keys[0]}</span></button>
+      <button data-act="score" data-team="${t}" data-arg="2">+2 <span class="hint">${keys[1]}</span></button>
+      <button data-act="score" data-team="${t}" data-arg="3">+3 <span class="hint">${keys[2]}</span></button>
+      <button data-act="score" data-team="${t}" data-arg="-1">−1 <span class="hint">${keys[3]}</span></button>
+    </div>
+    <div class="row" style="gap:10px">
+      <div class="box" style="flex:1"><h4>Fautes d'équipe (période)</h4>
+        <div class="row"><button data-act="tfoul" data-team="${t}" data-arg="-1">−</button>
+        <span class="fcount num" id="${t}TF">0</span>
+        <button data-act="tfoul" data-team="${t}" data-arg="1">+</button></div></div>
+      <div class="box" style="flex:1"><h4>Temps morts restants</h4>
+        <div class="row"><span class="dots" id="${t}TO"></span>
+        <button data-act="timeout" data-team="${t}">Temps mort</button></div></div>
+    </div>
+    <div class="box"><h4>Fautes des joueurs</h4><div class="players">${pl}</div></div>`;
+}
+function buildTeams(){ ['home','away'].forEach(t=>$(t).innerHTML=teamPanelHTML(t)); for(const k in cache) delete cache[k]; }
+function buildTeamsLight(){ /* score mis à jour par render() */ }
+
+/* ---------- écrans (fenêtres séparées) ---------- */
+const DISPLAY_CSS = `
+html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:default}
+body.nocur{cursor:none}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:#000;color:#fff;
+  font-family:Arial,"Helvetica Neue",Helvetica,"Liberation Sans",sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+.a{position:absolute;text-align:center;white-space:nowrap;overflow:hidden}
+.name{top:25px;height:130px;width:560px;line-height:130px;font-size:72px;border-radius:16px;text-overflow:clip}
+.score{top:165px;height:370px;width:560px;line-height:370px;font-size:330px}
+.lbl{font-size:38px;color:#9a9a9a;letter-spacing:.08em}
+#perBox{left:640px;top:25px;width:640px;height:130px}
+#perLbl{position:absolute;left:0;right:0;top:4px}
+#perNum{position:absolute;left:0;right:0;top:44px;font-size:78px;color:#fff}
+#clock{left:600px;top:165px;width:720px;height:350px;line-height:350px;font-size:290px;color:#ffb300}
+#clock.brk{color:#4fc3f7}
+#shotM{left:760px;top:530px;width:400px;height:250px;line-height:250px;font-size:220px;color:#ff1744}
+.fbox{top:570px;width:260px;height:320px;border:4px solid #333;border-radius:18px}
+.fbox .lbl{position:absolute;left:0;right:0;top:12px}
+.fbox .lbl.sm{font-size:30px;letter-spacing:0;top:16px}
+.fbox .v{position:absolute;left:0;right:0;top:60px;font-size:200px;line-height:240px}
+.fbox.pen{background:#d50000;border-color:#ff5252}
+.fbox.pen .lbl{color:#fff}
+.tdots{position:absolute;left:0;right:0;top:110px;font-size:0}
+.tdots i{display:inline-block;width:62px;height:62px;border-radius:50%;margin:0 9px;background:#2a2a2a}
+.tdots i.on{background:#ffb300;box-shadow:0 0 24px #ffb300}
+.arrow{top:800px;width:220px;height:110px;line-height:110px;font-size:110px;color:#262626}
+.arrow.on{color:#ffb300;text-shadow:0 0 30px #ffb300}
+#msg{left:30px;top:925px;width:1860px;height:130px;line-height:130px;font-size:66px;border-radius:16px;text-overflow:ellipsis}
+#msg.foul{background:#333}
+#msg.out{background:#d50000}
+/* écran 24 s */
+#sv{left:0;top:0;width:1920px;height:800px;line-height:800px;font-size:820px;color:#ff1744}
+#sv.solo{height:1080px;line-height:1080px;font-size:950px}
+#sg{left:0;top:800px;width:1920px;height:270px;line-height:270px;font-size:230px;color:#ffb300}
+#hint{position:fixed;left:50%;top:12px;transform:translateX(-50%);background:rgba(40,40,40,.9);color:#fff;font:16px Arial,sans-serif;padding:8px 14px;border-radius:8px;transition:opacity .6s;z-index:5}
+`;
+const MAIN_BODY = `
+<div class="a name" id="hName" style="left:30px"></div>
+<div class="a name" id="aName" style="right:30px"></div>
+<div class="a score" id="hScore" style="left:30px"></div>
+<div class="a score" id="aScore" style="right:30px"></div>
+<div class="a" id="perBox"><div class="lbl" id="perLbl">PÉRIODE</div><div id="perNum"></div></div>
+<div class="a" id="clock"></div>
+<div class="a" id="shotM"></div>
+<div class="a fbox" id="hFB" style="left:30px"><div class="lbl">FAUTES</div><div class="v" id="hF"></div></div>
+<div class="a fbox" id="hTB" style="left:330px"><div class="lbl sm">TEMPS MORTS</div><div class="tdots" id="hT"></div></div>
+<div class="a fbox" id="aTB" style="right:330px"><div class="lbl sm">TEMPS MORTS</div><div class="tdots" id="aT"></div></div>
+<div class="a fbox" id="aFB" style="right:30px"><div class="lbl">FAUTES</div><div class="v" id="aF"></div></div>
+<div class="a arrow" id="pL" style="left:700px">◀</div>
+<div class="a arrow" id="pR" style="left:1000px">▶</div>
+<div class="a" id="msg"></div>`;
+const SHOT_BODY = `<div class="a" id="sv"></div><div class="a" id="sg"></div>`;
+const DISPLAY_JS = `
+window.fit=function(mode){
+  if(mode) document.body.dataset.mode=mode;
+  mode=document.body.dataset.mode||'fit';
+  var s=document.getElementById('stage'),W=innerWidth,H=innerHeight;
+  if(mode==='stretch'){ s.style.transform='scale('+(W/1920)+','+(H/1080)+')'; s.style.left='0px'; s.style.top='0px'; }
+  else { var k=Math.min(W/1920,H/1080); s.style.transform='scale('+k+')'; s.style.left=((W-1920*k)/2)+'px'; s.style.top=((H-1080*k)/2)+'px'; }
+};
+addEventListener('resize',function(){fit();});
+document.addEventListener('dblclick',function(){
+  if(document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function(){});
+});
+var ct=0;function wake(){document.body.classList.remove('nocur');clearTimeout(ct);ct=setTimeout(function(){document.body.classList.add('nocur')},2500);}
+addEventListener('mousemove',wake);wake();
+setTimeout(function(){var h=document.getElementById('hint');if(h)h.style.opacity=0;},5000);
+fit();
+`;
+function displayHTML(kind){
+  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${kind==='main'?'Marquoir':'Chrono des tirs'}</title>
+<style>${DISPLAY_CSS}</style></head><body data-mode="${C().scaleMode}"><div id="stage">${kind==='main'?MAIN_BODY:SHOT_BODY}</div>
+<div id="hint">Glissez cette fenêtre sur l'écran voulu, puis double-cliquez pour le plein écran</div>
+<script>${DISPLAY_JS}<\/script></body></html>`;
+}
+const OWNER = Math.random().toString(36).slice(2);
+const DISPLAYS = {
+  main : {name:'mqb_main',  kind:'main', label:'Marquoir',  win:null, ready:false, cache:{}, tries:0},
+  shot1: {name:'mqb_shot1', kind:'shot', label:'24 s n°1', win:null, ready:false, cache:{}, tries:0},
+  shot2: {name:'mqb_shot2', kind:'shot', label:'24 s n°2', win:null, ready:false, cache:{}, tries:0},
+};
+function openDisplay(key){
+  const d=DISPLAYS[key];
+  const feat = d.kind==='main' ? 'popup=yes,width=1280,height=720,left=60,top=60' : 'popup=yes,width=800,height=600,left=120,top=120';
+  if(d.ready && d.win && !d.win.closed){ d.win.focus(); toast(d.label+' déjà ouvert'); return; }
+  let w=window.open('', d.name, feat);
+  if(!w){ toast('Fenêtre bloquée : autorisez les pop-ups pour cette page'); return; }
+  d.win=w; d.ready=false; d.tries=0;
+  initDisplay(d);
+}
+function initDisplay(d){
+  try{
+    const doc=d.win.document;              // lève une erreur si la fenêtre vient d'une ancienne session
+    if(d.win.__mqbOwner!==OWNER){
+      doc.open(); doc.write(displayHTML(d.kind)); doc.close();
+      d.win.__mqbOwner=OWNER;
+    }
+    d.cache={}; d.ready=true;
+    try{ d.win.fit(C().scaleMode); }catch(e){}
+  }catch(e){
+    if(++d.tries>20){ toast('Impossible d\'ouvrir '+d.label+' : fermez l\'ancienne fenêtre et réessayez'); return; }
+    if(d.tries===1) d.win=window.open('about:blank', d.name);
+    setTimeout(()=>initDisplay(d), 150);
+  }
+}
+
+function put(d, id, prop, val){
+  const k=id+'|'+prop; if(d.cache[k]===val) return;
+  d.cache[k]=val;
+  const el=d.win.document.getElementById(id); if(!el) return;
+  if(prop==='text') el.textContent=val;
+  else if(prop==='html') el.innerHTML=val;
+  else if(prop==='class') el.className=val;
+  else el.style[prop]=val;
+}
+function nameSize(n){ const l=n.length; return l<=9?72: l<=12?58: l<=15?48: 40; }
+function dotsHTML(rem, max){ let s=''; for(let i=0;i<max;i++) s+=`<i class="${i<rem?'on':''}"></i>`; return s; }
+
+function viewModel(){
+  const gms=game.ms, sms=shot.ms, now=performance.now();
+  let msg='', msgCls='a', msgBg='', msgCol='#fff';
+  if(TO.active){
+    const T=S[TO.team]; msg=`TEMPS MORT ${T.name}  ${fmtMMSS(TO.timer.ms)}`; msgBg=T.color; msgCol=textOn(T.color);
+  } else if(flashMsg && flashMsg.until>now){
+    msg=flashMsg.text; msgCls='a '+flashMsg.kind;
+  }
+  return {
+    gms, sms,
+    clock: BRK.active ? fmtMMSS(BRK.timer.ms) : fmtGame(gms),
+    perLbl: BRK.active ? BRK.label : (isOT() ? 'PROLONGATION' : 'PÉRIODE'),
+    perNum: BRK.active ? '' : (isOT() ? String(S.period-C().periods) : String(S.period)),
+    shot: shotBlank() ? '' : fmtShot(sms),
+    msg, msgCls, msgBg, msgCol,
+    toMax: toMaxNow(),
+  };
+}
+function renderDisplays(vm){
+  for(const d of Object.values(DISPLAYS)){
+    if(!d.ready) continue;
+    if(!d.win || d.win.closed){ d.ready=false; continue; }
+    try{
+      if(d.kind==='main'){
+        for(const [t,p] of [['home','h'],['away','a']]){
+          const T=S[t], fouls=teamFouls(t);
+          put(d,p+'Name','text',T.name); put(d,p+'Name','background',T.color); put(d,p+'Name','color',textOn(T.color));
+          put(d,p+'Name','fontSize',nameSize(T.name)+'px');
+          put(d,p+'Score','text',String(T.score));
+          put(d,p+'F','text',String(Math.min(fouls,99)));
+          put(d,p+'FB','class','a fbox'+(fouls>=C().teamFoulPenalty?' pen':''));
+          put(d,p+'T','html',dotsHTML(toRemaining(t), vm.toMax));
+        }
+        put(d,'perLbl','text',vm.perLbl); put(d,'perNum','text',vm.perNum);
+        put(d,'clock','text',vm.clock); put(d,'clock','class','a'+(BRK.active?' brk':''));
+        put(d,'shotM','text',C().show24OnMain ? vm.shot : '');
+        put(d,'pL','class','a arrow'+(S.poss==='home'?' on':''));
+        put(d,'pR','class','a arrow'+(S.poss==='away'?' on':''));
+        put(d,'msg','text',vm.msg); put(d,'msg','class',vm.msgCls);
+        put(d,'msg','background',vm.msgBg); put(d,'msg','color',vm.msgCol);
+      } else {
+        const showG=C().gameOnShot;
+        put(d,'sv','text',vm.shot); put(d,'sv','class','a'+(showG?'':' solo'));
+        put(d,'sg','text',showG ? vm.clock : '');
+      }
+    }catch(e){ d.ready=false; }
+  }
+}
+
+/* ---------- rendu de la table ---------- */
+const cache={};
+function setT(id, v){ if(cache[id]===v) return; cache[id]=v; const el=$(id); if(el) el.textContent=v; }
+function setC(id, v){ const k='c:'+id; if(cache[k]===v) return; cache[k]=v; const el=$(id); if(el) el.className=v; }
+function renderTable(vm){
+  setT('cPer', BRK.active ? BRK.label+' — puis '+periodName() : periodName());
+  setT('cClock', fmtGame(vm.gms)); setC('cClock', 'clock num'+(game.running?' run':''));
+  const b=$('btnStart');
+  const st = game.running ? 'stop' : 'go';
+  if(cache.st!==st){ cache.st=st; b.className='big startbtn '+st; b.innerHTML = game.running ? '■ ARRÊTER <span class="hint">(espace)</span>' : '▶ DÉMARRER <span class="hint">(espace)</span>'; }
+  $('shotBox').style.display = C().shotClock ? '' : 'none';
+  setT('cShot', shotBlank() ? (S.shotOff ? 'éteint' : '— ('+fmtShot(vm.sms)+')') : fmtShot(vm.sms));
+  setC('cShot', 'shot num'+(shotBlank()?' off':''));
+  setC('btnShotOff', S.shotOff?'on':'');
+  setC('btnShotRun', shot.running?'on':'');
+  for(const t of ['home','away']){
+    const T=S[t];
+    setT(t+'Score', String(T.score));
+    const f=teamFouls(t); setT(t+'TF', String(f)); setC(t+'TF', 'fcount num'+(f>=C().teamFoulPenalty?' pen':''));
+    const r=toRemaining(t), m=vm.toMax; setT(t+'TO', '●'.repeat(r)+'○'.repeat(Math.max(0,m-r)));
+  }
+  $('toBox').style.display = TO.active ? 'block' : 'none';
+  if(TO.active) setT('toTxt', `${S[TO.team].name} — ${fmtMMSS(TO.timer.ms)}`);
+  $('brkBox').style.display = BRK.active ? 'block' : 'none';
+  if(BRK.active){ setT('brkLbl', BRK.label); setT('brkTxt', fmtMMSS(BRK.timer.ms)); }
+  setC('btnPossH', S.poss==='home'?'on':''); setC('btnPossA', S.poss==='away'?'on':'');
+  setT('btnBrkShort', `Pause ${C().breakShort} min`); setT('btnBrkHalf', `Mi-temps ${C().breakHalf} min`);
+  const open=Object.values(DISPLAYS).filter(d=>d.ready && d.win && !d.win.closed).map(d=>d.label);
+  setT('dstat', open.length ? 'Écrans ouverts : '+open.join(', ') : 'Aucun écran ouvert');
+}
+
+/* ---------- boucle ---------- */
+let lastSave=0;
+function tick(){
+  const now=performance.now();
+  if(game.running && game.ms<=0){
+    game.stop(); game.set(0); shot.stop(); horn(2.2);
+    addLog('Fin de '+periodName().toLowerCase());
+    toast('Fin de '+periodName().toLowerCase()+' — ▶ pour la suivante');
+    save();
+  }
+  if(shot.running && shot.ms<=0){
+    shot.stop(); shot.set(0);
+    if(!shotBlank() && game.ms>0) horn(1.6);
+  }
+  if(TO.active){
+    const r=TO.timer.ms;
+    if(!TO.warned && r<=10000){ TO.warned=true; horn(0.6); }
+    if(r<=0){ TO.active=false; TO.timer.stop(); horn(1.6); addLog('Fin du temps mort'); }
+  }
+  if(BRK.active && BRK.timer.running && BRK.timer.ms<=0){ BRK.timer.stop(); horn(2.2); addLog('Fin de '+BRK.label.toLowerCase()); }
+  const vm=viewModel();
+  renderTable(vm); renderDisplays(vm);
+  if(now-lastSave>1000){ lastSave=now; save(); }
+}
+function startTicker(){
+  // un Worker n'est pas ralenti quand la fenêtre de table est cachée ou derrière une autre
+  try{
+    const url=URL.createObjectURL(new Blob(['setInterval(function(){postMessage(0)},20);'],{type:'text/javascript'}));
+    const w=new Worker(url); w.onmessage=tick; w.onerror=()=>setInterval(tick,20);
+  }catch(e){ setInterval(tick,20); }
+}
+
+/* ---------- événements ---------- */
+document.addEventListener('mousedown', e=>{ if(e.target.closest('button') && !e.target.closest('.modal')) e.preventDefault(); });
+document.addEventListener('click', e=>{
+  ensureAudio();
+  const b=e.target.closest('[data-act]'); if(!b) return;
+  const act=b.dataset.act, arg=b.dataset.arg, t=b.dataset.team;
+  switch(act){
+    case 'open': openDisplay(arg); break;
+    case 'undo': undo(); break;
+    case 'settings': openSettings(); break;
+    case 'help': $('mHelp').classList.remove('hidden'); break;
+    case 'newMatch': newMatch(); break;
+    case 'closeModal': closeModal(); break;
+    case 'applySettings': applySettings(); break;
+    case 'toggleGame': toggleGame(); break;
+    case 'adjGame': adjGame(+arg); break;
+    case 'setGame': setGame(); break;
+    case 'shotReset': shotReset(+arg===14?C().shot14:C().shot24); break;
+    case 'shotToggle': shotToggle(); break;
+    case 'adjShot': adjShot(+arg); break;
+    case 'shotOff': shotOffToggle(); break;
+    case 'endTimeout': endTimeout(); break;
+    case 'brkToggle': brkToggle(); break;
+    case 'endBreak': endBreak(); break;
+    case 'poss': setPoss(arg); break;
+    case 'startBreak': startBreak(arg); break;
+    case 'horn': horn(); break;
+    case 'prevPeriod': prevPeriod(); break;
+    case 'nextPeriod': nextPeriod(); break;
+    case 'score': addScore(t, +arg); break;
+    case 'tfoul': teamFoulAdj(t, +arg); break;
+    case 'timeout': callTimeout(t); break;
+    case 'pfoul': playerFoul(t, +arg, e.shiftKey?-1:1); break;
+  }
+});
+document.addEventListener('contextmenu', e=>{
+  const b=e.target.closest('[data-act="pfoul"]'); if(!b) return;
+  e.preventDefault(); playerFoul(b.dataset.team, +b.dataset.arg, -1);
+});
+$('sPreset').addEventListener('change', applyPreset);
+$('setGame').addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); setGame(); $('setGame').blur(); } e.stopPropagation(); });
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ closeModal(); return; }
+  if(e.target.matches('input,textarea,select')) return;
+  if(!$('mSettings').classList.contains('hidden')) return;
+  ensureAudio();
+  const k=e.key.toLowerCase();
+  if((e.ctrlKey||e.metaKey) && k==='z'){ e.preventDefault(); undo(); return; }
+  if(e.ctrlKey||e.metaKey||e.altKey) return;
+  if(e.repeat && k!=='h') { if(k===' ') e.preventDefault(); return; }
+  const map={
+    ' ':()=>toggleGame(), 'v':()=>shotReset(C().shot24), 'b':()=>shotReset(C().shot14), 'n':()=>shotToggle(),
+    'a':()=>addScore('home',1), 'z':()=>addScore('home',2), 'e':()=>addScore('home',3), 'q':()=>addScore('home',-1),
+    'i':()=>addScore('away',1), 'o':()=>addScore('away',2), 'p':()=>addScore('away',3), 'm':()=>addScore('away',-1),
+    'arrowleft':()=>setPoss('home'), 'arrowright':()=>setPoss('away'), 'h':()=>{ if(!e.repeat) horn(); },
+  };
+  if(map[k]){ e.preventDefault(); map[k](); }
+});
+document.addEventListener('keyup', e=>{ if(e.key===' ' && !e.target.matches('input,textarea')) e.preventDefault(); });
+addEventListener('beforeunload', e=>{ save(); if(game.running){ e.preventDefault(); e.returnValue=''; } });
+async function keepAwake(){ try{ if(navigator.wakeLock) await navigator.wakeLock.request('screen'); }catch(e){} }
+document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') keepAwake(); });
+
+/* ---------- démarrage ---------- */
+if(load()){ addLog('Match restauré (chronos arrêtés)'); toast('Match en cours restauré'); }
+else addLog('Prêt — ⚙ Réglages pour les équipes et les joueurs');
+buildTeams(); startTicker(); keepAwake();
+</script>
+</body>
+</html>
