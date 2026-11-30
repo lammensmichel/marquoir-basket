@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import crypto from 'node:crypto';
 
 const PAGE = 'https://www.awbb.be/les-clubs-awbb/';
 const PROXY = 'https://www.awbb.be/wp-json/bpleagues/v1/proxy';
@@ -36,6 +37,9 @@ list = raw.elements || raw.data || raw;
 if (!Array.isArray(list) || !list.length) throw new Error('Liste des clubs vide ou format inattendu');
 }
 
+// Logos déjà présents : on ne ré-encode que si l'image AWBB a changé (empreinte h)
+const previous = new Map();
+try { for (const c of JSON.parse(fs.readFileSync(path.join(dir, 'clubs.json'), 'utf8')).clubs) previous.set(c.id, c); } catch {}
 const clubs = [];
 let ok = 0;
 for (const c of list) {
@@ -48,6 +52,9 @@ for (const c of list) {
       if (!r.ok) throw new Error(r.status);
       const buf = Buffer.from(await r.arrayBuffer());
       const file = `${id}.png`;
+      club.h = crypto.createHash('sha1').update(buf).digest('hex').slice(0, 16);
+      const old = previous.get(id);
+      if (old && old.h === club.h && old.logo && fs.existsSync(path.join(dir, old.logo))) { club.logo = old.logo; ok++; await new Promise(r => setTimeout(r, 120)); if (club.name) clubs.push(club); continue; }
       await sharp(buf).resize(128, 128, { fit: 'inside', withoutEnlargement: true }).png({ compressionLevel: 9, palette: true }).toFile(path.join(logos, file));
       club.logo = `logos/${file}`; ok++;
     } catch (e) { console.warn(`  logo manquant pour ${club.name} : ${e.message}`); }
